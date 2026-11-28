@@ -7,7 +7,7 @@ Scratchの定義ブロックを出発点に、呼び出し側から読みやす�
 - [題名・セリフ・クイズの編集元](story/lesson.ts)
 - [読み進め方の検証](verification/reader-pacing.json)
 
-文書をブラウザーで読むには、Node.js 24以上で `npm run preview` を実行し、http://127.0.0.1:8796/ を開きます。作品を試すには、SB3をTurboWarp Plus Editorで開き、実行画面を表示して緑の旗を押します。▼が点滅したらステージをクリックするかSpaceを押して進めます。
+文書をブラウザーで読むには、Node.js 24以上で `npm run preview` を実行し、http://127.0.0.1:8796/ を開きます。作品を試すには、SB3をTurboWarp Plus Editorで開き、実行画面を表示して緑の旗を押します。▼が点滅したらステージのどこでもクリックするかSpaceを押して進めます。
 
 ```sh
 npm ci --ignore-scripts
