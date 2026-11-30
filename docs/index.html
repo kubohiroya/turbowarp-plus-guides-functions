@@ -36,6 +36,7 @@
 </section>
 <section class="unit" id="role">
 <h2>1. 関数の正体</h2>
+<figure><img src="images/lesson/role.svg" width="480" height="360" loading="lazy" alt="G キー・押されたら始める。星を並べる (5) (60)・「個数」「間隔」を渡す。「星を並べる」の定義・受け取った値で実行。"><figcaption>名前を呼ぶ</figcaption></figure>
 <p>呼び出し側を「星を並べる」と読めるようになると、繰り返しやクローンの詳細を読み直す回数が減ります。定義を直す場所と、実行して使う場所がはっきりします。</p>
 <ul><li>名前は仕事の目的を表す</li>
 <li>定義と呼び出しを区別する</li>
@@ -44,6 +45,7 @@
 </section>
 <section class="unit" id="inputs">
 <h2>2. 引数と戻り値</h2>
+<figure><img src="images/lesson/inputs.svg" width="480" height="360" loading="lazy" alt="個数 3・単価 120・二つの引数。3 × 120・料金を計算。戻り値 360・次の計算にも使える。"><figcaption>材料と結果</figcaption></figure>
 <p>仮引数は定義にある受け取り口、実引数は呼び出すときに渡す具体的な値です。戻り値がある関数なら、その値を次の処理で使えます。</p>
 <ul><li>引数：仕事に必要な材料</li>
 <li>戻り値：呼んだ側が使える結果</li>
@@ -52,6 +54,7 @@
 </section>
 <section class="unit" id="cohesion">
 <h2>3. どう分ける？</h2>
+<figure><img src="images/lesson/cohesion.svg" width="480" height="360" loading="lazy" alt="呼び出し・星を並べる。定義の前半・座標と間隔を決める。定義の後半・星を順に表示。"><figcaption>使う場所と中身</figcaption></figure>
 <p>「星を並べる」と「音量を設定する」は、変えたくなる理由が異なります。目的を説明しにくい関数は、呼び出しだけで手順が読める単位に分ける候補です。</p>
 <ul><li>まとまりのある仕事を、目的が伝わる名前に</li>
 <li>変更の理由が違う仕事は分離を検討</li>
@@ -60,6 +63,7 @@
 </section>
 <section class="unit" id="effects">
 <h2>4. 副作用と状態</h2>
+<figure><img src="images/lesson/effects.svg" width="480" height="360" loading="lazy" alt="3 と 120・計算の材料。料金 360・計算だけで求める。「360」と言う・画面の表示が変わる。"><figcaption>計算から表示まで</figcaption></figure>
 <p>位置、音、スコアの変更は作品に必要な働きです。計算と状態変更を区別し、関数が読み書きする状態が名前や引数から分かるようにします。</p>
 <ul><li>副作用は必要。ただし影響を明示する</li>
 <li>計算と外部への作用を分けて考える</li>
@@ -68,6 +72,7 @@
 </section>
 <section class="unit" id="testing">
 <h2>5. どう確かめる？</h2>
+<figure><img src="images/lesson/testing.svg" width="480" height="360" loading="lazy" alt="個数 0・期待する料金 0。個数 1・期待する料金 120。個数 3・期待する料金 360。"><figcaption>境目から試す</figcaption></figure>
 <p>入力と結果の約束を先に決めると、実装とは独立に期待値を選べます。普通の入力、下限の0、その隣の1を試すと繰り返しのずれを見つけやすくなります。</p>
 <ul><li>入力・結果・対象外入力の約束を決める</li>
 <li>普通の例と境界、不具合の再現例を選ぶ</li>
@@ -76,6 +81,7 @@
 </section>
 <section class="unit" id="refactor">
 <h2>6. 育てる・直す</h2>
+<figure><img src="images/lesson/refactor.svg" width="480" height="360" loading="lazy" alt="変更の前・G で星が 5 個。処理を整理・同じ処理に名前を付ける。変更の後・G で星が 5 個。"><figcaption>前後で同じ動きか</figcaption></figure>
 <p>リファクタリングでは、呼び出し側から見える動作を保ちながら、名前や処理の分け方を改善します。小さい変更の前後で同じ入力を試せば、原因を絞れます。</p>
 <ul><li>振る舞いを保つ、小さな構造の改善</li>
 <li>重複は同じ知識か、変更の理由も考える</li>
@@ -85,7 +91,7 @@
 <section id="references"><h2>参考資料</h2><ul><li><a href="https://www.scratchfoundation.org/learn/learning-library/my-blocks-custom-blocks">Scratch Foundationの定義ブロック解説</a></li>
 <li><a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions">Python公式チュートリアルの関数定義</a></li>
 <li><a href="https://refactoring.com/">Martin Fowlerのリファクタリング解説</a></li></ul></section>
-<footer><p>Hiroya Kubo · Kamishibai App 4.0.21</p></footer>
+<footer><p>Hiroya Kubo · Kamishibai App 4.0.39</p></footer>
 </main>
 </body>
 </html>

@@ -1,0 +1,23 @@
+{
+  "headless": true,
+  "editorRevision": "dc09164e1633a7fe6bd8badafd9bfc91a707ce57",
+  "artifact": {
+    "filename": "functions-4.0.sb3",
+    "bytes": 2500905,
+    "sha256": "0e43368a72f4ba7e82028f4a4b395bfe5a3a4c62903c39d284024c70bcf70726"
+  },
+  "stageVisuals": 6,
+  "observedDialogueCostumes": [
+    "MokoThink",
+    "PuraIdle",
+    "PuraExplain",
+    "MokoSurprise",
+    "PuraSurprise",
+    "MokoIdle",
+    "MokoExplain"
+  ],
+  "checks": [
+    "diagram, read pacing, expression switches",
+    "wrong-answer retry, both celebrations, return to menu"
+  ]
+}
