@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-13",
+  "course": "functions",
+  "baseCommit": "6f77326cf325ecc5d7337b09c240228d0c85b679",
+  "branch": "codex/guide/all-tutorial-dsl",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "lessons": 6,
+  "sections": 24,
+  "speeches": 157,
+  "references": 36,
+  "wordingChanges": 13,
+  "contentParity": "All original speech IDs, actors, order, stamps, links and placement retained; only documented wording adapted to native playback.",
+  "practiceSprites": "Original practice target JSON and every asset matched the pre-migration git contents.",
+  "staticChecks": {
+    "talk": "passed",
+    "dslTests": 6,
+    "gitDiffCheck": "passed"
+  },
+  "headless": {
+    "editorCommit": "88477f07cbf7d0799e987595a18998cbaf904126",
+    "guiCommit": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+    "artifacts": [
+      {
+        "course": "functions",
+        "artifact": "functions-inputs-4.0.sb3",
+        "source": "story/lessons/functions-inputs.k4.yml",
+        "sha256": "882beaef09bd1a36c786c0bbeb12142650ebba3483f9a1b4f02dfb2063109046",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "functions",
+        "artifact": "functions-effects-4.0.sb3",
+        "source": "story/lessons/functions-effects.k4.yml",
+        "sha256": "96aa33b46099a8c7ce02bd898f53fb5f4e802641b5ef6592d918737222f00bb2",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "functions",
+        "artifact": "functions-refactor-4.0.sb3",
+        "source": "story/lessons/functions-refactor.k4.yml",
+        "sha256": "5bff3f74892d048261ef83e8ececcafb6a2cce64814b13702ffea30b9e1d45c7",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "functions",
+        "artifact": "functions-role-4.0.sb3",
+        "source": "story/lessons/functions-role.k4.yml",
+        "sha256": "5cf64224471ee2698c094cf291b36ced395a2d40e5bbd0c52d2957a96e1f42bf",
+        "fullFlow": true,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "functions",
+        "artifact": "functions-cohesion-4.0.sb3",
+        "source": "story/lessons/functions-cohesion.k4.yml",
+        "sha256": "d7f7e06d129ac8567a6d35d87121e4dd60d0e4257418cf8c9ca64f24c1b54803",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "functions",
+        "artifact": "functions-testing-4.0.sb3",
+        "source": "story/lessons/functions-testing.k4.yml",
+        "sha256": "3cfe711730aa65757e9cdb84bc2ac288be5dab2fd0e62724204fbcb72fb215b9",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      },
+      {
+        "course": "functions",
+        "artifact": "functions-4.0.sb3",
+        "source": "story/functions.k4.yml",
+        "sha256": "138ce6c4bd08830bacce8cb9ed0da8c57b424c7ad5d992a180a0b089e45185b2",
+        "fullFlow": false,
+        "checks": [
+          "editable source on open",
+          "direct story start",
+          "default continue indicator",
+          "stable actor pair"
+        ]
+      }
+    ],
+    "errors": [],
+    "scope": "Every unit and combined course: editable source, direct start, default triangle, stable pair. Full dialogue playback for the first unit of each course and keyword search.",
+    "documentEditor": {
+      "version": "0.4.1",
+      "shasum": "3e7a81de8421cdfb6018bd808b71dbe0dbf9602a",
+      "integrity": "sha512-jmBlO5OY6YfiqOySCmQk97k8nBN2qgHYGLfyfteSu+eW4tgiCTzCDeI6+73RKW3ZDTggWL2RP6AwxsvijfTngw==",
+      "runtimeFilesMatchLocalPreview": true,
+      "provenance": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@kubohiroya%2fturbowarp-document-editor@0.4.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      }
+    },
+    "previewSnapshot": "1797150744198-c0657051"
+  },
+  "runtime": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "publication": "Built from the published App package and official SB3; every archive matches the headless-tested bytes. PR and Pages publication are tracked in GitHub.",
+  "realWorkspaceChange": {
+    "checks": [
+      "Space does not finish the actual workspace change wait",
+      "editing a real numeric block field completes the wait and continues the DSL"
+    ],
+    "errors": []
+  },
+  "publishedArtifactParity": {
+    "appRelease": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/tag/v4.0.91",
+    "appCommit": "4be764e233247b71897928ad0dd59a82592902b2",
+    "allCourseArchivesMatchBrowserTestedBytes": true,
+    "sha256": {
+      "functions-role-4.0.sb3": "5cf64224471ee2698c094cf291b36ced395a2d40e5bbd0c52d2957a96e1f42bf",
+      "functions-inputs-4.0.sb3": "882beaef09bd1a36c786c0bbeb12142650ebba3483f9a1b4f02dfb2063109046",
+      "functions-cohesion-4.0.sb3": "d7f7e06d129ac8567a6d35d87121e4dd60d0e4257418cf8c9ca64f24c1b54803",
+      "functions-effects-4.0.sb3": "96aa33b46099a8c7ce02bd898f53fb5f4e802641b5ef6592d918737222f00bb2",
+      "functions-testing-4.0.sb3": "3cfe711730aa65757e9cdb84bc2ac288be5dab2fd0e62724204fbcb72fb215b9",
+      "functions-refactor-4.0.sb3": "5bff3f74892d048261ef83e8ececcafb6a2cce64814b13702ffea30b9e1d45c7",
+      "functions-4.0.sb3": "138ce6c4bd08830bacce8cb9ed0da8c57b424c7ad5d992a180a0b089e45185b2"
+    }
+  },
+  "actualOperationWait": {
+    "checks": [
+      "Space does not finish the actual workspace change wait",
+      "editing a real numeric block field completes the wait and continues the DSL"
+    ],
+    "errors": []
+  }
+}

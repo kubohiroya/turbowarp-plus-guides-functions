@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "id": "functions",
+  "title": "プラとモコの関数講座",
+  "summary": "仕事の名前・入力・結果・変更の影響を、実際の定義ブロックで確かめます。",
+  "legacyName": "functions",
+  "extraSources": [],
+  "lessons": [
+    {
+      "id": "functions-role",
+      "unit": "role",
+      "file": "role.json",
+      "source": "lessons/functions-role.k4.yml",
+      "presentation": "lessons/functions-role.presentation.json"
+    },
+    {
+      "id": "functions-inputs",
+      "unit": "inputs",
+      "file": "inputs.json",
+      "source": "lessons/functions-inputs.k4.yml",
+      "presentation": "lessons/functions-inputs.presentation.json"
+    },
+    {
+      "id": "functions-cohesion",
+      "unit": "cohesion",
+      "file": "cohesion.json",
+      "source": "lessons/functions-cohesion.k4.yml",
+      "presentation": "lessons/functions-cohesion.presentation.json"
+    },
+    {
+      "id": "functions-effects",
+      "unit": "effects",
+      "file": "effects.json",
+      "source": "lessons/functions-effects.k4.yml",
+      "presentation": "lessons/functions-effects.presentation.json"
+    },
+    {
+      "id": "functions-testing",
+      "unit": "testing",
+      "file": "testing.json",
+      "source": "lessons/functions-testing.k4.yml",
+      "presentation": "lessons/functions-testing.presentation.json"
+    },
+    {
+      "id": "functions-refactor",
+      "unit": "refactor",
+      "file": "refactor.json",
+      "source": "lessons/functions-refactor.k4.yml",
+      "presentation": "lessons/functions-refactor.presentation.json"
+    }
+  ]
+}

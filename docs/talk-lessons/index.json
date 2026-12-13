@@ -1,49 +1,73 @@
 {
   "version": 1,
   "course": "functions",
-  "title": "関数",
+  "title": "プラとモコの関数講座",
   "lessons": [
     {
       "id": "functions-role",
       "unit": "role",
+      "file": "role.json",
+      "source": "lessons/functions-role.k4.yml",
+      "presentation": "lessons/functions-role.presentation.json",
       "title": "関数：関数の正体",
       "summary": "定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。",
-      "file": "role.json"
+      "project": "../work/functions-role-4.0.sb3",
+      "script": "../work/functions-role.k4.yml"
     },
     {
       "id": "functions-inputs",
       "unit": "inputs",
+      "file": "inputs.json",
+      "source": "lessons/functions-inputs.k4.yml",
+      "presentation": "lessons/functions-inputs.presentation.json",
       "title": "関数：引数と戻り値",
       "summary": "引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。",
-      "file": "inputs.json"
+      "project": "../work/functions-inputs-4.0.sb3",
+      "script": "../work/functions-inputs.k4.yml"
     },
     {
       "id": "functions-cohesion",
       "unit": "cohesion",
+      "file": "cohesion.json",
+      "source": "lessons/functions-cohesion.k4.yml",
+      "presentation": "lessons/functions-cohesion.presentation.json",
       "title": "関数：どう分ける？",
       "summary": "呼び出しと定義を読み比べ、一緒に理解・変更する手順のまとまりを考えられます。",
-      "file": "cohesion.json"
+      "project": "../work/functions-cohesion-4.0.sb3",
+      "script": "../work/functions-cohesion.k4.yml"
     },
     {
       "id": "functions-effects",
       "unit": "effects",
+      "file": "effects.json",
+      "source": "lessons/functions-effects.k4.yml",
+      "presentation": "lessons/functions-effects.presentation.json",
       "title": "関数：副作用と状態",
       "summary": "計算の結果と、変数など外部の状態への変更を分けて確認できます。",
-      "file": "effects.json"
+      "project": "../work/functions-effects-4.0.sb3",
+      "script": "../work/functions-effects.k4.yml"
     },
     {
       "id": "functions-testing",
       "unit": "testing",
+      "file": "testing.json",
+      "source": "lessons/functions-testing.k4.yml",
+      "presentation": "lessons/functions-testing.presentation.json",
       "title": "関数：どう確かめる？",
       "summary": "通常の入力と境界の入力を用意し、実装とは別に決めた期待値と比べられます。",
-      "file": "testing.json"
+      "project": "../work/functions-testing-4.0.sb3",
+      "script": "../work/functions-testing.k4.yml"
     },
     {
       "id": "functions-refactor",
       "unit": "refactor",
+      "file": "refactor.json",
+      "source": "lessons/functions-refactor.k4.yml",
+      "presentation": "lessons/functions-refactor.presentation.json",
       "title": "関数：育てる・直す",
       "summary": "変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えられます。",
-      "file": "refactor.json"
+      "project": "../work/functions-refactor-4.0.sb3",
+      "script": "../work/functions-refactor.k4.yml"
     }
   ]
 }

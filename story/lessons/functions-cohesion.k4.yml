@@ -1,0 +1,164 @@
+# この単元の正本。会話・場面・操作の順序をここで編集します。
+# ▼が点滅したらステージをクリック／Space。実操作の待機は操作そのもので完了します。
+
+kamishibai: "4.0"
+variables:
+  title: 関数：どう分ける？
+  summary: 呼び出しと定義を読み比べ、一緒に理解・変更する手順のまとまりを考えられます。
+  motivation_title: 動機
+  feature_title: 機能
+  practice_title: 使い方
+  more_title: 補足
+scenes:
+  motivation:
+    # 1 動機
+    - stage: motivationBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Moko.say:
+        stableId: want
+        text: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。
+        waitFor: advance
+    - Pura.say:
+        stableId: clarify
+        text: 短くすること自体より、何をする仕事かを読み取れるようにしたいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: answer
+        text: そう。星を並べる仕事の中で、一緒に変える部分を探したい。
+        waitFor: advance
+    - goto: feature
+  feature:
+    # 2 機能
+    - stage: featureBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: capability
+        text: 呼び出しと定義を読み比べ、一緒に理解・変更する手順のまとまりを考えられます。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-0
+        text: 短い関数が良いらしいから、全ブロックを一個ずつ定義にしたよ！
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-1
+        text: 細切れすぎると、全体を読むために行ったり来たり。長さだけでは良さを決められない。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-2
+        text: じゃあ、ゲームを作る処理も、セーブも、音楽も「全部やる」にまとめる！
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-3
+        text: 両極端！ 一緒に理解し、一緒に変えたい仕事のまとまりを考えよう。これを凝集度というよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-4
+        text: 「星を並べる」は、並べ方の話。「音量を変える」は、音の話。変更の理由が違うね。
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-5
+        text: そう。呼ぶ側では並べる意図を示し、中では位置を計算して描く。必要ならその手順も分けよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-6
+        text: 引数が十個になったら、全部カッコに詰めればいい？
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-7
+        text: 必要な材料か見直す合図だね。ただし「何個以内なら正解」という万能な数字はないよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: feature-8
+        text: 個数と間隔なら、並べ方を試せる。練習ブロックの呼び出しが読める！
+        waitFor: advance
+    - Pura.say:
+        stableId: feature-9
+        text: 講座用スプライトの呼び出しにある個数か間隔を一つ変えてみよう。会話を先へ進める操作は操作結果の正誤を判定しないよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: how
+        text: 「どう分ける？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: practice
+  practice:
+    # 3 使い方
+    - stage: practiceBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-0
+        text: Gの呼び出しと「星を並べる」の定義を見比べよう。定義には、初期位置、繰り返し、間隔の移動がある。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-1
+        text: 個数5・間隔60で実行し、五つの星が横に並ぶことを確かめるね。
+        waitFor: advance
+    - Pura.say:
+        stableId: practice-2
+        text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
+        waitFor: advance
+    - Moko.say:
+        stableId: practice-3
+        text: 元の60へ戻し、どの手順が「並べ方」の仕事に含まれるかを説明してみるね。必要なら定義と呼び出しを分割画面に並べよう。
+        waitFor: advance
+    - broadcastMessageAndWait: 講座の操作を確かめる
+    - goto: more
+  more:
+    # 4 補足
+    - stage: moreBoard
+    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Pura.say:
+        stableId: question
+        text: |-
+          分け方を考えるよい手がかりは？
+          A：必ず1ブロックずつにする
+          B：目的と、一緒に変わる手順
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: explanation
+        text: B。目的が一つに説明でき、一緒に変える手順がまとまると読みやすい。分けた後も全体の流れを読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: caution-0
+        text: ブロック数だけを目安に分割しない。引数・変更する状態・呼び出す順番も確認する。
+        waitFor: advance
+    - Moko.say:
+        stableId: caution-1
+        text: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          まとまりのある仕事を、目的が伝わる名前に
+          変更の理由が違う仕事は分離を検討
+          細分化しすぎて全体を読みにくくしない
+        waitFor: advance
+assets:
+  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+  motivationBoard: { kind: backdrop, name: motivation }
+  featureBoard: { kind: backdrop, name: feature }
+  practiceBoard: { kind: backdrop, name: practice }
+  moreBoard: { kind: backdrop, name: more }
+actors: { Pura: PuraExplain, Moko: MokoThink }
+cover: { backdrop: motivationBoard }
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null
