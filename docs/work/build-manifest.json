@@ -1,55 +1,179 @@
 {
   "formatVersion": 1,
-  "title": "プラとモコの関数教室",
-  "issue": "kubohiroya/turbowarp-plus-editor#724",
+  "title": "プラとモコの関数講座",
+  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.39",
-    "tag": "v4.0.39",
-    "commit": "d6e3851a4b45e3e3d3f587726010600e0eb5c172",
-    "publishedAt": "2026-11-28T22:31:35Z",
-    "sourceIdentity": "sha256:198355225b55490517d0bb068548f611f1b76b0081d9a5d3546f020e34dffd91",
+    "version": "4.0.91",
+    "tag": "v4.0.91",
+    "commit": "4be764e233247b71897928ad0dd59a82592902b2",
+    "publishedAt": "2026-12-13T09:38:58Z",
+    "sourceIdentity": "sha256:1d392641a1e93e7b1754570737f360976523760c9a5fed9990655b940c91a146",
     "artifact": {
-      "filename": "kamishibai-4.0.39.sb3",
-      "sha256": "0a28fbdfada9cd2ec9c66650c469cd61ba9460eed69cb45046d8741b249d7187",
-      "size": 1561686,
-      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.39/kamishibai-4.0.39.sb3"
+      "filename": "kamishibai-4.0.91.sb3",
+      "sha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+      "size": 1772373,
+      "url": "https://github.com/kubohiroya/turbowarp-kamishibai-app/releases/download/v4.0.91/kamishibai-4.0.91.sb3"
     }
   },
-  "builder": {
-    "name": "@kubohiroya/turbowarp-kamishibai-app",
-    "version": "4.0.39"
+  "runtime": {
+    "version": "4.0.91",
+    "baseSha256": "0e0237feaecf7c189caf09612adac63b962ba47a7e936807804de203d3374f8b",
+    "runtimeSha256": "58b3edd66c207cfa7d17bd2c295d8b4daedad485bacedcedba41cb9723b73e0a",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "sources": {
+    "scripts/build.ts": "4ac4d2e92d59997f00dee7efe166518c02a20e65be80a3965b85e8252f228bd0",
+    "scripts/build-dsl-lessons.ts": "2aeee3e48da6f8f120b4411db935a78be2664e0966d43657a813edc33278b723",
+    "scripts/lesson-dsl.ts": "249b37d21b8d84e9380a17da2e475c641b93dfa19c49b26693856eaaf1a7eb0b",
+    "story/course.json": "2e1a95dcee3839483f734e30fc804f04466dd32b47b52e31e5bef0ed040b3cdb",
+    "story/lessons/functions-role.k4.yml": "15eb8470fc40e84cb03daf513e139a961b8959978ad43cb2f5819d00b1ee837d",
+    "story/lessons/functions-inputs.k4.yml": "96969599936c3a95f582dbe39e2fa37f41ebe333f42779f51248974f894b880c",
+    "story/lessons/functions-cohesion.k4.yml": "c78a6d9c8fde3583a073864f5fa555e1363ae0fe1a75d539d64a41556ac4a89e",
+    "story/lessons/functions-effects.k4.yml": "98ed18ad57e6ac9540d7ff2bf8d3d28d2350cf0de2ffa024e47fffc7377e46d9",
+    "story/lessons/functions-testing.k4.yml": "24612189c3b17bb4b2383938824bbfa92f354dbff5c49492b338af2e623e1319",
+    "story/lessons/functions-refactor.k4.yml": "324fc11f7d517a9a426ee052fa961d1ca714590103866b4c6c806402808f4374",
+    "story/functions.k4.yml": "7e9e77dc1bc1cfba6d3139cb0607d17a30f3ee8f1db28669d08bcafd1f06a115"
   },
   "artifact": {
     "filename": "functions-4.0.sb3",
-    "bytes": 2500905,
-    "sha256": "0e43368a72f4ba7e82028f4a4b395bfe5a3a4c62903c39d284024c70bcf70726"
+    "bytes": 1894200,
+    "sha256": "138ce6c4bd08830bacce8cb9ed0da8c57b424c7ad5d992a180a0b089e45185b2",
+    "source": "story/functions.k4.yml",
+    "sourceSha256": "7e9e77dc1bc1cfba6d3139cb0607d17a30f3ee8f1db28669d08bcafd1f06a115",
+    "sections": 24,
+    "speeches": 157,
+    "targets": [
+      "Stage",
+      "講座：関数の正体",
+      "講座：引数と戻り値",
+      "講座：どう分ける？",
+      "講座：副作用と状態",
+      "講座：どう確かめる？",
+      "講座：育てる・直す",
+      "Pura",
+      "Moko"
+    ],
+    "operationWaits": 2
   },
-  "units": [
+  "artifacts": [
     {
-      "unit": "role",
-      "dialogueSeconds": 88
+      "filename": "functions-role-4.0.sb3",
+      "bytes": 1847292,
+      "sha256": "5cf64224471ee2698c094cf291b36ced395a2d40e5bbd0c52d2957a96e1f42bf",
+      "source": "story/lessons/functions-role.k4.yml",
+      "sourceSha256": "15eb8470fc40e84cb03daf513e139a961b8959978ad43cb2f5819d00b1ee837d",
+      "sections": 4,
+      "speeches": 26,
+      "targets": [
+        "Stage",
+        "講座：関数の正体",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
     },
     {
-      "unit": "inputs",
-      "dialogueSeconds": 97
+      "filename": "functions-inputs-4.0.sb3",
+      "bytes": 1846802,
+      "sha256": "882beaef09bd1a36c786c0bbeb12142650ebba3483f9a1b4f02dfb2063109046",
+      "source": "story/lessons/functions-inputs.k4.yml",
+      "sourceSha256": "96969599936c3a95f582dbe39e2fa37f41ebe333f42779f51248974f894b880c",
+      "sections": 4,
+      "speeches": 27,
+      "targets": [
+        "Stage",
+        "講座：引数と戻り値",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
     },
     {
-      "unit": "cohesion",
-      "dialogueSeconds": 84
+      "filename": "functions-cohesion-4.0.sb3",
+      "bytes": 1847187,
+      "sha256": "d7f7e06d129ac8567a6d35d87121e4dd60d0e4257418cf8c9ca64f24c1b54803",
+      "source": "story/lessons/functions-cohesion.k4.yml",
+      "sourceSha256": "c78a6d9c8fde3583a073864f5fa555e1363ae0fe1a75d539d64a41556ac4a89e",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "講座：どう分ける？",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 1
     },
     {
-      "unit": "effects",
-      "dialogueSeconds": 88
+      "filename": "functions-effects-4.0.sb3",
+      "bytes": 1846831,
+      "sha256": "96aa33b46099a8c7ce02bd898f53fb5f4e802641b5ef6592d918737222f00bb2",
+      "source": "story/lessons/functions-effects.k4.yml",
+      "sourceSha256": "98ed18ad57e6ac9540d7ff2bf8d3d28d2350cf0de2ffa024e47fffc7377e46d9",
+      "sections": 4,
+      "speeches": 26,
+      "targets": [
+        "Stage",
+        "講座：副作用と状態",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
     },
     {
-      "unit": "testing",
-      "dialogueSeconds": 96
+      "filename": "functions-testing-4.0.sb3",
+      "bytes": 1847194,
+      "sha256": "3cfe711730aa65757e9cdb84bc2ac288be5dab2fd0e62724204fbcb72fb215b9",
+      "source": "story/lessons/functions-testing.k4.yml",
+      "sourceSha256": "24612189c3b17bb4b2383938824bbfa92f354dbff5c49492b338af2e623e1319",
+      "sections": 4,
+      "speeches": 26,
+      "targets": [
+        "Stage",
+        "講座：どう確かめる？",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
     },
     {
-      "unit": "refactor",
-      "dialogueSeconds": 106
+      "filename": "functions-refactor-4.0.sb3",
+      "bytes": 1847135,
+      "sha256": "5bff3f74892d048261ef83e8ececcafb6a2cce64814b13702ffea30b9e1d45c7",
+      "source": "story/lessons/functions-refactor.k4.yml",
+      "sourceSha256": "324fc11f7d517a9a426ee052fa961d1ca714590103866b4c6c806402808f4374",
+      "sections": 4,
+      "speeches": 27,
+      "targets": [
+        "Stage",
+        "講座：育てる・直す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "functions-4.0.sb3",
+      "bytes": 1894200,
+      "sha256": "138ce6c4bd08830bacce8cb9ed0da8c57b424c7ad5d992a180a0b089e45185b2",
+      "source": "story/functions.k4.yml",
+      "sourceSha256": "7e9e77dc1bc1cfba6d3139cb0607d17a30f3ee8f1db28669d08bcafd1f06a115",
+      "sections": 24,
+      "speeches": 157,
+      "targets": [
+        "Stage",
+        "講座：関数の正体",
+        "講座：引数と戻り値",
+        "講座：どう分ける？",
+        "講座：副作用と状態",
+        "講座：どう確かめる？",
+        "講座：育てる・直す",
+        "Pura",
+        "Moko"
+      ],
+      "operationWaits": 2
     }
   ]
 }

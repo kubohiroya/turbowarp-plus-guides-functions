@@ -1,1636 +1,1099 @@
+# 各単元の story/lessons/*.k4.yml から生成した通し台本。作品内では直接編集できます。
 kamishibai: "4.0"
-controls:
-  keymaps:
-    production:
-      Space: navigation.nextAction
+variables:
+  title: プラとモコの関数講座
+  summary: 仕事の名前・入力・結果・変更の影響を、実際の定義ブロックで確かめます。
+scenes:
+  functions-role__motivation:
+    - stage: functions-role__motivationBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Moko.say:
+        stableId: functions-role__want
+        text: 星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__clarify
+        text: 変えたいのは星の見た目かな。それとも、星を並べる手順の読み方かな？
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__answer
+        text: 手順を読みやすくしたい。同じ並べ方を、別の個数でも呼びたいんだ。
+        waitFor: advance
+    - goto: functions-role__feature
+  functions-role__feature:
+    - stage: functions-role__featureBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-role__capability
+        text: 定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__feature-0
+        text: 関数って、算数のテストに出る怖いやつ？ 今日は欠席します！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__feature-1
+        text: 出席して。プログラムでは、ひとまとまりの仕事に名前をつけて、呼び出せるようにするんだ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__feature-2
+        text: じゃあ「なんかいい感じにする」関数！ これ一本で完成！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__feature-3
+        text: 名前があいまいだと、頼む側が困るよ。「星を並べる」なら、何をするか想像できるね。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__feature-4
+        text: 仕事を書くのが定義。使うのが呼び出し。レシピを書く人と、注文する人みたい！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__feature-5
+        text: そう。呼ぶ場所では、細かい手順より「今、何をしたいか」が見える。これが抽象化の役目だよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__feature-6
+        text: 一度しか使わない仕事は、関数にしちゃダメ？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__feature-7
+        text: 一度でも、名前が考えを整理し、手順を読みやすくするなら役に立つ。回数だけでは決めないよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__feature-8
+        text: Scratchなら「ブロック定義」だね。「星を並べる」で中の手順を隠せる！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__feature-9
+        text: うん。標準の定義ブロックは、動きなどを行う手続き。値を返す関数との違いも次で扱おう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__feature-10
+        text: プラがエディタの外側まで出張した！ 検索欄から「星を並べる」を探してみよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__how
+        text: 「関数の正体」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: functions-role__practice
+  functions-role__practice:
+    - stage: functions-role__practiceBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-role__prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__practice-0
+        text: Gの帽子につながった「星を並べる 5 60」を探そう。ここが呼び出しだよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__practice-1
+        text: 右側の「定義 星を並べる 個数 間隔」を探すね。ここには、受け取った個数だけ星を作る手順がある。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__practice-2
+        text: コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えよう。変数「表示した数」は5になる。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__practice-3
+        text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
+        waitFor: advance
+    - broadcastMessageAndWait: functions-role__講座の操作を確かめる
+    - goto: functions-role__more
+  functions-role__more:
+    - stage: functions-role__moreBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-role__question
+        text: |-
+          呼ぶ場所が読みやすい名前は？
+          A：星を並べる
+          B：処理いろいろその2
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__explanation
+        text: A。「星を並べる」は仕事の目的が伝わるね。名前は、あとで読む自分への説明にもなる。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-role__caution-0
+        text: 個数と間隔は呼び出しから渡す材料。定義の名前だけを見て、内部の処理まで正しいと判断しないでね。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-role__caution-1
+        text: 星は約1.8秒で消える。数えにくい場合は、選択したスプライトの「表示した数」も確認しよう。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: functions-role__takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          名前は仕事の目的を表す
+          定義と呼び出しを区別する
+          再利用に加え、考えを整理するためにも使う
+        waitFor: advance
+    - goto: functions-inputs__motivation
+  functions-inputs__motivation:
+    - stage: functions-inputs__motivationBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Moko.say:
+        stableId: functions-inputs__want
+        text: 個数と単価を変えても使える料金の計算を作りたい。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__clarify
+        text: 欲しいのは画面に見せるセリフかな。それとも次の処理で使う数値かな？
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__answer
+        text: 次の処理で使える数値が欲しい。まず3個、単価120で360になるか調べたい。
+        waitFor: advance
+    - goto: functions-inputs__feature
+  functions-inputs__feature:
+    - stage: functions-inputs__featureBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-inputs__capability
+        text: 引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__feature-0
+        text: 「料金を計算する」に、お金を入れたらジュースが出た！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__feature-1
+        text: それは自動販売機。ここでは材料を引数で渡して、計算結果を戻り値として受け取ろう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__feature-2
+        text: 「料金」のカッコにある個数と単価は、材料の置き場所？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__feature-3
+        text: 定義に書く受け取り口が仮引数。呼ぶときに渡す3や120が実引数だよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__feature-4
+        text: 3個、1個120円なら360円！ 「360」って言えば、返したことになる？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__feature-5
+        text: セリフは画面への表示。戻り値は、呼んだ側が次の計算などに使える結果。行き先が違うんだ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__feature-6
+        text: 戻った360を「割引後の料金」の計算に渡せる。仕事をつなげられるね！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__feature-7
+        text: 入力と出力をはっきりさせると、つなぎ方も、何を確かめるかも分かりやすい。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__feature-8
+        text: でもScratchの標準の定義ブロック、丸い値としては使えないよ？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__feature-9
+        text: そのとおり。標準の定義ブロックには戻り値の仕組みがない。値を返す一般の関数と同じだと思わないでね。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__feature-10
+        text: 変数で結果を受け渡す方法はあるけど、誰がいつ書くか、約束が必要になるんだね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__feature-11
+        text: この練習では標準の定義ブロックから変数「料金」へ結果を書くよ。一般の関数の戻り値と、Scratchでの受け渡し方法を分けて確かめよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__how
+        text: 「引数と戻り値」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: functions-inputs__practice
+  functions-inputs__practice:
+    - stage: functions-inputs__practiceBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-inputs__prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__practice-0
+        text: Gのかたまりにある「料金を計算する 3 120」と、右側の定義を見比べよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__practice-1
+        text: 定義では「個数 × 単価」を計算し、このスプライトの変数「料金」へ書いているね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__practice-2
+        text: Gのかたまりをクリックし、変数「料金」が360になることを確認しよう。最後の「言う」は、その変数を表示する別の処理だよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__practice-3
+        text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
+        waitFor: advance
+    - goto: functions-inputs__more
+  functions-inputs__more:
+    - stage: functions-inputs__moreBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-inputs__question
+        text: |-
+          戻り値について正しい説明は？
+          A：呼んだ側が使える結果
+          B：画面に言ったセリフそのもの
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__explanation
+        text: A。戻り値は呼び出した側に渡る結果。表示するか、さらに計算するかは、受け取った側が決められるね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-inputs__caution-0
+        text: Scratch標準の定義ブロックは値を返さない。この練習はローカル変数で結果を受け渡す例で、一般の戻り値付き関数とは区別する。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-inputs__caution-1
+        text: 同じ変数を複数の処理が書くと結果が混ざる。書き手と読み手、呼び出す順番を決めよう。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: functions-inputs__takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          引数：仕事に必要な材料
+          戻り値：呼んだ側が使える結果
+          Scratch標準の定義ブロックは値を返さない
+        waitFor: advance
+    - goto: functions-cohesion__motivation
+  functions-cohesion__motivation:
+    - stage: functions-cohesion__motivationBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Moko.say:
+        stableId: functions-cohesion__want
+        text: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__clarify
+        text: 短くすること自体より、何をする仕事かを読み取れるようにしたいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__answer
+        text: そう。星を並べる仕事の中で、一緒に変える部分を探したい。
+        waitFor: advance
+    - goto: functions-cohesion__feature
+  functions-cohesion__feature:
+    - stage: functions-cohesion__featureBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-cohesion__capability
+        text: 呼び出しと定義を読み比べ、一緒に理解・変更する手順のまとまりを考えられます。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__feature-0
+        text: 短い関数が良いらしいから、全ブロックを一個ずつ定義にしたよ！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__feature-1
+        text: 細切れすぎると、全体を読むために行ったり来たり。長さだけでは良さを決められない。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__feature-2
+        text: じゃあ、ゲームを作る処理も、セーブも、音楽も「全部やる」にまとめる！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__feature-3
+        text: 両極端！ 一緒に理解し、一緒に変えたい仕事のまとまりを考えよう。これを凝集度というよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__feature-4
+        text: 「星を並べる」は、並べ方の話。「音量を変える」は、音の話。変更の理由が違うね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__feature-5
+        text: そう。呼ぶ側では並べる意図を示し、中では位置を計算して描く。必要ならその手順も分けよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__feature-6
+        text: 引数が十個になったら、全部カッコに詰めればいい？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__feature-7
+        text: 必要な材料か見直す合図だね。ただし「何個以内なら正解」という万能な数字はないよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__feature-8
+        text: 個数と間隔なら、並べ方を試せる。練習ブロックの呼び出しが読める！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__feature-9
+        text: 講座用スプライトの呼び出しにある個数か間隔を一つ変えてみよう。会話を先へ進める操作は操作結果の正誤を判定しないよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__how
+        text: 「どう分ける？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: functions-cohesion__practice
+  functions-cohesion__practice:
+    - stage: functions-cohesion__practiceBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-cohesion__prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__practice-0
+        text: Gの呼び出しと「星を並べる」の定義を見比べよう。定義には、初期位置、繰り返し、間隔の移動がある。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__practice-1
+        text: 個数5・間隔60で実行し、五つの星が横に並ぶことを確かめるね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__practice-2
+        text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__practice-3
+        text: 元の60へ戻し、どの手順が「並べ方」の仕事に含まれるかを説明してみるね。必要なら定義と呼び出しを分割画面に並べよう。
+        waitFor: advance
+    - broadcastMessageAndWait: functions-cohesion__講座の操作を確かめる
+    - goto: functions-cohesion__more
+  functions-cohesion__more:
+    - stage: functions-cohesion__moreBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-cohesion__question
+        text: |-
+          分け方を考えるよい手がかりは？
+          A：必ず1ブロックずつにする
+          B：目的と、一緒に変わる手順
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__explanation
+        text: B。目的が一つに説明でき、一緒に変える手順がまとまると読みやすい。分けた後も全体の流れを読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-cohesion__caution-0
+        text: ブロック数だけを目安に分割しない。引数・変更する状態・呼び出す順番も確認する。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-cohesion__caution-1
+        text: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: functions-cohesion__takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          まとまりのある仕事を、目的が伝わる名前に
+          変更の理由が違う仕事は分離を検討
+          細分化しすぎて全体を読みにくくしない
+        waitFor: advance
+    - goto: functions-effects__motivation
+  functions-effects__motivation:
+    - stage: functions-effects__motivationBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Moko.say:
+        stableId: functions-effects__want
+        text: 料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__clarify
+        text: 計算結果の360は合っていて、点数がゼロになることが予想外なのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__answer
+        text: うん。料金と無関係な変更を見つけて、影響を説明したい。
+        waitFor: advance
+    - goto: functions-effects__feature
+  functions-effects__feature:
+    - stage: functions-effects__featureBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-effects__capability
+        text: 計算の結果と、変数など外部の状態への変更を分けて確認できます。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__feature-0
+        text: 副作用って、関数を使うと眠くなるやつ？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__feature-1
+        text: 薬じゃないよ。ここでは、値を返す以外に、外の状態へ影響すること。表示、保存、変数の変更などだ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__feature-2
+        text: じゃあスプライトを動かすのも副作用？ 作品から全部消す？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__feature-3
+        text: 必要な働きだよ。大切なのは、何が変わるか分かること。副作用そのものが悪いわけじゃない。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__feature-4
+        text: 「料金を計算する」を呼んだら、点数がゼロになった。これはびっくり。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__feature-5
+        text: 名前から読めない変更は追いにくいね。計算と画面の更新を分けると、確かめる場所も絞れる。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__feature-6
+        text: 世界中の変数をこっそり読む関数は、材料がカッコに見えないね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__feature-7
+        text: 隠れた依存だね。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなる。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__feature-8
+        text: 同じ引数なら、どの関数も同じ結果になるんでしょ？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__feature-9
+        text: 乱数や現在時刻、外の変数を読むと変わる場合がある。そうした依存を除いた純粋な計算なら予測しやすいよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__feature-10
+        text: 計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__how
+        text: 「副作用と状態」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: functions-effects__practice
+  functions-effects__practice:
+    - stage: functions-effects__practiceBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-effects__prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__practice-0
+        text: Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__practice-1
+        text: 右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__practice-2
+        text: その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__practice-3
+        text: 料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。
+        waitFor: advance
+    - goto: functions-effects__more
+  functions-effects__more:
+    - stage: functions-effects__moreBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-effects__question
+        text: |-
+          変化の原因を追いやすい設計は？
+          A：計算と表示を分けてつなぐ
+          B：計算中に無関係な変数も変える
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__explanation
+        text: A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-effects__caution-0
+        text: 副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-effects__caution-1
+        text: この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: functions-effects__takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          副作用は必要。ただし影響を明示する
+          計算と外部への作用を分けて考える
+          隠れた共有状態・乱数・時刻に注意
+        waitFor: advance
+    - goto: functions-testing__motivation
+  functions-testing__motivation:
+    - stage: functions-testing__motivationBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Moko.say:
+        stableId: functions-testing__want
+        text: 料金が一度360になっただけで、計算が正しいと言ってよいか迷っている。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__clarify
+        text: 個数がゼロや一つの場合も、同じ約束で動くかを確かめたいのかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__answer
+        text: そう。0個、1個、3個について、先に期待する料金を決めたい。
+        waitFor: advance
+    - goto: functions-testing__feature
+  functions-testing__feature:
+    - stage: functions-testing__featureBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-testing__capability
+        text: 通常の入力と境界の入力を用意し、実装とは別に決めた期待値と比べられます。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__feature-0
+        text: テストした！ 料金(3,120)が360。宇宙のすべてを保証します！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__feature-1
+        text: 一例の成功だけでは、すべては保証できないよ。まず入力と結果の約束、つまり契約を考えよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__feature-2
+        text: 今回は、個数は0以上の整数、単価も0以上。料金は掛け算の結果だね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__feature-3
+        text: その約束から、普通の例、ゼロ、一個などの境界を選ぶ。期待する結果は、実装とは別に考えるんだ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__feature-4
+        text: 個数がマイナスだったら、逆にお金がもらえる？
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__feature-5
+        text: どう扱うかは仕様次第。拒否する、対象外とするなどを決めよう。勝手に補正してよいとは限らない。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__feature-6
+        text: バグが出た入力も、テストに残せるね。また同じバグが出たら気づける！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__feature-7
+        text: そう。テストを先に失敗させ、直したら成功するか確かめると、その不具合を検出できると分かる。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__feature-8
+        text: Scratchなら、個数0、1、5で実行して動きを観察できる。自動チェックは結果の受け渡しも設計が要るね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__feature-9
+        text: 中の手順をそのまま写したテストでは、同じ勘違いをしがち。使う側が欲しい振る舞いを確かめよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__feature-10
+        text: テストはお守りじゃなくて、約束と観察のセット。ぼくの漫才も毎回テスト……観客が厳しい！
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__how
+        text: 「どう確かめる？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: functions-testing__practice
+  functions-testing__practice:
+    - stage: functions-testing__practiceBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-testing__prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__practice-0
+        text: 単価120なら、個数0・1・3の期待値をそれぞれ0・120・360と書こう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__practice-1
+        text: Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__practice-2
+        text: リストの1番目から順に、期待値0・120・360と照合しよう。「確認結果」の文は最後の料金だけを調べているので、リストも読む必要がある。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__practice-3
+        text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
+        waitFor: advance
+    - goto: functions-testing__more
+  functions-testing__more:
+    - stage: functions-testing__moreBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-testing__question
+        text: |-
+          通常の例に加えて確かめたいのは？
+          A：中身を見ず、成功したと思う
+          B：0個・1個など境界のケース
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__explanation
+        text: B。境界では、繰り返しの回数などの間違いが見つかることがある。対象外の入力の方針も決めておこう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-testing__caution-0
+        text: マイナスや小数を許すかは別の仕様。今回の約束は個数が0以上の整数、単価が0以上という範囲だよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-testing__caution-1
+        text: 確認コード自身が何を調べるかも読む。最後の一件の一致を、全ケースの成功として扱わない。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: functions-testing__takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          入力・結果・対象外入力の約束を決める
+          普通の例と境界、不具合の再現例を選ぶ
+          期待値は実装の写しから作らない
+        waitFor: advance
+    - goto: functions-refactor__motivation
+  functions-refactor__motivation:
+    - stage: functions-refactor__motivationBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Moko.say:
+        stableId: functions-refactor__want
+        text: 星を並べる処理を整理したいけれど、動きまで変えてしまいそう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__clarify
+        text: 今回保ちたい動きは、星の数と間隔、それから消える時間でよいかな？
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__answer
+        text: うん。五つ、間隔60、同じ時間で消えることを保って、名前を読みやすくしたい。
+        waitFor: advance
+    - goto: functions-refactor__feature
+  functions-refactor__feature:
+    - stage: functions-refactor__featureBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-refactor__capability
+        text: 変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えられます。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__feature-0
+        text: リファクタリングしたよ！ 星を並べるゲームが、巨大ロボに変身！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__feature-1
+        text: それは仕様変更。リファクタリングは、外から見える振る舞いを保ったまま、中の構造を改善することだよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__feature-2
+        text: まず現状を確かめる。次に名前を直す。もう一度確かめる。小さく進めるんだね。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__feature-3
+        text: そう。関数を取り出すなら、必要な入力や、変わる状態を確認してから移す。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__feature-4
+        text: 似たコードを二つ発見！ 即座に共通関数にしよう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__feature-5
+        text: 同じ知識やルールを表す重複かな？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合うよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__feature-6
+        text: 割引の計算と、ゲームのダメージ計算。掛け算が似ていても、変わる理由は違うかも。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__feature-7
+        text: いい例だね。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直そう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__feature-8
+        text: 動作確認と、差分を見る作業を組み合わせたいな。Gitなら何を変えたか読み返せる。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__feature-9
+        text: ただしGitだけで正しさは分からない。テストや観察と一緒に使う。機能追加と構造整理も分けて進めよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__feature-10
+        text: 関数は短くするための呪文じゃない。読めて、確かめられて、変えやすい仕事の約束！
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__feature-11
+        text: 自分の作品から、目的を一言で言える仕事を一つ探そう。入力、結果、影響を説明できたら、最初の一歩だよ。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__how
+        text: 「育てる・直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        waitFor: advance
+    - goto: functions-refactor__practice
+  functions-refactor__practice:
+    - stage: functions-refactor__practiceBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-refactor__prepare
+        text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__practice-0
+        text: Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__practice-1
+        text: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__practice-2
+        text: 呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行しよう。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__practice-3
+        text: 星の数・間隔・消える動きが変更前と同じか比べるね。数やルールを変えたい場合は、別の変更として記録しよう。
+        waitFor: advance
+    - goto: functions-refactor__more
+  functions-refactor__more:
+    - stage: functions-refactor__moreBoard
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Pura.say:
+        stableId: functions-refactor__question
+        text: |-
+          リファクタリングに当たるのは？
+          A：動きを保ち、仕事を関数に取り出す
+          B：勝利条件と得点ルールを変更する
+          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__explanation
+        text: A。外から見た振る舞いを保つ構造の改善だね。変更前後を確認し、小さく進めよう。
+        waitFor: advance
+    - Pura.say:
+        stableId: functions-refactor__caution-0
+        text: 似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合がある。
+        waitFor: advance
+    - Moko.say:
+        stableId: functions-refactor__caution-1
+        text: Gitの差分は何を変えたかを示す。正しさの確認には、実行結果やテストも組み合わせよう。
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        stableId: functions-refactor__takeaway
+        text: |-
+          操作した場所と結果を自分で確かめるね。
+          振る舞いを保つ、小さな構造の改善
+          重複は同じ知識か、変更の理由も考える
+          確認と差分レビューを組み合わせる
+        waitFor: advance
 assets:
-  PuraIdle:
-    kind: costume
-    target: Pura
-    name: PuraIdle
   PuraExplain:
     kind: costume
     target: Pura
     name: PuraExplain
-  PuraThink:
-    kind: costume
-    target: Pura
-    name: PuraThink
-  PuraSurprise:
-    kind: costume
-    target: Pura
-    name: PuraSurprise
-  PuraCelebrate:
-    kind: costume
-    target: Pura
-    name: PuraCelebrate
-  MokoIdle:
-    kind: costume
-    target: Moko
-    name: MokoIdle
-  MokoExplain:
-    kind: costume
-    target: Moko
-    name: MokoExplain
   MokoThink:
     kind: costume
     target: Moko
     name: MokoThink
-  MokoSurprise:
-    kind: costume
-    target: Moko
-    name: MokoSurprise
   MokoCelebrate:
     kind: costume
     target: Moko
     name: MokoCelebrate
-  Unit1:
-    kind: costume
-    file: assets/Unit1.svg
-    target: Unit1
-  Unit2:
-    kind: costume
-    file: assets/Unit2.svg
-    target: Unit2
-  Unit3:
-    kind: costume
-    file: assets/Unit3.svg
-    target: Unit3
-  Unit4:
-    kind: costume
-    file: assets/Unit4.svg
-    target: Unit4
-  Unit5:
-    kind: costume
-    file: assets/Unit5.svg
-    target: Unit5
-  Unit6:
-    kind: costume
-    file: assets/Unit6.svg
-    target: Unit6
-  AnswerA:
-    kind: costume
-    file: assets/AnswerA.svg
-    target: AnswerA
-  AnswerB:
-    kind: costume
-    file: assets/AnswerB.svg
-    target: AnswerB
-  NextUnit:
-    kind: costume
-    file: assets/NextUnit.svg
-    target: NextUnit
-  Menu:
-    kind: costume
-    file: assets/Menu.svg
-    target: Menu
-  AdvanceCue:
-    kind: costume
-    file: assets/AdvanceCue.svg
-    target: AdvanceCue
-  functionsMenu:
+  functions-role__motivationBoard:
     kind: backdrop
-    file: assets/functionsMenu.svg
-  functionsButton1:
-    kind: costume
-    file: assets/functionsButton1.svg
-    target: Unit1
-  functionsButton2:
-    kind: costume
-    file: assets/functionsButton2.svg
-    target: Unit2
-  functionsButton3:
-    kind: costume
-    file: assets/functionsButton3.svg
-    target: Unit3
-  functionsButton4:
-    kind: costume
-    file: assets/functionsButton4.svg
-    target: Unit4
-  functionsButton5:
-    kind: costume
-    file: assets/functionsButton5.svg
-    target: Unit5
-  functionsButton6:
-    kind: costume
-    file: assets/functionsButton6.svg
-    target: Unit6
-  Figure_functions_role:
+    name: functions-role__motivation
+  functions-role__featureBoard:
     kind: backdrop
-    file: assets/Figure_functions_role.svg
-  Board_functions_role:
+    name: functions-role__feature
+  functions-role__practiceBoard:
     kind: backdrop
-    file: assets/Board_functions_role.svg
-  Quiz_functions_role:
+    name: functions-role__practice
+  functions-role__moreBoard:
     kind: backdrop
-    file: assets/Quiz_functions_role.svg
-  Recap_functions_role:
+    name: functions-role__more
+  functions-inputs__motivationBoard:
     kind: backdrop
-    file: assets/Recap_functions_role.svg
-  Figure_functions_inputs:
+    name: functions-inputs__motivation
+  functions-inputs__featureBoard:
     kind: backdrop
-    file: assets/Figure_functions_inputs.svg
-  Board_functions_inputs:
+    name: functions-inputs__feature
+  functions-inputs__practiceBoard:
     kind: backdrop
-    file: assets/Board_functions_inputs.svg
-  Quiz_functions_inputs:
+    name: functions-inputs__practice
+  functions-inputs__moreBoard:
     kind: backdrop
-    file: assets/Quiz_functions_inputs.svg
-  Recap_functions_inputs:
+    name: functions-inputs__more
+  functions-cohesion__motivationBoard:
     kind: backdrop
-    file: assets/Recap_functions_inputs.svg
-  Figure_functions_cohesion:
+    name: functions-cohesion__motivation
+  functions-cohesion__featureBoard:
     kind: backdrop
-    file: assets/Figure_functions_cohesion.svg
-  Board_functions_cohesion:
+    name: functions-cohesion__feature
+  functions-cohesion__practiceBoard:
     kind: backdrop
-    file: assets/Board_functions_cohesion.svg
-  Quiz_functions_cohesion:
+    name: functions-cohesion__practice
+  functions-cohesion__moreBoard:
     kind: backdrop
-    file: assets/Quiz_functions_cohesion.svg
-  Recap_functions_cohesion:
+    name: functions-cohesion__more
+  functions-effects__motivationBoard:
     kind: backdrop
-    file: assets/Recap_functions_cohesion.svg
-  Figure_functions_effects:
+    name: functions-effects__motivation
+  functions-effects__featureBoard:
     kind: backdrop
-    file: assets/Figure_functions_effects.svg
-  Board_functions_effects:
+    name: functions-effects__feature
+  functions-effects__practiceBoard:
     kind: backdrop
-    file: assets/Board_functions_effects.svg
-  Quiz_functions_effects:
+    name: functions-effects__practice
+  functions-effects__moreBoard:
     kind: backdrop
-    file: assets/Quiz_functions_effects.svg
-  Recap_functions_effects:
+    name: functions-effects__more
+  functions-testing__motivationBoard:
     kind: backdrop
-    file: assets/Recap_functions_effects.svg
-  Figure_functions_testing:
+    name: functions-testing__motivation
+  functions-testing__featureBoard:
     kind: backdrop
-    file: assets/Figure_functions_testing.svg
-  Board_functions_testing:
+    name: functions-testing__feature
+  functions-testing__practiceBoard:
     kind: backdrop
-    file: assets/Board_functions_testing.svg
-  Quiz_functions_testing:
+    name: functions-testing__practice
+  functions-testing__moreBoard:
     kind: backdrop
-    file: assets/Quiz_functions_testing.svg
-  Recap_functions_testing:
+    name: functions-testing__more
+  functions-refactor__motivationBoard:
     kind: backdrop
-    file: assets/Recap_functions_testing.svg
-  Figure_functions_refactor:
+    name: functions-refactor__motivation
+  functions-refactor__featureBoard:
     kind: backdrop
-    file: assets/Figure_functions_refactor.svg
-  Board_functions_refactor:
+    name: functions-refactor__feature
+  functions-refactor__practiceBoard:
     kind: backdrop
-    file: assets/Board_functions_refactor.svg
-  Quiz_functions_refactor:
+    name: functions-refactor__practice
+  functions-refactor__moreBoard:
     kind: backdrop
-    file: assets/Quiz_functions_refactor.svg
-  Recap_functions_refactor:
-    kind: backdrop
-    file: assets/Recap_functions_refactor.svg
+    name: functions-refactor__more
 actors:
-  Pura: PuraIdle
-  Moko: MokoIdle
-  Unit1: Unit1
-  Unit2: Unit2
-  Unit3: Unit3
-  Unit4: Unit4
-  Unit5: Unit5
-  Unit6: Unit6
-  AnswerA: AnswerA
-  AnswerB: AnswerB
-  NextUnit: NextUnit
-  Menu: Menu
-  AdvanceCue: AdvanceCue
+  Pura: PuraExplain
+  Moko: MokoThink
 cover:
-  backdrop: functionsMenu
-scenes:
-  menu:
-    - stage: functionsMenu
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - Unit1.show:
-        skin: functionsButton1
-        x: -112
-        y: 55
-        scale: 100
-    - Unit2.show:
-        skin: functionsButton2
-        x: 112
-        y: 55
-        scale: 100
-    - Unit3.show:
-        skin: functionsButton3
-        x: -112
-        y: -12
-        scale: 100
-    - Unit4.show:
-        skin: functionsButton4
-        x: 112
-        y: -12
-        scale: 100
-    - Unit5.show:
-        skin: functionsButton5
-        x: -112
-        y: -79
-        scale: 100
-    - Unit6.show:
-        skin: functionsButton6
-        x: 112
-        y: -79
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_menu
-    - goto: menu
-  role_intro:
-    - stage: Figure_functions_role
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - stage: Board_functions_role
-    - Pura.show:
-        skin: PuraIdle
-        x: -135
-        y: -110
-        scale: 30
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:1
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:2
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:3
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:4
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:5
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:6
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:7
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:8
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:9
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:10
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoExplain
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:11
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - broadcastMessageAndWait: lesson:role
-    - goto: role_quiz
-  role_quiz:
-    - stage: Quiz_functions_role
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AnswerA.show:
-        skin: AnswerA
-        x: -112
-        y: -57
-        scale: 100
-    - AnswerB.show:
-        skin: AnswerB
-        x: 112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_role_quiz
-    - goto: role_quiz
-  role_retry:
-    - stage: Quiz_functions_role
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraThink
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:12
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: role_quiz
-  role_yes:
-    - stage: Recap_functions_role
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Moko.show:
-        skin: MokoCelebrate
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraCelebrate
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:13
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - Menu.show:
-        skin: Menu
-        x: 112
-        y: -57
-        scale: 100
-    - NextUnit.show:
-        skin: NextUnit
-        x: -112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_role_yes
-    - goto: menu
-  inputs_intro:
-    - stage: Figure_functions_inputs
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - stage: Board_functions_inputs
-    - Pura.show:
-        skin: PuraIdle
-        x: -135
-        y: -110
-        scale: 30
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:14
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:15
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:16
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:17
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:18
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:19
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:20
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:21
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:22
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:23
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoExplain
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:24
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:25
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: inputs_quiz
-  inputs_quiz:
-    - stage: Quiz_functions_inputs
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AnswerA.show:
-        skin: AnswerA
-        x: -112
-        y: -57
-        scale: 100
-    - AnswerB.show:
-        skin: AnswerB
-        x: 112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_inputs_quiz
-    - goto: inputs_quiz
-  inputs_retry:
-    - stage: Quiz_functions_inputs
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraThink
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:26
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: inputs_quiz
-  inputs_yes:
-    - stage: Recap_functions_inputs
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Moko.show:
-        skin: MokoCelebrate
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraCelebrate
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:27
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - Menu.show:
-        skin: Menu
-        x: 112
-        y: -57
-        scale: 100
-    - NextUnit.show:
-        skin: NextUnit
-        x: -112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_inputs_yes
-    - goto: menu
-  cohesion_intro:
-    - stage: Figure_functions_cohesion
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - stage: Board_functions_cohesion
-    - Pura.show:
-        skin: PuraIdle
-        x: -135
-        y: -110
-        scale: 30
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:28
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:29
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:30
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:31
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:32
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:33
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:34
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:35
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoExplain
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:36
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:37
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - broadcastMessageAndWait: lesson:cohesion
-    - goto: cohesion_quiz
-  cohesion_quiz:
-    - stage: Quiz_functions_cohesion
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AnswerA.show:
-        skin: AnswerA
-        x: -112
-        y: -57
-        scale: 100
-    - AnswerB.show:
-        skin: AnswerB
-        x: 112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_cohesion_quiz
-    - goto: cohesion_quiz
-  cohesion_retry:
-    - stage: Quiz_functions_cohesion
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraThink
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:38
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: cohesion_quiz
-  cohesion_yes:
-    - stage: Recap_functions_cohesion
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Moko.show:
-        skin: MokoCelebrate
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraCelebrate
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:39
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - Menu.show:
-        skin: Menu
-        x: 112
-        y: -57
-        scale: 100
-    - NextUnit.show:
-        skin: NextUnit
-        x: -112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_cohesion_yes
-    - goto: menu
-  effects_intro:
-    - stage: Figure_functions_effects
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - stage: Board_functions_effects
-    - Pura.show:
-        skin: PuraIdle
-        x: -135
-        y: -110
-        scale: 30
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:40
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:41
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:42
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:43
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraSurprise
-        x: -135
-        y: -110
-        scale: 30
-    - Moko.show:
-        skin: MokoSurprise
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:44
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:45
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:46
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:47
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:48
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:49
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoExplain
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:50
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: effects_quiz
-  effects_quiz:
-    - stage: Quiz_functions_effects
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AnswerA.show:
-        skin: AnswerA
-        x: -112
-        y: -57
-        scale: 100
-    - AnswerB.show:
-        skin: AnswerB
-        x: 112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_effects_quiz
-    - goto: effects_quiz
-  effects_retry:
-    - stage: Quiz_functions_effects
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraThink
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:51
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: effects_quiz
-  effects_yes:
-    - stage: Recap_functions_effects
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Moko.show:
-        skin: MokoCelebrate
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraCelebrate
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:52
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - Menu.show:
-        skin: Menu
-        x: 112
-        y: -57
-        scale: 100
-    - NextUnit.show:
-        skin: NextUnit
-        x: -112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_effects_yes
-    - goto: menu
-  testing_intro:
-    - stage: Figure_functions_testing
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - stage: Board_functions_testing
-    - Pura.show:
-        skin: PuraIdle
-        x: -135
-        y: -110
-        scale: 30
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:53
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:54
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:55
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:56
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:57
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:58
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:59
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:60
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:61
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:62
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoExplain
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:63
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: testing_quiz
-  testing_quiz:
-    - stage: Quiz_functions_testing
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AnswerA.show:
-        skin: AnswerA
-        x: -112
-        y: -57
-        scale: 100
-    - AnswerB.show:
-        skin: AnswerB
-        x: 112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_testing_quiz
-    - goto: testing_quiz
-  testing_retry:
-    - stage: Quiz_functions_testing
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraThink
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:64
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: testing_quiz
-  testing_yes:
-    - stage: Recap_functions_testing
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Moko.show:
-        skin: MokoCelebrate
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraCelebrate
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:65
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - Menu.show:
-        skin: Menu
-        x: 112
-        y: -57
-        scale: 100
-    - NextUnit.show:
-        skin: NextUnit
-        x: -112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_testing_yes
-    - goto: menu
-  refactor_intro:
-    - stage: Figure_functions_refactor
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - stage: Board_functions_refactor
-    - Pura.show:
-        skin: PuraIdle
-        x: -135
-        y: -110
-        scale: 30
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Moko.show:
-        skin: MokoThink
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:66
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:67
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:68
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:69
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:70
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraThink
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:71
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:72
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:73
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoIdle
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:74
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:75
-    - broadcastMessageAndWait: reading:clear
-    - Moko.show:
-        skin: MokoExplain
-        x: 135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:76
-    - broadcastMessageAndWait: reading:clear
-    - Pura.show:
-        skin: PuraExplain
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:77
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: refactor_quiz
-  refactor_quiz:
-    - stage: Quiz_functions_refactor
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AnswerA.show:
-        skin: AnswerA
-        x: -112
-        y: -57
-        scale: 100
-    - AnswerB.show:
-        skin: AnswerB
-        x: 112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_refactor_quiz
-    - goto: refactor_quiz
-  refactor_retry:
-    - stage: Quiz_functions_refactor
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraThink
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:78
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - goto: refactor_quiz
-  refactor_yes:
-    - stage: Recap_functions_refactor
-    - Unit1.hide: {}
-    - Unit2.hide: {}
-    - Unit3.hide: {}
-    - Unit4.hide: {}
-    - Unit5.hide: {}
-    - Unit6.hide: {}
-    - AnswerA.hide: {}
-    - AnswerB.hide: {}
-    - NextUnit.hide: {}
-    - Menu.hide: {}
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - broadcastMessageAndWait: reading:0
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Moko.show:
-        skin: MokoCelebrate
-        x: 135
-        y: -110
-        scale: 30
-    - AdvanceCue.show:
-        skin: AdvanceCue
-        x: 220
-        y: -151
-        scale: 100
-    - Pura.show:
-        skin: PuraCelebrate
-        x: -135
-        y: -110
-        scale: 30
-    - broadcastMessageAndWait: reading:79
-    - broadcastMessageAndWait: reading:clear
-    - AdvanceCue.hide: {}
-    - Pura.hide: {}
-    - Moko.hide: {}
-    - Menu.show:
-        skin: Menu
-        x: 112
-        y: -57
-        scale: 100
-    - broadcastMessageAndWait: choice:functions_refactor_yes
-    - goto: menu
+  backdrop: functions-role__motivationBoard
+controls:
+  keymaps:
+    production:
+      Space: null
+      ArrowLeft: null
+      ArrowRight: null
+      ArrowUp: null
+      ArrowDown: null
