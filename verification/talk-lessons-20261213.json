@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "issue": "https://github.com/kubohiroya/turbowarp-plus-guides-intro/issues/5#issuecomment-7661821655",
+  "course": "functions",
+  "base": "0a0f859970d35de231805bce4da39bd721a63cf8",
+  "branch": "feat/guide/structured-lessons",
+  "guideBase": "a8f7142424fd8d1ed70645f6a53278f482a22551",
+  "guideHostSHA256": "713bfb8ab245c76c92db31f6bdf3c58c196e60adea2053462b20d0449e8947c1",
+  "editorBase": "32cd7e555616198e3995e9c2055a1e13848a876d",
+  "scratchGui": "ee8b44bfc8a40aa9afd62e459c6801216d7d01eb",
+  "scratchVm": "bf7040f667a15bd93b0149085311bd1655a9af1a",
+  "static": {
+    "course": "functions",
+    "lessons": 6,
+    "sections": 24,
+    "steps": 157,
+    "references": 36,
+    "blocks": 172,
+    "status": "passed"
+  },
+  "nativeUnits": [
+    {
+      "id": "functions-role",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    },
+    {
+      "id": "functions-inputs",
+      "status": "passed",
+      "observed": {
+        "料金": 360,
+        "点数": 9,
+        "確認結果": "未実行",
+        "料金の記録": []
+      }
+    },
+    {
+      "id": "functions-cohesion",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    },
+    {
+      "id": "functions-effects",
+      "status": "passed",
+      "observed": {
+        "料金": 360,
+        "点数": 0,
+        "確認結果": "未実行",
+        "料金の記録": []
+      }
+    },
+    {
+      "id": "functions-testing",
+      "status": "passed",
+      "observed": {
+        "料金": 360,
+        "点数": 9,
+        "確認結果": "未実行",
+        "料金の記録": []
+      },
+      "boundaries": [
+        0,
+        120,
+        360
+      ]
+    },
+    {
+      "id": "functions-refactor",
+      "status": "passed",
+      "observed": {
+        "表示した数": 5,
+        "最後の個数": 5,
+        "最後の間隔": 60,
+        "クローンか": 0
+      }
+    }
+  ],
+  "generatedManifestSHA256": "d5495bb27c2543b1fefe6f72626f2a52fa60a7a2d4c1fbbcea2b0253a0e7a083",
+  "scope": "共通画面、実VMへの追加・選択、実ピクセル、使い方セクションの案内先、練習コードの値、停止と再オン、既存作品の保持をヘッドレスで確認。GitHub認証・push・別の人によるプレイテストなど外部操作の完了は主張しない。",
+  "publication": "未実施"
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "functions-role",
+    "fixture": "assets/role.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "functions-inputs",
+    "fixture": "assets/inputs.sprite3",
+    "key": "g",
+    "variables": {
+      "料金": 360,
+      "点数": 9
+    }
+  },
+  {
+    "id": "functions-cohesion",
+    "fixture": "assets/cohesion.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  },
+  {
+    "id": "functions-effects",
+    "fixture": "assets/effects.sprite3",
+    "key": "g",
+    "variables": {
+      "料金": 360,
+      "点数": 0
+    }
+  },
+  {
+    "id": "functions-testing",
+    "fixture": "assets/testing.sprite3",
+    "key": "g",
+    "variables": {
+      "料金": 360,
+      "点数": 9
+    }
+  },
+  {
+    "id": "functions-refactor",
+    "fixture": "assets/refactor.sprite3",
+    "key": "g",
+    "variables": {
+      "表示した数": 5,
+      "最後の個数": 5,
+      "最後の間隔": 60
+    }
+  }
+]
