@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "id": "functions-effects",
+  "title": "関数：副作用と状態",
+  "summary": "計算の結果と、変数など外部の状態への変更を分けて確認できます。",
+  "sprite": "assets/effects.sprite3",
+  "isolateBroadcasts": true,
+  "actors": {
+    "pura": {
+      "name": "プラ",
+      "icon": "assets/pura-explain.png",
+      "sprite": "assets/pura.sprite3"
+    },
+    "moko": {
+      "name": "モコ",
+      "icon": "assets/moko-think.png",
+      "sprite": "assets/moko.sprite3"
+    }
+  },
+  "sections": [
+    {
+      "id": "motivation",
+      "title": "動機",
+      "steps": [
+        {
+          "id": "want",
+          "actor": "moko",
+          "text": "料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-think.png",
+            "alt": "やりたいことを考えるモコ"
+          }
+        },
+        {
+          "id": "clarify",
+          "actor": "pura",
+          "text": "計算結果の360は合っていて、点数がゼロになることが予想外なのかな？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "answer",
+          "actor": "moko",
+          "text": "うん。料金と無関係な変更を見つけて、影響を説明したい。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "title": "機能",
+      "steps": [
+        {
+          "id": "capability",
+          "actor": "pura",
+          "text": "計算の結果と、変数など外部の状態への変更を分けて確認できます。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-0",
+          "actor": "moko",
+          "text": "副作用って、関数を使うと眠くなるやつ？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-1",
+          "actor": "pura",
+          "text": "薬じゃないよ。ここでは、値を返す以外に、外の状態へ影響すること。表示、保存、変数の変更などだ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-2",
+          "actor": "moko",
+          "text": "じゃあスプライトを動かすのも副作用？ 作品から全部消す？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-3",
+          "actor": "pura",
+          "text": "必要な働きだよ。大切なのは、何が変わるか分かること。副作用そのものが悪いわけじゃない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-4",
+          "actor": "moko",
+          "text": "「料金を計算する」を呼んだら、点数がゼロになった。これはびっくり。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-5",
+          "actor": "pura",
+          "text": "名前から読めない変更は追いにくいね。計算と画面の更新を分けると、確かめる場所も絞れる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-6",
+          "actor": "moko",
+          "text": "世界中の変数をこっそり読む関数は、材料がカッコに見えないね。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-7",
+          "actor": "pura",
+          "text": "隠れた依存だね。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-8",
+          "actor": "moko",
+          "text": "同じ引数なら、どの関数も同じ結果になるんでしょ？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-9",
+          "actor": "pura",
+          "text": "乱数や現在時刻、外の変数を読むと変わる場合がある。そうした依存を除いた純粋な計算なら予測しやすいよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "feature-10",
+          "actor": "moko",
+          "text": "計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "how",
+          "actor": "moko",
+          "text": "「副作用と状態」を自分でも試したいな。どこを操作して、何を確かめればいいの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "使い方",
+      "steps": [
+        {
+          "id": "prepare",
+          "actor": "pura",
+          "text": "編集中の作品を保存してから「とびだすガイド」をオンにし、追加・選択された講座用スプライトを確認しよう。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。",
+          "placement": {
+            "pura": {
+              "target": "sprite.list",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "sprite.list",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-effects"
+            },
+            {
+              "label": "機能ガイド：ハットと関数",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+            },
+            {
+              "label": "機能ガイド：テスト",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+            }
+          ]
+        },
+        {
+          "id": "practice-0",
+          "actor": "pura",
+          "text": "Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-1",
+          "actor": "moko",
+          "text": "右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-2",
+          "actor": "pura",
+          "text": "その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "practice-3",
+          "actor": "moko",
+          "text": "料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "補足",
+      "steps": [
+        {
+          "id": "question",
+          "actor": "pura",
+          "text": "変化の原因を追いやすい設計は？\nA：計算と表示を分けてつなぐ\nB：計算中に無関係な変数も変える\n自分の答えを考えてから「次」で説明を読もう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "explanation",
+          "actor": "pura",
+          "text": "A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-0",
+          "actor": "pura",
+          "text": "副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "caution-1",
+          "actor": "moko",
+          "text": "この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "takeaway",
+          "actor": "moko",
+          "text": "操作した場所と結果を自分で確かめるね。\n副作用は必要。ただし影響を明示する\n計算と外部への作用を分けて考える\n隠れた共有状態・乱数・時刻に注意",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "stamp": {
+            "src": "assets/moko-celebrate.png",
+            "alt": "確認するポイントを整理したモコ"
+          },
+          "links": [
+            {
+              "label": "この単元の詳しい操作と確認事項",
+              "url": "../index.html#talk-effects"
+            },
+            {
+              "label": "機能ガイド：ハットと関数",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/sprites/#functions"
+            },
+            {
+              "label": "機能ガイド：テスト",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
