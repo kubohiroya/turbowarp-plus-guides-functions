@@ -12,116 +12,147 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 個数と単価を変えても使える料金の計算を作りたい。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: 欲しいのは画面に見せるセリフかな。それとも次の処理で使う数値かな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: 次の処理で使える数値が欲しい。まず3個、単価120で360になるか調べたい。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: 引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: 「料金を計算する」に、お金を入れたらジュースが出た！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: それは自動販売機。ここでは材料を引数で渡して、計算結果を戻り値として受け取ろう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-2
         text: 「料金」のカッコにある個数と単価は、材料の置き場所？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-3
         text: 定義に書く受け取り口が仮引数。呼ぶときに渡す3や120が実引数だよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-4
         text: 3個、1個120円なら360円！ 「360」って言えば、返したことになる？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-5
         text: セリフは画面への表示。戻り値は、呼んだ側が次の計算などに使える結果。行き先が違うんだ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-6
         text: 戻った360を「割引後の料金」の計算に渡せる。仕事をつなげられるね！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-7
         text: 入力と出力をはっきりさせると、つなぎ方も、何を確かめるかも分かりやすい。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-8
         text: でもScratchの標準の定義ブロック、丸い値としては使えないよ？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-9
         text: そのとおり。標準の定義ブロックには戻り値の仕組みがない。値を返す一般の関数と同じだと思わないでね。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-10
         text: 変数で結果を受け渡す方法はあるけど、誰がいつ書くか、約束が必要になるんだね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-11
         text: この練習では標準の定義ブロックから変数「料金」へ結果を書くよ。一般の関数の戻り値と、Scratchでの受け渡し方法を分けて確かめよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「引数と戻り値」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: Gのかたまりにある「料金を計算する 3 120」と、右側の定義を見比べよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: 定義では「個数 × 単価」を計算し、このスプライトの変数「料金」へ書いているね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: Gのかたまりをクリックし、変数「料金」が360になることを確認しよう。最後の「言う」は、その変数を表示する別の処理だよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
         waitFor: advance
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           戻り値について正しい説明は？
@@ -130,19 +161,23 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: A。戻り値は呼び出した側に渡る結果。表示するか、さらに計算するかは、受け取った側が決められるね。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: Scratch標準の定義ブロックは値を返さない。この練習はローカル変数で結果を受け渡す例で、一般の戻り値付き関数とは区別する。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: 同じ変数を複数の処理が書くと結果が混ざる。書き手と読み手、呼び出す順番を決めよう。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -150,17 +185,22 @@ scenes:
           戻り値：呼んだ側が使える結果
           Scratch標準の定義ブロックは値を返さない
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:

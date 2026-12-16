@@ -12,102 +12,129 @@ variables:
 scenes:
   motivation:
     # 1 動機
-    - stage: motivationBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
+        styles: [moko]
         stableId: want
         text: 星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: clarify
         text: 変えたいのは星の見た目かな。それとも、星を並べる手順の読み方かな？
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: answer
         text: 手順を読みやすくしたい。同じ並べ方を、別の個数でも呼びたいんだ。
         waitFor: advance
     - goto: feature
   feature:
     # 2 機能
-    - stage: featureBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: capability
         text: 定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-0
         text: 関数って、算数のテストに出る怖いやつ？ 今日は欠席します！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-1
         text: 出席して。プログラムでは、ひとまとまりの仕事に名前をつけて、呼び出せるようにするんだ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-2
         text: じゃあ「なんかいい感じにする」関数！ これ一本で完成！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-3
         text: 名前があいまいだと、頼む側が困るよ。「星を並べる」なら、何をするか想像できるね。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-4
         text: 仕事を書くのが定義。使うのが呼び出し。レシピを書く人と、注文する人みたい！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-5
         text: そう。呼ぶ場所では、細かい手順より「今、何をしたいか」が見える。これが抽象化の役目だよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-6
         text: 一度しか使わない仕事は、関数にしちゃダメ？
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-7
         text: 一度でも、名前が考えを整理し、手順を読みやすくするなら役に立つ。回数だけでは決めないよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-8
         text: Scratchなら「ブロック定義」だね。「星を並べる」で中の手順を隠せる！
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: feature-9
         text: うん。標準の定義ブロックは、動きなどを行う手続き。値を返す関数との違いも次で扱おう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: feature-10
         text: プラがエディタの外側まで出張した！ 検索欄から「星を並べる」を探してみよう。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: how
         text: 「関数の正体」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
   practice:
     # 3 使い方
-    - stage: practiceBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: prepare
         text: この教材に入っている講座用スプライトを台本の隣にあるスプライトのタブで確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-0
         text: Gの帽子につながった「星を並べる 5 60」を探そう。ここが呼び出しだよ。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-1
         text: 右側の「定義 星を並べる 個数 間隔」を探すね。ここには、受け取った個数だけ星を作る手順がある。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: practice-2
         text: コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えよう。変数「表示した数」は5になる。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: practice-3
         text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
         waitFor: advance
@@ -115,10 +142,13 @@ scenes:
     - goto: more
   more:
     # 4 補足
-    - stage: moreBoard
+    - stage: board
     - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
     - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
+        styles: [pura]
         stableId: question
         text: |-
           呼ぶ場所が読みやすい名前は？
@@ -127,19 +157,23 @@ scenes:
           自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: explanation
         text: A。「星を並べる」は仕事の目的が伝わるね。名前は、あとで読む自分への説明にもなる。
         waitFor: advance
     - Pura.say:
+        styles: [pura]
         stableId: caution-0
         text: 個数と間隔は呼び出しから渡す材料。定義の名前だけを見て、内部の処理まで正しいと判断しないでね。
         waitFor: advance
     - Moko.say:
+        styles: [moko]
         stableId: caution-1
         text: 星は約1.8秒で消える。数えにくい場合は、選択したスプライトの「表示した数」も確認しよう。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
+        styles: [moko]
         stableId: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
@@ -147,17 +181,22 @@ scenes:
           定義と呼び出しを区別する
           再利用に加え、考えを整理するためにも使う
         waitFor: advance
+bubbleStyles:
+  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+  pura: { fillColor: '#cfe2ff' }
+  moko: { fillColor: '#d3f1c8' }
+textStyles:
+  # 上部の見出し。単元名と場面名は variables から表示します。
+  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
   MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-  motivationBoard: { kind: backdrop, name: motivation }
-  featureBoard: { kind: backdrop, name: feature }
-  practiceBoard: { kind: backdrop, name: practice }
-  moreBoard: { kind: backdrop, name: more }
-actors: { Pura: PuraExplain, Moko: MokoThink }
-cover: { backdrop: motivationBoard }
+  board: { kind: backdrop, name: board }
+  Heading: { kind: costume, target: Heading, name: Heading }
+actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+cover: { backdrop: board }
 controls:
   keymaps:
     production:
