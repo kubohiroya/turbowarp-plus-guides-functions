@@ -230,7 +230,7 @@ scenes:
           呼ぶ場所が読みやすい名前は？
           A：星を並べる
           B：処理いろいろその2
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -493,7 +493,7 @@ scenes:
           戻り値について正しい説明は？
           A：呼んだ側が使える結果
           B：画面に言ったセリフそのもの
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -745,7 +745,7 @@ scenes:
           分け方を考えるよい手がかりは？
           A：必ず1ブロックずつにする
           B：目的と、一緒に変わる手順
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1002,7 +1002,7 @@ scenes:
           変化の原因を追いやすい設計は？
           A：計算と表示を分けてつなぐ
           B：計算中に無関係な変数も変える
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1259,7 +1259,7 @@ scenes:
           通常の例に加えて確かめたいのは？
           A：中身を見ず、成功したと思う
           B：0個・1個など境界のケース
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1522,7 +1522,7 @@ scenes:
           リファクタリングに当たるのは？
           A：動きを保ち、仕事を関数に取り出す
           B：勝利条件と得点ルールを変更する
-          自分の答えを考えてから、ステージをクリックするかSpaceキーで説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読もう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1593,7 +1593,6 @@ cover:
 controls:
   keymaps:
     tutorial:
-      Space: null
       ArrowLeft: history.previousAction
       ArrowRight: navigation.nextAction
       ArrowUp: history.previousScene
