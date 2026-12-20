@@ -4,6 +4,7 @@
   "course": "functions",
   "lessons": 6,
   "sources": {
+    "story/assessment-checks.json": "ec87300a82b1852e8b0e3b41059e1ec5c753bcec3cc8f9163415e03bf300932c",
     "scripts/guide-navigation.mjs": "be2490102128d4be70ecb305ce4119b892103891ba6bad480d0a768472956080",
     "story/diagrams.tsv": "1d1feada48e20061aed866fa0c9d14850346d55cdbcd5d93c7c64ac7441b9bc3",
     "story/diagram-frames.json": "0bd07405463455abfa0a2039ecfcdd3b84a9fc776cebe4693917a118308832ee",
@@ -24,7 +25,7 @@
     "story/lessons/functions-refactor.presentation.json": "fd7cc63ce05e6af8b25d6e02baab55e8ecd2fd9395f3061438b68a868e1a9e6a",
     "scripts/build-talk-lessons.ts": "8fe6fce25d095761f0bf4f9f681bf8cb272cb1de84c377ad8b1dae7ff2b95c4e",
     "scripts/build-talk-assets.ts": "5dc575a1fe790eeb380a013124b092877fd728348b319a95bf6895e514ba642b",
-    "scripts/build-lesson-pages.ts": "63ae5e07c1370f9301f324b1fd1b1063a3688ccc4536c4fda178e3f0e15b551a",
+    "scripts/build-lesson-pages.ts": "4d3a418e55e87d22e5c67e5b3a811605ce9cf50d50aa7ac066b5244923a86e9e",
     "scripts/lesson-dsl.ts": "3fa63da96b8fc97692d6978891d200fde74a38b34f1b038faa642dc425a24f1b",
     "story/assets/pura-explain.png": "dba18c3e6a36ad4878ea00ef523facffec7242d4a045935d491852ccd17068c4",
     "story/assets/moko-think.png": "e63c011190b84cdc3acd0edc1737cde517c068e94cebe772e905f81203306831",
@@ -34,11 +35,13 @@
     "exercises/talk/practice.ts": "d2d41d200e1b41e0f31b546ea7092f85b391747905be72cab48663a2c2ae0fc7"
   },
   "files": {
+    "../practice-guide.html": "4b96240e1832f6526c8563b4cf59b69a602ed9522eb5da21ac2007972136cadc",
+    "../learning-path.html": "1b478d2f9fbc999c1e5192a3a6c2dc490635f4c8236f8667b57fc18887e4f15f",
     "diagram-index.js": "06c07dd598753a8385b68a3a46481b107eb8803a4be1b78cd48224a05628d69f",
     "diagram-index.css": "b70f93352b013233fd21de2c9ddfe6066efdc779af08651eb22341364e723b0c",
     "index.json": "975f1e12f75953c8a1c76d3d157b080730bc80ca306b9ae26ab5b20b3056afc4",
-    "index.html": "eab3b941d3c2a62b619d37fec8c9756ef517c941fc35defc63e090dcd6e9ad26",
-    "../index.html": "54a7e6f5624d590170a5588f2d7a2455a54eca6122850e0fd7c00d7302bac3cd",
+    "index.html": "088d9d9620b833e2784ef4468b00dd097767f61750e4e89de21910436739a862",
+    "../index.html": "e388518c6813c65750ac4b816079c4abc951b1050799346f17236d19e4e299d8",
     "practice-checks.json": "ac8e005a1fae58a4a84aa6cc470bb9f14ed177bf23423e424d7aaae2f73d30db",
     "role.json": "d42fc961e75a504dc83b506eadc244763183b0b97d15a808e8aa869c1fd263f0",
     "inputs.json": "19247a23f56730bae1a9bc4ebaf77fd3d96fd32e29def5bd9baf7ff9fe5c58df",
