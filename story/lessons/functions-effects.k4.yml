@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: 関数：副作用と状態
   summary: 計算の結果と、変数など外部の状態への変更を分けて確認できます。
@@ -65,7 +68,14 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: 薬じゃないよ。ここでは、値を返す以外に、外の状態へ影響すること。表示、保存、変数の変更などだ。
+        text:
+          - "薬じゃないよ。ここでは、値を返す以外に、"
+          - span: {text: "外の状態へ影響", style: keyword}
+          - "すること。表示、保存、変数の変更などだ。"
+        figure:
+          asset: figure_functions_effects
+          alt: "副作用と状態の説明図"
+          caption: "副作用と状態"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -200,6 +210,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_functions_effects:
+    kind: image
+    file: figures/effects.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

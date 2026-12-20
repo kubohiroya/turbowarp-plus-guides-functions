@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: 関数：引数と戻り値
   summary: 引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。
@@ -65,7 +68,16 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: それは自動販売機。ここでは材料を引数で渡して、計算結果を戻り値として受け取ろう。
+        text:
+          - "それは自動販売機。ここでは材料を"
+          - span: {text: "引数", style: keyword}
+          - "で渡して、計算結果を"
+          - span: {text: "戻り値", style: keyword}
+          - "として受け取ろう。"
+        figure:
+          asset: figure_functions_inputs
+          alt: "引数と戻り値の説明図"
+          caption: "引数と戻り値"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -205,6 +217,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_functions_inputs:
+    kind: image
+    file: figures/inputs.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }
