@@ -14,6 +14,9 @@ presentation:
   speakers:
     Pura: {name: プラ, side: left}
     Moko: {name: モコ, side: right}
+inlineStyles:
+  keyword: {color: "#1d4ed8", fontWeight: bold}
+  important: {fontWeight: bold}
 variables:
   title: 関数：関数の正体
   summary: 定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。
@@ -65,7 +68,16 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: feature-1
-        text: 出席して。プログラムでは、ひとまとまりの仕事に名前をつけて、呼び出せるようにするんだ。
+        text:
+          - "出席して。プログラムでは、"
+          - span: {text: "ひとまとまりの仕事に名前", style: keyword}
+          - "をつけて、"
+          - span: {text: "呼び出せる", style: keyword}
+          - "ようにするんだ。"
+        figure:
+          asset: figure_functions_role
+          alt: "関数の正体の説明図"
+          caption: "関数の正体"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -201,6 +213,12 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  figure_functions_role:
+    kind: image
+    file: figures/role.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   # 出演者と背景の設定。プラとモコは同じ位置に並びます。
   PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
   MokoThink: { kind: costume, target: Moko, name: MokoThink }

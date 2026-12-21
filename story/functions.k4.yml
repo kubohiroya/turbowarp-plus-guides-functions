@@ -99,7 +99,20 @@ scenes:
         styles:
           - pura
         stableId: functions-role__feature-1
-        text: 出席して。プログラムでは、ひとまとまりの仕事に名前をつけて、呼び出せるようにするんだ。
+        text:
+          - 出席して。プログラムでは、
+          - span:
+              text: ひとまとまりの仕事に名前
+              style: keyword
+          - をつけて、
+          - span:
+              text: 呼び出せる
+              style: keyword
+          - ようにするんだ。
+        figure:
+          asset: figure_functions_role
+          alt: 関数の正体の説明図
+          caption: 関数の正体
         waitFor: advance
     - Moko.say:
         styles:
@@ -357,7 +370,20 @@ scenes:
         styles:
           - pura
         stableId: functions-inputs__feature-1
-        text: それは自動販売機。ここでは材料を引数で渡して、計算結果を戻り値として受け取ろう。
+        text:
+          - それは自動販売機。ここでは材料を
+          - span:
+              text: 引数
+              style: keyword
+          - で渡して、計算結果を
+          - span:
+              text: 戻り値
+              style: keyword
+          - として受け取ろう。
+        figure:
+          asset: figure_functions_inputs
+          alt: 引数と戻り値の説明図
+          caption: 引数と戻り値
         waitFor: advance
     - Moko.say:
         styles:
@@ -620,7 +646,16 @@ scenes:
         styles:
           - pura
         stableId: functions-cohesion__feature-1
-        text: 細切れすぎると、全体を読むために行ったり来たり。長さだけでは良さを決められない。
+        text:
+          - 細切れすぎると、全体を読むために行ったり来たり。
+          - span:
+              text: 長さだけでは良さを決められない
+              style: keyword
+          - 。
+        figure:
+          asset: figure_functions_cohesion
+          alt: どう分ける？の説明図
+          caption: どう分ける？
         waitFor: advance
     - Moko.say:
         styles:
@@ -872,7 +907,16 @@ scenes:
         styles:
           - pura
         stableId: functions-effects__feature-1
-        text: 薬じゃないよ。ここでは、値を返す以外に、外の状態へ影響すること。表示、保存、変数の変更などだ。
+        text:
+          - 薬じゃないよ。ここでは、値を返す以外に、
+          - span:
+              text: 外の状態へ影響
+              style: keyword
+          - すること。表示、保存、変数の変更などだ。
+        figure:
+          asset: figure_functions_effects
+          alt: 副作用と状態の説明図
+          caption: 副作用と状態
         waitFor: advance
     - Moko.say:
         styles:
@@ -1129,7 +1173,20 @@ scenes:
         styles:
           - pura
         stableId: functions-testing__feature-1
-        text: 一例の成功だけでは、すべては保証できないよ。まず入力と結果の約束、つまり契約を考えよう。
+        text:
+          - 一例の成功だけでは、すべては保証できないよ。まず
+          - span:
+              text: 入力と結果の約束
+              style: keyword
+          - 、つまり
+          - span:
+              text: 契約
+              style: keyword
+          - を考えよう。
+        figure:
+          asset: figure_functions_testing
+          alt: どう確かめる？の説明図
+          caption: どう確かめる？
         waitFor: advance
     - Moko.say:
         styles:
@@ -1386,7 +1443,20 @@ scenes:
         styles:
           - pura
         stableId: functions-refactor__feature-1
-        text: それは仕様変更。リファクタリングは、外から見える振る舞いを保ったまま、中の構造を改善することだよ。
+        text:
+          - それは仕様変更。
+          - span:
+              text: リファクタリング
+              style: keyword
+          - は、
+          - span:
+              text: 外から見える振る舞いを保ったまま
+              style: keyword
+          - 、中の構造を改善することだよ。
+        figure:
+          asset: figure_functions_refactor
+          alt: 育てる・直すの説明図
+          caption: 育てる・直す
         waitFor: advance
     - Moko.say:
         styles:
@@ -1600,6 +1670,48 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  figure_functions_role:
+    kind: image
+    file: lessons/figures/role.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_inputs:
+    kind: image
+    file: lessons/figures/inputs.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_cohesion:
+    kind: image
+    file: lessons/figures/cohesion.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_effects:
+    kind: image
+    file: lessons/figures/effects.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_testing:
+    kind: image
+    file: lessons/figures/testing.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_refactor:
+    kind: image
+    file: lessons/figures/refactor.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
 actors:
   Pura: PuraExplain
   Moko: MokoThink
