@@ -5,7 +5,7 @@
   "lessons": 6,
   "sources": {
     "story/assessment-checks.json": "ec87300a82b1852e8b0e3b41059e1ec5c753bcec3cc8f9163415e03bf300932c",
-    "scripts/guide-navigation.mjs": "be2490102128d4be70ecb305ce4119b892103891ba6bad480d0a768472956080",
+    "scripts/guide-navigation.mjs": "fcab233236f265e2dacc75a3bf604dd04c3f6673007fc8da0e42963d36b10691",
     "story/diagrams.tsv": "1d1feada48e20061aed866fa0c9d14850346d55cdbcd5d93c7c64ac7441b9bc3",
     "story/diagram-frames.json": "0bd07405463455abfa0a2039ecfcdd3b84a9fc776cebe4693917a118308832ee",
     "scripts/diagram-index.mjs": "8c8b0be1e9e989bee736240081349582e7a232e07ff08df4b9eada0803854b3a",
@@ -35,13 +35,13 @@
     "exercises/talk/practice.ts": "d2d41d200e1b41e0f31b546ea7092f85b391747905be72cab48663a2c2ae0fc7"
   },
   "files": {
-    "../practice-guide.html": "4b96240e1832f6526c8563b4cf59b69a602ed9522eb5da21ac2007972136cadc",
-    "../learning-path.html": "1b478d2f9fbc999c1e5192a3a6c2dc490635f4c8236f8667b57fc18887e4f15f",
+    "../practice-guide.html": "917e9b0c63921cf513e36a479a4f84827df6fb020561d40e637f2c9e3991e223",
+    "../learning-path.html": "c4efee31f250385d9eee831e8d27bdf459f08689b83b5ab27080908aafa5a90d",
     "diagram-index.js": "06c07dd598753a8385b68a3a46481b107eb8803a4be1b78cd48224a05628d69f",
     "diagram-index.css": "b70f93352b013233fd21de2c9ddfe6066efdc779af08651eb22341364e723b0c",
     "index.json": "975f1e12f75953c8a1c76d3d157b080730bc80ca306b9ae26ab5b20b3056afc4",
-    "index.html": "088d9d9620b833e2784ef4468b00dd097767f61750e4e89de21910436739a862",
-    "../index.html": "e388518c6813c65750ac4b816079c4abc951b1050799346f17236d19e4e299d8",
+    "index.html": "56bd580c4b35103721220835bcb6cff641399ee3f75c3ec9db0f70023d0c1725",
+    "../index.html": "943a5ade5c691619f349a63b19a531e1a8555162cee6d7f4496a17ff6fa91ad2",
     "practice-checks.json": "ac8e005a1fae58a4a84aa6cc470bb9f14ed177bf23423e424d7aaae2f73d30db",
     "role.json": "d42fc961e75a504dc83b506eadc244763183b0b97d15a808e8aa869c1fd263f0",
     "inputs.json": "19247a23f56730bae1a9bc4ebaf77fd3d96fd32e29def5bd9baf7ff9fe5c58df",
