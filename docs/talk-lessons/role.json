@@ -246,6 +246,7 @@
           "id": "feature-10",
           "actor": "moko",
           "text": "プラがエディタの外側まで出張した！ 検索欄から「星を並べる」を探してみよう。",
+          "point": "project.search",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -282,6 +283,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -341,6 +343,9 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えよう。変数「表示した数」は5になる。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -356,6 +361,10 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。",
+          "point": {
+            "block": "call",
+            "input": "count"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

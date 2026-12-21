@@ -282,6 +282,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -326,6 +327,9 @@
           "id": "practice-1",
           "actor": "moko",
           "text": "Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。",
+          "point": {
+            "block": "tkey"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -356,6 +360,9 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。",
+          "point": {
+            "block": "multiply"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
