@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。
+        anchor: want
+        text: "料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。お会計しただけなのに、テストの点が下がったみたいな気分。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 計算結果の360は合っていて、点数がゼロになることが予想外なのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。料金と無関係な変更を見つけて、影響を説明したい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 計算の結果と、変数など外部の状態への変更を分けて確認できます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 副作用って、関数を使うと眠くなるやつ？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "薬じゃないよ。ここでは、値を返す以外に、"
           - span: {text: "外の状態へ影響", style: keyword}
@@ -79,52 +79,52 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: じゃあスプライトを動かすのも副作用？ 作品から全部消す？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: 必要な働きだよ。大切なのは、何が変わるか分かること。副作用そのものが悪いわけじゃない。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: 「料金を計算する」を呼んだら、点数がゼロになった。これはびっくり。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: 名前から読めない変更は追いにくいね。計算と画面の更新を分けると、確かめる場所も絞れる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 世界中の変数をこっそり読む関数は、材料がカッコに見えないね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: 隠れた依存だね。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: 同じ引数なら、どの関数も同じ結果になるんでしょ？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-9
+        anchor: feature-9
         text: 乱数や現在時刻、外の変数を読むと変わる場合がある。そうした依存を除いた純粋な計算なら予測しやすいよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-10
+        anchor: feature-10
         text: 計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「副作用と状態」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -137,31 +137,31 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: {block: key}
         text: Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         point: {block: reset}
         text: 右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         point: {block: reset}
         text: その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。
         waitFor: advance
     - goto: more
@@ -174,7 +174,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           変化の原因を追いやすい設計は？
           A：計算と表示を分けてつなぐ
@@ -183,23 +183,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           副作用は必要。ただし影響を明示する

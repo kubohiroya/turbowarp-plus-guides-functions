@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。
+        anchor: want
+        text: "長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。細かく切りすぎて、パズルのピースみたいになっちゃった。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 短くすること自体より、何をする仕事かを読み取れるようにしたいのかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: そう。星を並べる仕事の中で、一緒に変える部分を探したい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 呼び出しと定義を読み比べ、一緒に理解・変更する手順のまとまりを考えられます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: 短い関数が良いらしいから、全ブロックを一個ずつ定義にしたよ！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "細切れすぎると、全体を読むために行ったり来たり。"
           - span: {text: "長さだけでは良さを決められない", style: keyword}
@@ -79,48 +79,48 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: じゃあ、ゲームを作る処理も、セーブも、音楽も「全部やる」にまとめる！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: 両極端！ 一緒に理解し、一緒に変えたい仕事のまとまりを考えよう。これを凝集度というよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: 「星を並べる」は、並べ方の話。「音量を変える」は、音の話。変更の理由が違うね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: そう。呼ぶ側では並べる意図を示し、中では位置を計算して描く。必要ならその手順も分けよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 引数が十個になったら、全部カッコに詰めればいい？
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: 必要な材料か見直す合図だね。ただし「何個以内なら正解」という万能な数字はないよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: 個数と間隔なら、並べ方を試せる。練習ブロックの呼び出しが読める！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-9
+        anchor: feature-9
         point: {block: call}
         text: 講座用スプライトの呼び出しにある個数か間隔を一つ変えてみよう。会話を先へ進める操作は操作結果の正誤を判定しないよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「どう分ける？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -133,29 +133,29 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         point: {block: call}
         text: Gの呼び出しと「星を並べる」の定義を見比べよう。定義には、初期位置、繰り返し、間隔の移動がある。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         text: 個数5・間隔60で実行し、五つの星が横に並ぶことを確かめるね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 元の60へ戻し、どの手順が「並べ方」の仕事に含まれるかを説明してみるね。必要なら定義と呼び出しを分割画面に並べよう。
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
@@ -169,7 +169,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           分け方を考えるよい手がかりは？
           A：必ず1ブロックずつにする
@@ -178,23 +178,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: B。目的が一つに説明でき、一緒に変える手順がまとまると読みやすい。分けた後も全体の流れを読もう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: ブロック数だけを目安に分割しない。引数・変更する状態・呼び出す順番も確認する。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           まとまりのある仕事を、目的が伝わる名前に

@@ -34,17 +34,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n1 ", { variable: motivation_title }] }] } } }
     - Moko.say:
         styles: [moko]
-        stableId: want
-        text: 星を並べる処理を整理したいけれど、動きまで変えてしまいそう。
+        anchor: want
+        text: "星を並べる処理を整理したいけれど、動きまで変えてしまいそう。部屋の片づけで、大事なものまで捨てちゃいそうな気分。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: clarify
+        anchor: clarify
         text: 今回保ちたい動きは、星の数と間隔、それから消える時間でよいかな？
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: answer
+        anchor: answer
         text: うん。五つ、間隔60、同じ時間で消えることを保って、名前を読みやすくしたい。
         waitFor: advance
     - goto: feature
@@ -57,17 +57,17 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n2 ", { variable: feature_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: capability
+        anchor: capability
         text: 変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えられます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-0
+        anchor: feature-0
         text: リファクタリングしたよ！ 星を並べるゲームが、巨大ロボに変身！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-1
+        anchor: feature-1
         text:
           - "それは仕様変更。"
           - span: {text: "リファクタリング", style: keyword}
@@ -81,57 +81,57 @@ scenes:
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-2
+        anchor: feature-2
         text: まず現状を確かめる。次に名前を直す。もう一度確かめる。小さく進めるんだね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-3
+        anchor: feature-3
         text: そう。関数を取り出すなら、必要な入力や、変わる状態を確認してから移す。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-4
+        anchor: feature-4
         text: 似たコードを二つ発見！ 即座に共通関数にしよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-5
+        anchor: feature-5
         text: 同じ知識やルールを表す重複かな？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合うよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-6
+        anchor: feature-6
         text: 割引の計算と、ゲームのダメージ計算。掛け算が似ていても、変わる理由は違うかも。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-7
+        anchor: feature-7
         text: いい例だね。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直そう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-8
+        anchor: feature-8
         text: 動作確認と、差分を見る作業を組み合わせたいな。Gitなら何を変えたか読み返せる。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-9
+        anchor: feature-9
         text: ただしGitだけで正しさは分からない。テストや観察と一緒に使う。機能追加と構造整理も分けて進めよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: feature-10
+        anchor: feature-10
         text: 関数は短くするための呪文じゃない。読めて、確かめられて、変えやすい仕事の約束！
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: feature-11
+        anchor: feature-11
         text: 自分の作品から、目的を一言で言える仕事を一つ探そう。入力、結果、影響を説明できたら、最初の一歩だよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: how
+        anchor: how
         text: 「育てる・直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
         waitFor: advance
     - goto: practice
@@ -144,29 +144,29 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n3 ", { variable: practice_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: prepare
+        anchor: prepare
         point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-0
+        anchor: practice-0
         text: Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-1
+        anchor: practice-1
         point: {block: def}
         text: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: practice-2
+        anchor: practice-2
         text: 呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行しよう。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: practice-3
+        anchor: practice-3
         text: 星の数・間隔・消える動きが変更前と同じか比べるね。数やルールを変えたい場合は、別の変更として記録しよう。
         waitFor: advance
     - goto: more
@@ -179,7 +179,7 @@ scenes:
     - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: ["\n4 ", { variable: more_title }] }] } } }
     - Pura.say:
         styles: [pura]
-        stableId: question
+        anchor: question
         text: |-
           リファクタリングに当たるのは？
           A：動きを保ち、仕事を関数に取り出す
@@ -188,23 +188,23 @@ scenes:
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: explanation
+        anchor: explanation
         text: A。外から見た振る舞いを保つ構造の改善だね。変更前後を確認し、小さく進めよう。
         waitFor: advance
     - Pura.say:
         styles: [pura]
-        stableId: caution-0
+        anchor: caution-0
         text: 似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合がある。
         waitFor: advance
     - Moko.say:
         styles: [moko]
-        stableId: caution-1
+        anchor: caution-1
         text: Gitの差分は何を変えたかを示す。正しさの確認には、実行結果やテストも組み合わせよう。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
-        stableId: takeaway
+        anchor: takeaway
         text: |-
           操作した場所と結果を自分で確かめるね。
           振る舞いを保つ、小さな構造の改善
