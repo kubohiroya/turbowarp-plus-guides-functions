@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 星を並べる処理を整理したいけれど、動きまで変えてしまいそう。
+        text: "星を並べる処理を整理したいけれど、動きまで変えてしまいそう。部屋の片づけで、大事なものまで捨てちゃいそうな気分。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

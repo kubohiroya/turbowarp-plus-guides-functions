@@ -46,7 +46,7 @@ scenes:
         styles:
           - moko
         anchor: functions-role__want
-        text: 星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。
+        text: 星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。名前は「星ならべ名人」でどうかな。
         waitFor: advance
     - Pura.say:
         styles:
@@ -317,7 +317,7 @@ scenes:
         styles:
           - moko
         anchor: functions-inputs__want
-        text: 個数と単価を変えても使える料金の計算を作りたい。
+        text: 個数と単価を変えても使える料金の計算を作りたい。おやつ代の計算にも使えそう。
         waitFor: advance
     - Pura.say:
         styles:
@@ -593,7 +593,7 @@ scenes:
         styles:
           - moko
         anchor: functions-cohesion__want
-        text: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。
+        text: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。細かく切りすぎて、パズルのピースみたいになっちゃった。
         waitFor: advance
     - Pura.say:
         styles:
@@ -854,7 +854,7 @@ scenes:
         styles:
           - moko
         anchor: functions-effects__want
-        text: 料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。
+        text: 料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。お会計しただけなのに、テストの点が下がったみたいな気分。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1120,7 +1120,7 @@ scenes:
         styles:
           - moko
         anchor: functions-testing__want
-        text: 料金が一度360になっただけで、計算が正しいと言ってよいか迷っている。
+        text: 料金が一度360になっただけで、計算が正しいと言ってよいか迷っている。一回当たっただけで、占い師を名乗るのは早いよね。
         waitFor: advance
     - Pura.say:
         styles:
@@ -1390,7 +1390,7 @@ scenes:
         styles:
           - moko
         anchor: functions-refactor__want
-        text: 星を並べる処理を整理したいけれど、動きまで変えてしまいそう。
+        text: 星を並べる処理を整理したいけれど、動きまで変えてしまいそう。部屋の片づけで、大事なものまで捨てちゃいそうな気分。
         waitFor: advance
     - Pura.say:
         styles:

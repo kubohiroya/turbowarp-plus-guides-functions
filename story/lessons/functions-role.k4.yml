@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。
+        text: "星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。名前は「星ならべ名人」でどうかな。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

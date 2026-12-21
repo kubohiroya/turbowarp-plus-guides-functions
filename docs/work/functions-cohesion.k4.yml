@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。
+        text: "長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。細かく切りすぎて、パズルのピースみたいになっちゃった。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
