@@ -297,6 +297,7 @@
           "id": "prepare",
           "actor": "pura",
           "text": "講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。",
+          "point": "code.workspace",
           "placement": {
             "pura": {
               "target": "sprite.list",
@@ -356,6 +357,9 @@
           "id": "practice-2",
           "actor": "pura",
           "text": "Gのかたまりをクリックし、変数「料金」が360になることを確認しよう。最後の「言う」は、その変数を表示する別の処理だよ。",
+          "point": {
+            "block": "key"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -371,6 +375,10 @@
           "id": "practice-3",
           "actor": "moko",
           "text": "最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。",
+          "point": {
+            "block": "call",
+            "input": "count"
+          },
           "placement": {
             "pura": {
               "target": "code.workspace",

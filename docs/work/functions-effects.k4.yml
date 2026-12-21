@@ -138,21 +138,25 @@ scenes:
     - Pura.say:
         styles: [pura]
         stableId: prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: practice-0
+        point: {block: key}
         text: Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         stableId: practice-1
+        point: {block: reset}
         text: 右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         stableId: practice-2
+        point: {block: reset}
         text: その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。
         waitFor: advance
     - Moko.say:

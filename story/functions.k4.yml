@@ -166,6 +166,7 @@ scenes:
         styles:
           - moko
         stableId: functions-role__feature-10
+        point: project.search
         text: プラがエディタの外側まで出張した！ 検索欄から「星を並べる」を探してみよう。
         waitFor: advance
     - Moko.say:
@@ -201,6 +202,7 @@ scenes:
         styles:
           - pura
         stableId: functions-role__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
@@ -219,12 +221,17 @@ scenes:
         styles:
           - pura
         stableId: functions-role__practice-2
+        point:
+          block: key
         text: コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えよう。変数「表示した数」は5になる。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: functions-role__practice-3
+        point:
+          block: call
+          input: count
         text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
         waitFor: advance
     - broadcastMessageAndWait: functions-role__講座の操作を確かめる
@@ -478,6 +485,7 @@ scenes:
         styles:
           - pura
         stableId: functions-inputs__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
@@ -496,12 +504,17 @@ scenes:
         styles:
           - pura
         stableId: functions-inputs__practice-2
+        point:
+          block: key
         text: Gのかたまりをクリックし、変数「料金」が360になることを確認しよう。最後の「言う」は、その変数を表示する別の処理だよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: functions-inputs__practice-3
+        point:
+          block: call
+          input: count
         text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
         waitFor: advance
     - goto: functions-inputs__more
@@ -703,6 +716,8 @@ scenes:
         styles:
           - pura
         stableId: functions-cohesion__feature-9
+        point:
+          block: call
         text: 講座用スプライトの呼び出しにある個数か間隔を一つ変えてみよう。会話を先へ進める操作は操作結果の正誤を判定しないよ。
         waitFor: advance
     - Moko.say:
@@ -738,12 +753,15 @@ scenes:
         styles:
           - pura
         stableId: functions-cohesion__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: functions-cohesion__practice-0
+        point:
+          block: call
         text: Gの呼び出しと「星を並べる」の定義を見比べよう。定義には、初期位置、繰り返し、間隔の移動がある。
         waitFor: advance
     - Moko.say:
@@ -1005,24 +1023,31 @@ scenes:
         styles:
           - pura
         stableId: functions-effects__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: functions-effects__practice-0
+        point:
+          block: key
         text: Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         stableId: functions-effects__practice-1
+        point:
+          block: reset
         text: 右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         stableId: functions-effects__practice-2
+        point:
+          block: reset
         text: その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。
         waitFor: advance
     - Moko.say:
@@ -1275,6 +1300,7 @@ scenes:
         styles:
           - pura
         stableId: functions-testing__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
@@ -1287,6 +1313,8 @@ scenes:
         styles:
           - moko
         stableId: functions-testing__practice-1
+        point:
+          block: tkey
         text: Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。
         waitFor: advance
     - Pura.say:
@@ -1299,6 +1327,8 @@ scenes:
         styles:
           - moko
         stableId: functions-testing__practice-3
+        point:
+          block: multiply
         text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
         waitFor: advance
     - goto: functions-testing__more
@@ -1551,6 +1581,7 @@ scenes:
         styles:
           - pura
         stableId: functions-refactor__prepare
+        point: code.workspace
         text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
         waitFor: advance
     - Pura.say:
@@ -1563,6 +1594,8 @@ scenes:
         styles:
           - moko
         stableId: functions-refactor__practice-1
+        point:
+          block: def
         text: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
         waitFor: advance
     - Pura.say:
