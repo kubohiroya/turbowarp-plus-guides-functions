@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。
+        text: "料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。お会計しただけなのに、テストの点が下がったみたいな気分。"
         waitFor: advance
     - Pura.say:
         styles: [pura]

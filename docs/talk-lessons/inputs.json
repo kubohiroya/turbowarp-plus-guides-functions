@@ -25,7 +25,7 @@
         {
           "id": "want",
           "actor": "moko",
-          "text": "個数と単価を変えても使える料金の計算を作りたい。",
+          "text": "個数と単価を変えても使える料金の計算を作りたい。おやつ代の計算にも使えそう。",
           "placement": {
             "pura": {
               "target": "code.workspace",

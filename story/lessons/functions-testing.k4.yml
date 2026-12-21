@@ -35,7 +35,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: 料金が一度360になっただけで、計算が正しいと言ってよいか迷っている。
+        text: "料金が一度360になっただけで、計算が正しいと言ってよいか迷っている。一回当たっただけで、占い師を名乗るのは早いよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
