@@ -478,6 +478,10 @@
             {
               "label": "機能ガイド：テスト",
               "url": "https://kubohiroya.github.io/turbowarp-plus-guides-intro/features/testing/#workflow"
+            },
+            {
+              "label": "次の講座：プラとモコのリファクタリング講座",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-refactoring/talk-lessons/"
             }
           ]
         }
