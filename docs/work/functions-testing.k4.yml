@@ -153,17 +153,29 @@ scenes:
         anchor: practice-1
         point: {block: tkey}
         text: Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。
+        figure:
+          asset: blocks_testing_t
+          alt: "Tの台本。料金の記録を空にした後、個数0・1・3で料金を計算し、そのたびに「料金を料金の記録に追加する」。追加する三つのブロックが赤い枠で囲まれています。"
+          caption: "Tの台本で結果をリストへ追加する三か所（赤い枠）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         text: リストの1番目から順に、期待値0・120・360と照合しよう。「確認結果」の文は最後の料金だけを調べているので、リストも読む必要がある。
+        figure:
+          asset: blocks_testing_check
+          alt: "Tの台本。最後の「もし 料金＝360 なら／でなければ」が赤い枠で囲まれています。ここでは最後の料金が360かどうかだけを調べ、確認結果を書きます。"
+          caption: "確認結果を決める「もし 料金＝360 なら」（赤い枠）。調べるのは最後の料金だけ"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
         point: {block: multiply}
         text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
+        figure:
+          asset: blocks_testing_multiply
+          alt: "「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」の中の掛け算が赤い枠で囲まれています。"
+          caption: "わざと変えて戻すのは定義の掛け算（赤い枠）"
         waitFor: advance
     - goto: more
   more:
@@ -215,6 +227,25 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_testing_t:
+    kind: image
+    file: figures/blocks/testing-t.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_testing_check:
+    kind: image
+    file: figures/blocks/testing-check.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_testing_multiply:
+    kind: image
+    file: figures/blocks/testing-multiply.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_testing:
     kind: image
     file: figures/testing.svg

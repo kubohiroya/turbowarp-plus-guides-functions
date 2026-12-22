@@ -30,20 +30,20 @@
     "scripts/build-dsl-lessons.ts": "4b400ea6c7413acf694f7e3a25d5e57cd5f1e5da80e28b9f8cb71d6a0856140b",
     "scripts/lesson-dsl.ts": "150e5215ceac9769265a4ea183071104838e5bf3d4dd65143fb45700858a83ae",
     "story/course.json": "2e1a95dcee3839483f734e30fc804f04466dd32b47b52e31e5bef0ed040b3cdb",
-    "story/lessons/functions-role.k4.yml": "735a605fbcaeb7914d8def2d406912994d6a5898759dd11769ed1082e801e8d0",
-    "story/lessons/functions-inputs.k4.yml": "5b2a73f465b8fbfcb7754ed359942bf1ba881e674958d4141575871bc9d88bf8",
-    "story/lessons/functions-cohesion.k4.yml": "d1b51a45270748efa8ea0de720b6c2e7d7694dd305e8c9b27c26b4fc9a6f7839",
-    "story/lessons/functions-effects.k4.yml": "b24020d3268c3bc81c494f0f86b4fa228de9f69a0e693bf98ea29ed406ad246f",
-    "story/lessons/functions-testing.k4.yml": "b018e4414320446ace0b6054d166f18ae282b2c6dd758343414365b539de5296",
-    "story/lessons/functions-refactor.k4.yml": "d92a1201516fbab772567323dda30f5c96435ecb898e6a4e7aa6f7b902d76a2b",
-    "story/functions.k4.yml": "63568ce1c5ee0ee94706d879cada40c5906d791dda469be00826730ca366b846"
+    "story/lessons/functions-role.k4.yml": "a0ea960459dcce46a9b4f9d6d4ee99daf7dd98d55b127d30586ca57d75a56841",
+    "story/lessons/functions-inputs.k4.yml": "c2d3ef868e3149898d3fc0b9bae18d7e886efd3fac21c520562776e9c6a1b89c",
+    "story/lessons/functions-cohesion.k4.yml": "7956eb2f7b2f02af75842b7e23b7fc358dee3e738451a2d006bc9bf21644c251",
+    "story/lessons/functions-effects.k4.yml": "cf0e30ca6319f7033827df287800ef55fafe041be00361c10ebef6ff3a9335c9",
+    "story/lessons/functions-testing.k4.yml": "82c81e05274240c1ca5cdab2e021787a8e6cf715aeb065530cc66364a9c630f0",
+    "story/lessons/functions-refactor.k4.yml": "145f6c0d63e29b22d1ac30fd4a14de9ca772a143c72af92f9a8e1ac70621b0e1",
+    "story/functions.k4.yml": "459d8e14001e9916352ef75944e5e7536196176cd415a4dfc8832584bd295010"
   },
   "artifact": {
     "filename": "functions-4.0.sb3",
-    "bytes": 138087,
-    "sha256": "ae76d6d0167527f3456a4329fa765534e65ad35e66f695dc5897ed6d8f06022f",
+    "bytes": 164985,
+    "sha256": "5270eb75e58d4daffd52f573e1b2f61de278093c46c24f3f03430127d284fd2b",
     "source": "story/functions.k4.yml",
-    "sourceSha256": "63568ce1c5ee0ee94706d879cada40c5906d791dda469be00826730ca366b846",
+    "sourceSha256": "459d8e14001e9916352ef75944e5e7536196176cd415a4dfc8832584bd295010",
     "sections": 24,
     "speeches": 157,
     "targets": [
@@ -63,10 +63,10 @@
   "artifacts": [
     {
       "filename": "functions-role-4.0.sb3",
-      "bytes": 89665,
-      "sha256": "f1c8b83c3ffeaa1a757b258e6e0204c184354bd0e07f72e6cd696cab54f8dae9",
+      "bytes": 97172,
+      "sha256": "bfbbfe677b1021415f2d092dac4ee62806d3d1d47825d18a2cb09b02ce898490",
       "source": "story/lessons/functions-role.k4.yml",
-      "sourceSha256": "735a605fbcaeb7914d8def2d406912994d6a5898759dd11769ed1082e801e8d0",
+      "sourceSha256": "a0ea960459dcce46a9b4f9d6d4ee99daf7dd98d55b127d30586ca57d75a56841",
       "sections": 4,
       "speeches": 26,
       "targets": [
@@ -80,10 +80,10 @@
     },
     {
       "filename": "functions-inputs-4.0.sb3",
-      "bytes": 89193,
-      "sha256": "4242bd42683f2651198e5d41b07917eb94b9b206d1b176f376516775823c2fa4",
+      "bytes": 95091,
+      "sha256": "757e19ac51252760ef11380d8c7691fd9c95322518fbb54b9f2e85e5d759804f",
       "source": "story/lessons/functions-inputs.k4.yml",
-      "sourceSha256": "5b2a73f465b8fbfcb7754ed359942bf1ba881e674958d4141575871bc9d88bf8",
+      "sourceSha256": "c2d3ef868e3149898d3fc0b9bae18d7e886efd3fac21c520562776e9c6a1b89c",
       "sections": 4,
       "speeches": 27,
       "targets": [
@@ -97,10 +97,10 @@
     },
     {
       "filename": "functions-cohesion-4.0.sb3",
-      "bytes": 89489,
-      "sha256": "dfbd6ed110d15afb39e66e8553dd1626b894e8d38bf7715c0ae747af028adfbf",
+      "bytes": 96161,
+      "sha256": "f5cc4a9e78a633e6c4ec572fa4082f9677272ca16179fe7cfdbcfa1c8cd5079a",
       "source": "story/lessons/functions-cohesion.k4.yml",
-      "sourceSha256": "d1b51a45270748efa8ea0de720b6c2e7d7694dd305e8c9b27c26b4fc9a6f7839",
+      "sourceSha256": "7956eb2f7b2f02af75842b7e23b7fc358dee3e738451a2d006bc9bf21644c251",
       "sections": 4,
       "speeches": 25,
       "targets": [
@@ -114,10 +114,10 @@
     },
     {
       "filename": "functions-effects-4.0.sb3",
-      "bytes": 89245,
-      "sha256": "5f04bbb07c6ffe648cad8161602211d293aaa492f5f3850dd0dce9d3a64bb3c1",
+      "bytes": 94117,
+      "sha256": "fe9e7b4cd622beebcc5739844a2bc866b23eba5cecc3e4e69032069eb42a8b9b",
       "source": "story/lessons/functions-effects.k4.yml",
-      "sourceSha256": "b24020d3268c3bc81c494f0f86b4fa228de9f69a0e693bf98ea29ed406ad246f",
+      "sourceSha256": "cf0e30ca6319f7033827df287800ef55fafe041be00361c10ebef6ff3a9335c9",
       "sections": 4,
       "speeches": 26,
       "targets": [
@@ -131,10 +131,10 @@
     },
     {
       "filename": "functions-testing-4.0.sb3",
-      "bytes": 89367,
-      "sha256": "6fa2dc9e63313a5da219dd9ac0c9e76d8dd78cf8f427e165106b7705c2cef548",
+      "bytes": 97680,
+      "sha256": "8aa6ce29a0adb6794266209852c50408a66aba61d3afcd2be97a6362b06f3361",
       "source": "story/lessons/functions-testing.k4.yml",
-      "sourceSha256": "b018e4414320446ace0b6054d166f18ae282b2c6dd758343414365b539de5296",
+      "sourceSha256": "82c81e05274240c1ca5cdab2e021787a8e6cf715aeb065530cc66364a9c630f0",
       "sections": 4,
       "speeches": 26,
       "targets": [
@@ -148,10 +148,10 @@
     },
     {
       "filename": "functions-refactor-4.0.sb3",
-      "bytes": 89558,
-      "sha256": "b1d749d50e71daeafdc0b533b1bb9dbe643b0cea0e40675862c36c728c4c0e17",
+      "bytes": 96055,
+      "sha256": "ba58729250b15d8ebca55e825a0ebb80c7aebb929008a9f23d3b627b3809fac8",
       "source": "story/lessons/functions-refactor.k4.yml",
-      "sourceSha256": "d92a1201516fbab772567323dda30f5c96435ecb898e6a4e7aa6f7b902d76a2b",
+      "sourceSha256": "145f6c0d63e29b22d1ac30fd4a14de9ca772a143c72af92f9a8e1ac70621b0e1",
       "sections": 4,
       "speeches": 27,
       "targets": [
@@ -165,10 +165,10 @@
     },
     {
       "filename": "functions-4.0.sb3",
-      "bytes": 138087,
-      "sha256": "ae76d6d0167527f3456a4329fa765534e65ad35e66f695dc5897ed6d8f06022f",
+      "bytes": 164985,
+      "sha256": "5270eb75e58d4daffd52f573e1b2f61de278093c46c24f3f03430127d284fd2b",
       "source": "story/functions.k4.yml",
-      "sourceSha256": "63568ce1c5ee0ee94706d879cada40c5906d791dda469be00826730ca366b846",
+      "sourceSha256": "459d8e14001e9916352ef75944e5e7536196176cd415a4dfc8832584bd295010",
       "sections": 24,
       "speeches": 157,
       "targets": [

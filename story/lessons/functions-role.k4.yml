@@ -148,11 +148,19 @@ scenes:
         styles: [pura]
         anchor: practice-0
         text: Gの帽子につながった「星を並べる 5 60」を探そう。ここが呼び出しだよ。
+        figure:
+          asset: blocks_role_call
+          alt: "「gキーが押されたとき」の台本。もしの中にある「星を並べる 5 60」が赤い枠で囲まれています。"
+          caption: "Gの台本にある呼び出し「星を並べる 5 60」（赤い枠）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         text: 右側の「定義 星を並べる 個数 間隔」を探すね。ここには、受け取った個数だけ星を作る手順がある。
+        figure:
+          asset: blocks_role_definition
+          alt: "「定義 星を並べる 個数 間隔」の台本。隠す、変数の初期化、位置の設定の後に、クローンを作って横へ動かす繰り返しがあります。定義の帽子と繰り返しが赤い枠で囲まれています。"
+          caption: "定義「星を並べる 個数 間隔」と、個数だけ繰り返す部分（赤い枠）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -165,6 +173,10 @@ scenes:
         anchor: practice-3
         point: {block: call, input: count}
         text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
+        figure:
+          asset: blocks_role_change
+          alt: "上はGの台本で、呼び出し「星を並べる 5 60」が赤い枠で囲まれています。下は変えない定義「星を並べる 個数 間隔」の台本です。"
+          caption: "5を3へ変えるのは呼び出し（赤い枠）。下の定義はそのまま"
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - goto: more
@@ -217,6 +229,25 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_role_call:
+    kind: image
+    file: figures/blocks/role-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_role_definition:
+    kind: image
+    file: figures/blocks/role-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_role_change:
+    kind: image
+    file: figures/blocks/role-change.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_role:
     kind: image
     file: figures/role.svg

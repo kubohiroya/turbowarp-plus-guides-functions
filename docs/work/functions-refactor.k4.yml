@@ -158,11 +158,19 @@ scenes:
         anchor: practice-1
         point: {block: def}
         text: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
+        figure:
+          asset: blocks_refactor_definition
+          alt: "「定義 星を並べる 個数 間隔」の台本。定義の帽子が赤い枠で囲まれています。中の手順は変えません。"
+          caption: "名前を変える定義ブロック（赤い枠）。右クリックのメニューから編集する"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         text: 呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行しよう。
+        figure:
+          asset: blocks_refactor_call
+          alt: "Gの台本。名前を変える前の呼び出し「星を並べる 5 60」が赤い枠で囲まれています。名前を変えると、ここも新しい名前になります。"
+          caption: "新しい名前が反映される呼び出し（赤い枠。図は変更前の名前）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -219,6 +227,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_refactor_definition:
+    kind: image
+    file: figures/blocks/refactor-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_refactor_call:
+    kind: image
+    file: figures/blocks/refactor-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_refactor:
     kind: image
     file: figures/refactor.svg
