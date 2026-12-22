@@ -152,11 +152,19 @@ scenes:
         styles: [pura]
         anchor: practice-0
         text: Gのかたまりにある「料金を計算する 3 120」と、右側の定義を見比べよう。
+        figure:
+          asset: blocks_inputs_pair
+          alt: "上はGの台本で「料金を計算する 3 120」が赤い枠、下は「定義 料金を計算する 個数 単価」の帽子が赤い枠です。呼び出しの3と120が、定義の個数と単価に渡ります。"
+          caption: "呼び出しと定義（赤い枠：料金を計算する 3 120・定義の帽子）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         text: 定義では「個数 × 単価」を計算し、このスプライトの変数「料金」へ書いているね。
+        figure:
+          asset: blocks_inputs_result
+          alt: "「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」が赤い枠で囲まれています。"
+          caption: "結果を変数「料金」へ書くブロック（赤い枠）"
         waitFor: advance
     - Pura.say:
         styles: [pura]
@@ -169,6 +177,10 @@ scenes:
         anchor: practice-3
         point: {block: call, input: count}
         text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
+        figure:
+          asset: blocks_inputs_count
+          alt: "Gの台本。点数を9にした後の「料金を計算する 3 120」が赤い枠で囲まれ、最後に料金を言います。"
+          caption: "最初の引数3を1や0へ変える呼び出し（赤い枠）"
         waitFor: advance
     - goto: more
   more:
@@ -220,6 +232,25 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_inputs_pair:
+    kind: image
+    file: figures/blocks/inputs-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_inputs_result:
+    kind: image
+    file: figures/blocks/inputs-result.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_inputs_count:
+    kind: image
+    file: figures/blocks/inputs-count.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_inputs:
     kind: image
     file: figures/inputs.svg

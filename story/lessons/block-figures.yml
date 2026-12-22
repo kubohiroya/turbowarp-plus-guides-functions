@@ -1,0 +1,136 @@
+# 会話に添えるブロック図の定義です。npm run figures:blocks で figures/blocks/*.svg を作ります
+# （Playwright が要ります。入っていなければ先に npm i --no-save playwright）。
+# 図は練習作品のブロックを Plus Editor で描き、そのまま静的な SVG に写したものです。PNG は使いません。
+#
+# anchors: 図を添えるセリフ。project: ブロックを読む作品。target: スプライト名。
+# parts: 上から並べる台本。script は帽子ブロックから下まで、block はそのブロックだけ。
+# highlight: 赤い枠で囲むブロック。opcode（カテゴリなしの名前でもよい）・hat（所属する台本の
+#            帽子ブロック）・label（値の一致）・has（値の一部）・nth（何番目か、0から）で選びます。
+output: figures/blocks
+figures:
+  role:
+    - anchors: [practice-0]
+      file: role-call.svg
+      project: docs/work/functions-role-4.0.sb3
+      target: 講座：関数の正体
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: Gの台本にある呼び出し「星を並べる 5 60」（赤い枠）
+      alt: 「gキーが押されたとき」の台本。もしの中にある「星を並べる 5 60」が赤い枠で囲まれています。
+    - anchors: [practice-1]
+      file: role-definition.svg
+      project: docs/work/functions-role-4.0.sb3
+      target: 講座：関数の正体
+      parts: [{script: {opcode: procedures_definition}}]
+      highlight: [{opcode: procedures_definition}, {opcode: repeat}]
+      caption: 定義「星を並べる 個数 間隔」と、個数だけ繰り返す部分（赤い枠）
+      alt: 「定義 星を並べる 個数 間隔」の台本。隠す、変数の初期化、位置の設定の後に、クローンを作って横へ動かす繰り返しがあります。定義の帽子と繰り返しが赤い枠で囲まれています。
+    - anchors: [practice-3]
+      file: role-change.svg
+      project: docs/work/functions-role-4.0.sb3
+      target: 講座：関数の正体
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: procedures_definition}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 5を3へ変えるのは呼び出し（赤い枠）。下の定義はそのまま
+      alt: 上はGの台本で、呼び出し「星を並べる 5 60」が赤い枠で囲まれています。下は変えない定義「星を並べる 個数 間隔」の台本です。
+  inputs:
+    - anchors: [practice-0]
+      file: inputs-pair.svg
+      project: docs/work/functions-inputs-4.0.sb3
+      target: 講座：引数と戻り値
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: procedures_definition}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}, {opcode: procedures_definition}]
+      caption: 呼び出しと定義（赤い枠：料金を計算する 3 120・定義の帽子）
+      alt: 上はGの台本で「料金を計算する 3 120」が赤い枠、下は「定義 料金を計算する 個数 単価」の帽子が赤い枠です。呼び出しの3と120が、定義の個数と単価に渡ります。
+    - anchors: [practice-1]
+      file: inputs-result.svg
+      project: docs/work/functions-inputs-4.0.sb3
+      target: 講座：引数と戻り値
+      parts: [{script: {opcode: procedures_definition}}]
+      highlight: [{opcode: setvariableto, label: 料金, hat: {opcode: procedures_definition}}]
+      caption: 結果を変数「料金」へ書くブロック（赤い枠）
+      alt: 「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」が赤い枠で囲まれています。
+    - anchors: [practice-3]
+      file: inputs-count.svg
+      project: docs/work/functions-inputs-4.0.sb3
+      target: 講座：引数と戻り値
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 最初の引数3を1や0へ変える呼び出し（赤い枠）
+      alt: Gの台本。点数を9にした後の「料金を計算する 3 120」が赤い枠で囲まれ、最後に料金を言います。
+  effects:
+    - anchors: [practice-0]
+      file: effects-g.svg
+      project: docs/work/functions-effects-4.0.sb3
+      target: 講座：副作用と状態
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: setvariableto, label: 点数, hat: {opcode: whenkeypressed, label: g}}, {opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: Gの台本（赤い枠：点数を9にする・料金を計算する 3 120）
+      alt: Gの台本。最初の「点数を9にする」と、その次の「料金を計算する 3 120」が赤い枠で囲まれています。
+    - anchors: [practice-1, practice-2]
+      file: effects-side.svg
+      project: docs/work/functions-effects-4.0.sb3
+      target: 講座：副作用と状態
+      parts: [{script: {opcode: procedures_definition}}]
+      highlight: [{opcode: setvariableto, label: 点数, hat: {opcode: procedures_definition}}]
+      caption: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
+      alt: 「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。
+  cohesion:
+    - anchors: [practice-0]
+      file: cohesion-pair.svg
+      project: docs/work/functions-cohesion-4.0.sb3
+      target: 講座：どう分ける？
+      parts: [{script: {opcode: whenkeypressed, label: g}}, {script: {opcode: procedures_definition}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}, {opcode: gotoxy, hat: {opcode: procedures_definition}}, {opcode: repeat}]
+      caption: 呼び出しと並べ方の手順（赤い枠：呼び出し・初期位置・繰り返し）
+      alt: 上はGの台本で「星を並べる 5 60」が赤い枠。下は定義の台本で、初期位置へ行くブロックと、クローンを作って間隔だけ動く繰り返しが赤い枠です。
+    - anchors: [practice-2]
+      file: cohesion-gap.svg
+      project: docs/work/functions-cohesion-4.0.sb3
+      target: 講座：どう分ける？
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 間隔60を40へ変える呼び出し（赤い枠）
+      alt: Gの台本。「星を並べる 5 60」が赤い枠で囲まれています。2番目の値が間隔です。
+  testing:
+    - anchors: [practice-1]
+      file: testing-t.svg
+      project: docs/work/functions-testing-4.0.sb3
+      target: 講座：どう確かめる？
+      parts: [{script: {opcode: whenkeypressed, label: t}}]
+      highlight: [{opcode: addtolist, nth: 0}, {opcode: addtolist, nth: 1}, {opcode: addtolist, nth: 2}]
+      caption: Tの台本で結果をリストへ追加する三か所（赤い枠）
+      alt: Tの台本。料金の記録を空にした後、個数0・1・3で料金を計算し、そのたびに「料金を料金の記録に追加する」。追加する三つのブロックが赤い枠で囲まれています。
+    - anchors: [practice-2]
+      file: testing-check.svg
+      project: docs/work/functions-testing-4.0.sb3
+      target: 講座：どう確かめる？
+      parts: [{script: {opcode: whenkeypressed, label: t}}]
+      highlight: [{opcode: if_else}]
+      caption: 確認結果を決める「もし 料金＝360 なら」（赤い枠）。調べるのは最後の料金だけ
+      alt: Tの台本。最後の「もし 料金＝360 なら／でなければ」が赤い枠で囲まれています。ここでは最後の料金が360かどうかだけを調べ、確認結果を書きます。
+    - anchors: [practice-3]
+      file: testing-multiply.svg
+      project: docs/work/functions-testing-4.0.sb3
+      target: 講座：どう確かめる？
+      parts: [{script: {opcode: procedures_definition}}]
+      highlight: [{opcode: multiply}]
+      caption: わざと変えて戻すのは定義の掛け算（赤い枠）
+      alt: 「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」の中の掛け算が赤い枠で囲まれています。
+  refactor:
+    - anchors: [practice-1]
+      file: refactor-definition.svg
+      project: docs/work/functions-refactor-4.0.sb3
+      target: 講座：育てる・直す
+      parts: [{script: {opcode: procedures_definition}}]
+      highlight: [{opcode: procedures_definition}]
+      caption: 名前を変える定義ブロック（赤い枠）。右クリックのメニューから編集する
+      alt: 「定義 星を並べる 個数 間隔」の台本。定義の帽子が赤い枠で囲まれています。中の手順は変えません。
+    - anchors: [practice-2]
+      file: refactor-call.svg
+      project: docs/work/functions-refactor-4.0.sb3
+      target: 講座：育てる・直す
+      parts: [{script: {opcode: whenkeypressed, label: g}}]
+      highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}]
+      caption: 新しい名前が反映される呼び出し（赤い枠。図は変更前の名前）
+      alt: Gの台本。名前を変える前の呼び出し「星を並べる 5 60」が赤い枠で囲まれています。名前を変えると、ここも新しい名前になります。

@@ -210,12 +210,20 @@ scenes:
           - pura
         anchor: functions-role__practice-0
         text: Gの帽子につながった「星を並べる 5 60」を探そう。ここが呼び出しだよ。
+        figure:
+          asset: blocks_role_call
+          alt: 「gキーが押されたとき」の台本。もしの中にある「星を並べる 5 60」が赤い枠で囲まれています。
+          caption: Gの台本にある呼び出し「星を並べる 5 60」（赤い枠）
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: functions-role__practice-1
         text: 右側の「定義 星を並べる 個数 間隔」を探すね。ここには、受け取った個数だけ星を作る手順がある。
+        figure:
+          asset: blocks_role_definition
+          alt: 「定義 星を並べる 個数 間隔」の台本。隠す、変数の初期化、位置の設定の後に、クローンを作って横へ動かす繰り返しがあります。定義の帽子と繰り返しが赤い枠で囲まれています。
+          caption: 定義「星を並べる 個数 間隔」と、個数だけ繰り返す部分（赤い枠）
         waitFor: advance
     - Pura.say:
         styles:
@@ -233,6 +241,10 @@ scenes:
           block: call
           input: count
         text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
+        figure:
+          asset: blocks_role_change
+          alt: 上はGの台本で、呼び出し「星を並べる 5 60」が赤い枠で囲まれています。下は変えない定義「星を並べる 個数 間隔」の台本です。
+          caption: 5を3へ変えるのは呼び出し（赤い枠）。下の定義はそのまま
         waitFor: advance
     - broadcastMessageAndWait: functions-role__講座の操作を確かめる
     - goto: functions-role__more
@@ -493,12 +505,20 @@ scenes:
           - pura
         anchor: functions-inputs__practice-0
         text: Gのかたまりにある「料金を計算する 3 120」と、右側の定義を見比べよう。
+        figure:
+          asset: blocks_inputs_pair
+          alt: 上はGの台本で「料金を計算する 3 120」が赤い枠、下は「定義 料金を計算する 個数 単価」の帽子が赤い枠です。呼び出しの3と120が、定義の個数と単価に渡ります。
+          caption: 呼び出しと定義（赤い枠：料金を計算する 3 120・定義の帽子）
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: functions-inputs__practice-1
         text: 定義では「個数 × 単価」を計算し、このスプライトの変数「料金」へ書いているね。
+        figure:
+          asset: blocks_inputs_result
+          alt: 「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」が赤い枠で囲まれています。
+          caption: 結果を変数「料金」へ書くブロック（赤い枠）
         waitFor: advance
     - Pura.say:
         styles:
@@ -516,6 +536,10 @@ scenes:
           block: call
           input: count
         text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
+        figure:
+          asset: blocks_inputs_count
+          alt: Gの台本。点数を9にした後の「料金を計算する 3 120」が赤い枠で囲まれ、最後に料金を言います。
+          caption: 最初の引数3を1や0へ変える呼び出し（赤い枠）
         waitFor: advance
     - goto: functions-inputs__more
   functions-inputs__more:
@@ -763,6 +787,10 @@ scenes:
         point:
           block: call
         text: Gの呼び出しと「星を並べる」の定義を見比べよう。定義には、初期位置、繰り返し、間隔の移動がある。
+        figure:
+          asset: blocks_cohesion_pair
+          alt: 上はGの台本で「星を並べる 5 60」が赤い枠。下は定義の台本で、初期位置へ行くブロックと、クローンを作って間隔だけ動く繰り返しが赤い枠です。
+          caption: 呼び出しと並べ方の手順（赤い枠：呼び出し・初期位置・繰り返し）
         waitFor: advance
     - Moko.say:
         styles:
@@ -775,6 +803,10 @@ scenes:
           - pura
         anchor: functions-cohesion__practice-2
         text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
+        figure:
+          asset: blocks_cohesion_gap
+          alt: Gの台本。「星を並べる 5 60」が赤い枠で囲まれています。2番目の値が間隔です。
+          caption: 間隔60を40へ変える呼び出し（赤い枠）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1033,6 +1065,10 @@ scenes:
         point:
           block: key
         text: Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。
+        figure:
+          asset: blocks_effects_g
+          alt: Gの台本。最初の「点数を9にする」と、その次の「料金を計算する 3 120」が赤い枠で囲まれています。
+          caption: Gの台本（赤い枠：点数を9にする・料金を計算する 3 120）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1041,6 +1077,10 @@ scenes:
         point:
           block: reset
         text: 右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。
+        figure:
+          asset: blocks_effects_side
+          alt: 「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。
+          caption: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
         waitFor: advance
     - Pura.say:
         styles:
@@ -1049,6 +1089,10 @@ scenes:
         point:
           block: reset
         text: その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。
+        figure:
+          asset: blocks_effects_side
+          alt: 「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。
+          caption: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
         waitFor: advance
     - Moko.say:
         styles:
@@ -1316,12 +1360,20 @@ scenes:
         point:
           block: tkey
         text: Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。
+        figure:
+          asset: blocks_testing_t
+          alt: Tの台本。料金の記録を空にした後、個数0・1・3で料金を計算し、そのたびに「料金を料金の記録に追加する」。追加する三つのブロックが赤い枠で囲まれています。
+          caption: Tの台本で結果をリストへ追加する三か所（赤い枠）
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: functions-testing__practice-2
         text: リストの1番目から順に、期待値0・120・360と照合しよう。「確認結果」の文は最後の料金だけを調べているので、リストも読む必要がある。
+        figure:
+          asset: blocks_testing_check
+          alt: Tの台本。最後の「もし 料金＝360 なら／でなければ」が赤い枠で囲まれています。ここでは最後の料金が360かどうかだけを調べ、確認結果を書きます。
+          caption: 確認結果を決める「もし 料金＝360 なら」（赤い枠）。調べるのは最後の料金だけ
         waitFor: advance
     - Moko.say:
         styles:
@@ -1330,6 +1382,10 @@ scenes:
         point:
           block: multiply
         text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
+        figure:
+          asset: blocks_testing_multiply
+          alt: 「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」の中の掛け算が赤い枠で囲まれています。
+          caption: わざと変えて戻すのは定義の掛け算（赤い枠）
         waitFor: advance
     - goto: functions-testing__more
   functions-testing__more:
@@ -1597,12 +1653,20 @@ scenes:
         point:
           block: def
         text: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
+        figure:
+          asset: blocks_refactor_definition
+          alt: 「定義 星を並べる 個数 間隔」の台本。定義の帽子が赤い枠で囲まれています。中の手順は変えません。
+          caption: 名前を変える定義ブロック（赤い枠）。右クリックのメニューから編集する
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: functions-refactor__practice-2
         text: 呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行しよう。
+        figure:
+          asset: blocks_refactor_call
+          alt: Gの台本。名前を変える前の呼び出し「星を並べる 5 60」が赤い枠で囲まれています。名前を変えると、ここも新しい名前になります。
+          caption: 新しい名前が反映される呼び出し（赤い枠。図は変更前の名前）
         waitFor: advance
     - Moko.say:
         styles:
@@ -1703,9 +1767,45 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  blocks_role_call:
+    kind: image
+    file: lessons/figures/blocks/role-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_role_definition:
+    kind: image
+    file: lessons/figures/blocks/role-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_role_change:
+    kind: image
+    file: lessons/figures/blocks/role-change.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_role:
     kind: image
     file: lessons/figures/role.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_inputs_pair:
+    kind: image
+    file: lessons/figures/blocks/inputs-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_inputs_result:
+    kind: image
+    file: lessons/figures/blocks/inputs-result.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_inputs_count:
+    kind: image
+    file: lessons/figures/blocks/inputs-count.svg
     delivery: embedded
     loading: eager
     retention: story
@@ -1715,9 +1815,33 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  blocks_cohesion_pair:
+    kind: image
+    file: lessons/figures/blocks/cohesion-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_cohesion_gap:
+    kind: image
+    file: lessons/figures/blocks/cohesion-gap.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_cohesion:
     kind: image
     file: lessons/figures/cohesion.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_effects_g:
+    kind: image
+    file: lessons/figures/blocks/effects-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_effects_side:
+    kind: image
+    file: lessons/figures/blocks/effects-side.svg
     delivery: embedded
     loading: eager
     retention: story
@@ -1727,9 +1851,39 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  blocks_testing_t:
+    kind: image
+    file: lessons/figures/blocks/testing-t.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_testing_check:
+    kind: image
+    file: lessons/figures/blocks/testing-check.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_testing_multiply:
+    kind: image
+    file: lessons/figures/blocks/testing-multiply.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_testing:
     kind: image
     file: lessons/figures/testing.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_refactor_definition:
+    kind: image
+    file: lessons/figures/blocks/refactor-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_refactor_call:
+    kind: image
+    file: lessons/figures/blocks/refactor-call.svg
     delivery: embedded
     loading: eager
     retention: story

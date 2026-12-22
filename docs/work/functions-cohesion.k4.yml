@@ -142,6 +142,10 @@ scenes:
         anchor: practice-0
         point: {block: call}
         text: Gの呼び出しと「星を並べる」の定義を見比べよう。定義には、初期位置、繰り返し、間隔の移動がある。
+        figure:
+          asset: blocks_cohesion_pair
+          alt: "上はGの台本で「星を並べる 5 60」が赤い枠。下は定義の台本で、初期位置へ行くブロックと、クローンを作って間隔だけ動く繰り返しが赤い枠です。"
+          caption: "呼び出しと並べ方の手順（赤い枠：呼び出し・初期位置・繰り返し）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -152,6 +156,10 @@ scenes:
         styles: [pura]
         anchor: practice-2
         text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
+        figure:
+          asset: blocks_cohesion_gap
+          alt: "Gの台本。「星を並べる 5 60」が赤い枠で囲まれています。2番目の値が間隔です。"
+          caption: "間隔60を40へ変える呼び出し（赤い枠）"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -209,6 +217,19 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+  blocks_cohesion_pair:
+    kind: image
+    file: figures/blocks/cohesion-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_cohesion_gap:
+    kind: image
+    file: figures/blocks/cohesion-gap.svg
+    delivery: embedded
+    loading: eager
+    retention: story
   figure_functions_cohesion:
     kind: image
     file: figures/cohesion.svg
