@@ -1,0 +1,28 @@
+name: Graph traversal and transformations
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'docs/map/**'
+      - 'scripts/build-map.py'
+      - 'tests/map.py'
+      - 'tests/map.mjs'
+      - '.github/workflows/map.yml'
+permissions:
+  contents: read
+jobs:
+  map:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build-map.py && git diff --exit-code docs/map
+      - run: node tests/map.mjs
+      - run: pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/map.py

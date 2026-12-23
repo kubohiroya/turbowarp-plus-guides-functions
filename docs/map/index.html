@@ -1,0 +1,67 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地図を変えたら、どうなる？｜プラとモコの関数教室</title><link rel="stylesheet" href="map.css"></head>
+<body><turbowarp-plus-header family-only data-guide-family><a href="https://kubohiroya.github.io/turbowarp-plus-packages/" style="display:block;padding:.5rem 1rem;font:600 .92rem/1.6 system-ui,sans-serif">TurboWarp Plus</a></turbowarp-plus-header><script type="module" data-guide-family src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script><main><div role="navigation" aria-label="上位の目次" data-guide-up style="display:flex;flex-wrap:wrap;gap:.25rem .6rem;align-items:center;margin:0 0 1rem;font:600 .92rem/2 system-ui,sans-serif"><a href="https://kubohiroya.github.io/turbowarp-plus-packages/courses.html">全講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a href="https://kubohiroya.github.io/turbowarp-plus-guides-intro/talk-lessons/specialists.html">専門講座一覧</a><span aria-hidden="true" style="opacity:.6">›</span><a data-catalog href="../index.html">講座トップ</a></div>
+<header><small>関数教室　発展実習　｜　50分 × 4</small>
+<h1>地図を変えたら、どうなる？</h1>
+<p>モコ「Aから会場Eに行きたい。いちばん近いのはどっち？」<br>プラ「ここでは道を1本通ると1分。地図上の線の長さと、通る道の本数を分けて考えよう」</p>
+<nav><a href="#logic">集合と論理</a><a href="#count">数え方と確率</a><a href="#search">探索と証明</a><a href="#cg">座標変換</a></nav></header>
+<section id="logic"><h2>1　どこからでも言える？</h2>
+<p>5地点を結ぶ道はすべて両方向に通れる。自分自身に戻る道と、同じ2地点を結ぶ複数の道は使わない。Aから直接行ける地点は、どれもDから直接行けるだろうか。</p>
+<div class="pair"><figure><svg id="map" viewBox="-200 -150 400 300" role="img" aria-label="5地点の道。選択した道は実線で表示"></svg><figcaption>線を引くには右または下の道を選ぶ。</figcaption></figure>
+<div><fieldset><legend>道をつなぐ・外す</legend><div id="roads"></div></fieldset>
+<button id="reset">初期の地図</button> <button id="empty">全て外す</button>
+<p>道を変えると、下の確率・探索・変換図も更新される。探索は最初からやり直す。</p></div></div>
+<p><b>P(x)</b> は「Aとxに道がある」、<b>Q(x)</b> は「Dとxに道がある」。道ABは関係の組 (A,B) と (B,A) を表す。下の集合P、Qはそれぞれの条件を満たす地点の集まり。</p>
+<output id="sets"></output>
+<table><caption>各地点での真偽　○ 真 ／ × 偽</caption><thead><tr><th>x</th><th>P</th><th>Q</th><th>P∧Q</th><th>P∨Q</th><th>P⇒Q</th></tr></thead><tbody id="truth"></tbody></table>
+<output id="witness"></output>
+<p>モコ「道CDだけ外したら、どこが反例になる？」　プラ「Pが真でQが偽の行を探そう。反例がなくても、逆のQ⇒Pまで言えるかな？」</p>
+<details><summary>解答と確認の目安</summary>初期はP＝{B,C}、Q＝{B,C,E}。P⊆Qだが、逆はEが反例。CDを外すとCはPだけに属する。Pが偽の行ではP⇒Qは真。Pが空のときも全地点で成立する。自分の言葉で条件を書き、反例を1地点示せれば達成。</details></section>
+<section id="count"><h2>2　道を1本引く確率は？</h2>
+<p>モコ「AからBとBからAで、道は2本？」　プラ「出発と到着の順番を区別する場合と、区別しない場合を比べよう」</p>
+<label><input id="ordered" type="checkbox"> 向きを区別して数える</label>
+<div id="pairs"></div><output id="chance"></output>
+<p>別々の2地点をすべての組から等確率で選び、直接結ぶ道があれば当たり。選んだ組を毎回戻す。青緑の●は当たり、白の○は外れ。向きを区別したとき、当たる確率も2倍になる？</p>
+<button id="draw">1回引く</button> <button id="many">100回引く</button> <button id="zero">試行を消す</button>
+<output id="trials"></output>
+<details><summary>解答と確認の目安</summary>異なる2地点の順列は5×4＝20。組合せは各組を2回数えているので20÷2＝10。初期は5/10＝10/20。100回の当たり回数の期待値は50回だが、毎回50回とは限らない。道を1本減らしたときの分子・分母と試行結果の違いを説明しよう。</details></section>
+<section id="search"><h2>3　行き止まりと輪があっても探せる？</h2>
+<p>モコ「Aを出発して、同じ道をぐるぐる回らない？」　プラ「発見したときに印を付けよう。次は待ち行列の先頭を取り出すよ」</p>
+<p>幅優先探索では、出発点Aを距離0で登録。1手ごとに先頭の地点から隣をアルファベット順に調べ、未発見なら距離を1増やして末尾に追加する。行き先の確認後も全域を調べる。</p>
+<div class="pair"><figure><svg id="tree" viewBox="-200 -150 400 300" role="img" aria-label="点線は地図の道、太線は発見に使った道"></svg><figcaption>太線は発見に使った道。円内の数字はAからの距離。</figcaption></figure>
+<div><output id="state"></output><button id="next">1手進む</button> <button id="end">最後まで</button> <button id="start">開始に戻る</button></div></div>
+<output id="path"></output>
+<p>初期の地図でDを最初に見つけるのはBとCのどちら？　CDを外して木にし、次にDEも外して孤立したEを調べる。Cから先に調べると最短距離も変わるだろうか。</p>
+<details><summary>解答　地図と探索木の違い</summary>初期の地図にはA–B–D–C–Aの閉路がある。Aからの探索木にはAB、AC、BD、DEが残る。BとCの順を入れ替えるとDの親は変わるが距離は同じ。元の地図が連結なら探索木は全域木になる。非連結ならAを含む部分だけを覆う。初期の地図からCDを除くと、元の地図も連結で閉路のない木になる。</details>
+<h3>「必ず正しい」と言うには</h3>
+<p>モコ「5地点の地図を1,024通り全部試せたら、どんな大きさでも大丈夫？」　プラ「6地点についてはまだ何も試していないね。大きさに依存しない理由を探そう」</p>
+<details><summary>停止性　有限のグラフを前提にする</summary>発見印は行列に入れると同時に付け、消さない。同じ地点は2回入らない。地点がn個なら取り出しは高々n回。各回に調べる隣も有限だから必ず停止する。印を付けずにABだけの地図をたどり続ける場合と比べよう。</details>
+<details><summary>正当性　最短距離についての帰納法</summary>
+<p>前提は有限のグラフで、どの道も費用1。記録した距離は親をたどれば実際に通れる道の本数なので、真の最短距離より小さくはならない。</p>
+<p>基底　距離0はAだけで、最初に0で登録する。</p>
+<p>帰納段階　距離kの全地点が正しく登録され、距離kより小さい層の処理を終えたとする。先入れ先出しなので、距離kの全地点を取り出すまで、新しく末尾に入れた距離k+1の地点は取り出されない。最短距離がk+1の任意の地点vには、最短経路上に距離kの直前の地点uがある。uを調べるとき、vは初めてk+1で登録されるか、同じ層の別の地点から既にk+1で登録されている。こうして次の層も正しい。</p>
+<p>よって到達可能な全地点が最短距離で見つかる。終了時に未発見なら到達不能。道ごとに所要時間が違えば、最少本数が最短時間とは限らない。AEが10分、AB・BD・DEが各1分ならどうか。</p></details>
+<p>発展　画面では各地点から全地点を候補として調べる。全域に届く場合はn²回の隣接判定。隣接リストと定数時間の発見判定・待ち行列操作なら、地点n、道mで時間O(n＋m)、探索の補助領域O(n)。画面の履歴保存やScratchのリスト内検索は別に考える。</p>
+<p><a href="https://kubohiroya.github.io/turbowarp-plus-guides-state-design/algorithms/">配列の探索実習</a>と比べ、「調べる候補」と「繰り返しが終わる理由」を説明しよう。</p></section>
+<section id="cg"><h2>4　回してから伸ばす？　伸ばしてから回す？</h2>
+<p>モコ「地図を回しても、道をたどる順番は同じだよね」　プラ「じゃあ、回転と横への拡大の順を替えても、会場は同じ場所に来る？」</p>
+<p>右がxの正、上がyの正。原点から地点への矢印を列ベクトルで表す。原点のまわりに反時計回りに90°回すRと、横だけk倍にするSを使う。</p>
+<label>地点 <select id="point"><option>E</option><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+<label>横の倍率 k <select id="factor"><option>2</option><option>1</option></select></label>
+<div id="formula"></div>
+<p>まず終点を2通り予想しよう。行列と列ベクトルの積では、上の行と座標を掛けて足すと新しいx、下の行から新しいyが求まる。積の右側から作用する。</p>
+<button id="show">予想を確かめる</button>
+<div id="figures" hidden><div class="pair"><figure><figcaption>回転 → 横に拡大　SR</figcaption><svg viewBox="-165 -165 330 330" id="sr" role="img" aria-label="回転してから拡大した地図"></svg><output id="srText"></output></figure>
+<figure><figcaption>横に拡大 → 回転　RS</figcaption><svg viewBox="-165 -165 330 330" id="rs" role="img" aria-label="拡大してから回転した地図"></svg><output id="rsText"></output></figure></div><p>点線は元の地図、実線は変換後。原点からの矢印が選んだ地点の位置ベクトル。</p></div>
+<details><summary>解答と確認の目安</summary>E＝(3,1)のとき、k＝2ならSRは(−2,3)、RSは(−1,6)。この1例で「いつでも順番を替えられる」という主張を否定できる。k＝1ならSが恒等変換なので全地点で一致する。座標が変わっても接続関係と道の本数は変わらない。</details>
+</section>
+<section><h2>ブロックで確かめる</h2>
+<a class="go" target="_blank" rel="noopener" href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;screen=editor&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-plus-guides-functions%2Fmap%2Fmap.sb3">Editorで地図を開く</a>　<a href="map.sb3" download>SB3を保存</a>
+<p>作品は初期の地図から始まる。このページの変更は自動では移らない。「実行画面を開く」から緑の旗を押し、ステージを選んでスペースを1回ずつ押す。待ち行列が空になるまで5手。発見順と道の数は同じ行を対応させて読む。</p>
+<p>ステージのリスト「隣接先」は上からA〜Eの順。DEを外すには4行目のBCEをBCに、5行目のDを空文字にし、旗を押し直す。両方向を必ず一緒に変える。初期の地図に戻すにはBCEとDに戻す。</p>
+<p>数字1で地点Eを回転してから横2倍、2で横2倍してから回転。動きが止まってから次を押す。1目盛は21歩。地点Eのコードで、回転時に元のxを一時保存する理由を説明しよう。</p></section>
+<section><h2>先生へ　配当と採点例</h2>
+<p>各回50分。予想10分、ペアで操作20分、反例や根拠の説明15分、振り返り5分。各回で入力・結果・理由を一組提出させる。</p>
+<p>探索の説明は4点満点。初期・未到達の実行結果を記録して1点。発見印と回数の上限による停止性で1点。基底と先入れ先出しによる帰納段階で1点。実際の経路と未到達の結論、等費用の前提で1点。5地点の全10本の道を有無で分けた2¹⁰例を調べても、実行結果だけなら1点まで。</p>
+<p>J17-CSのDS（離散構造）、AL（グラフ探索）、IS（探索問題の定式化）への導入。GVの座標変換のうち2次元を扱う。列ベクトルの読み方、行列積、恒等変換は理解を支える補助内容。3次元変換、投影、線形代数全体の履修やJ17-CSの全要件達成は含めない。</p></section>
+</main><script type="module" src="lab.mjs"></script></body></html>
