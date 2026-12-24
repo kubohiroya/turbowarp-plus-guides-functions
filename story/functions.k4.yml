@@ -401,8 +401,8 @@ scenes:
           - として受け取ろう。
         figure:
           asset: figure_functions_inputs
-          alt: 引数と戻り値の説明図
-          caption: 引数と戻り値
+          alt: 一般の関数は3と120から360を計算し、戻り値として呼んだ側へ渡す。この練習の定義ブロックは360を変数「料金」に書き、呼んだ側がその変数を読む。
+          caption: 戻り値と、変数で受け渡す方法
         waitFor: advance
     - Moko.say:
         styles:
@@ -965,8 +965,8 @@ scenes:
           - すること。表示、保存、変数の変更などだ。
         figure:
           asset: figure_functions_effects
-          alt: 副作用と状態の説明図
-          caption: 副作用と状態
+          alt: 「料金を計算する」は3×120を計算して料金を360にするほか、点数も9から0に変えている。料金は頼んだ結果、点数は予想外の変更。
+          caption: 計算のほかに、何が変わる？
         waitFor: advance
     - Moko.say:
         styles:
