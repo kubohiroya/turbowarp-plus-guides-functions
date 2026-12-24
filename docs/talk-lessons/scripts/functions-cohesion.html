@@ -151,104 +151,110 @@
 <span class="ln" id="L151">151</span>        styles: [moko]
 <span class="ln" id="L152">152</span>        anchor: practice-1
 <span class="ln" id="L153">153</span>        text: 個数5・間隔60で実行し、五つの星が横に並ぶことを確かめるね。
-<span class="ln" id="L154">154</span>        waitFor: advance
-</div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--practice-2">会話で読む</a><span class="ln" id="L155">155</span>    - Pura.say:
-<span class="ln" id="L156">156</span>        styles: [pura]
-<span class="ln" id="L157">157</span>        anchor: practice-2
-<span class="ln" id="L158">158</span>        text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
-<span class="ln" id="L159">159</span>        figure:
-<span class="ln" id="L160">160</span>          asset: blocks_cohesion_gap
-<span class="ln" id="L161">161</span>          alt: &quot;Gの台本。「星を並べる 5 60」が赤い枠で囲まれています。2番目の値が間隔です。&quot;
-<span class="ln" id="L162">162</span>          caption: &quot;間隔60を40へ変える呼び出し（赤い枠）&quot;
-<span class="ln" id="L163">163</span>        waitFor: advance
-</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--practice-3">会話で読む</a><span class="ln" id="L164">164</span>    - Moko.say:
-<span class="ln" id="L165">165</span>        styles: [moko]
-<span class="ln" id="L166">166</span>        anchor: practice-3
-<span class="ln" id="L167">167</span>        text: 元の60へ戻し、どの手順が「並べ方」の仕事に含まれるかを説明してみるね。必要なら定義と呼び出しを分割画面に並べよう。
-<span class="ln" id="L168">168</span>        waitFor: advance
-</div><span class="ln" id="L169">169</span>    - broadcastMessageAndWait: 講座の操作を確かめる
-<span class="ln" id="L170">170</span>    - goto: more
-<span class="ln" id="L171">171</span><span id="scene-more"></span>  more:
-<span class="ln" id="L172">172</span>    # 4 補足
-<span class="ln" id="L173">173</span>    - stage: board
-<span class="ln" id="L174">174</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L175">175</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L176">176</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L177">177</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--question">会話で読む</a><span class="ln" id="L178">178</span>    - Pura.say:
-<span class="ln" id="L179">179</span>        styles: [pura]
-<span class="ln" id="L180">180</span>        anchor: question
-<span class="ln" id="L181">181</span>        text: |-
-<span class="ln" id="L182">182</span>          分け方を考えるよい手がかりは？
-<span class="ln" id="L183">183</span>          A：必ず1ブロックずつにする
-<span class="ln" id="L184">184</span>          B：目的と、一緒に変わる手順
-<span class="ln" id="L185">185</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L186">186</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--explanation">会話で読む</a><span class="ln" id="L187">187</span>    - Pura.say:
-<span class="ln" id="L188">188</span>        styles: [pura]
-<span class="ln" id="L189">189</span>        anchor: explanation
-<span class="ln" id="L190">190</span>        text: B。目的が一つに説明でき、一緒に変える手順がまとまると読みやすい。分けた後も全体の流れを読もう。
-<span class="ln" id="L191">191</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--caution-0">会話で読む</a><span class="ln" id="L192">192</span>    - Pura.say:
-<span class="ln" id="L193">193</span>        styles: [pura]
-<span class="ln" id="L194">194</span>        anchor: caution-0
-<span class="ln" id="L195">195</span>        text: ブロック数だけを目安に分割しない。引数・変更する状態・呼び出す順番も確認する。
-<span class="ln" id="L196">196</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--caution-1">会話で読む</a><span class="ln" id="L197">197</span>    - Moko.say:
-<span class="ln" id="L198">198</span>        styles: [moko]
-<span class="ln" id="L199">199</span>        anchor: caution-1
-<span class="ln" id="L200">200</span>        text: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
-<span class="ln" id="L201">201</span>        waitFor: advance
-</div><span class="ln" id="L202">202</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--takeaway">会話で読む</a><span class="ln" id="L203">203</span>    - Moko.say:
-<span class="ln" id="L204">204</span>        styles: [moko]
-<span class="ln" id="L205">205</span>        anchor: takeaway
-<span class="ln" id="L206">206</span>        text: |-
-<span class="ln" id="L207">207</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L208">208</span>          まとまりのある仕事を、目的が伝わる名前に
-<span class="ln" id="L209">209</span>          変更の理由が違う仕事は分離を検討
-<span class="ln" id="L210">210</span>          細分化しすぎて全体を読みにくくしない
-<span class="ln" id="L211">211</span>        waitFor: advance
-</div><span class="ln" id="L212">212</span>bubbleStyles:
-<span class="ln" id="L213">213</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L214">214</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L215">215</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L216">216</span>textStyles:
-<span class="ln" id="L217">217</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L218">218</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L219">219</span>assets:
-<span class="ln" id="L220">220</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L221">221</span>  blocks_cohesion_pair:
-<span class="ln" id="L222">222</span>    kind: image
-<span class="ln" id="L223">223</span>    file: figures/blocks/cohesion-pair.svg
-<span class="ln" id="L224">224</span>    delivery: embedded
-<span class="ln" id="L225">225</span>    loading: eager
-<span class="ln" id="L226">226</span>    retention: story
-<span class="ln" id="L227">227</span>  blocks_cohesion_gap:
-<span class="ln" id="L228">228</span>    kind: image
-<span class="ln" id="L229">229</span>    file: figures/blocks/cohesion-gap.svg
-<span class="ln" id="L230">230</span>    delivery: embedded
-<span class="ln" id="L231">231</span>    loading: eager
-<span class="ln" id="L232">232</span>    retention: story
-<span class="ln" id="L233">233</span>  figure_functions_cohesion:
+<span class="ln" id="L154">154</span>        figure:
+<span class="ln" id="L155">155</span>          asset: result_cohesion_practice_1
+<span class="ln" id="L156">156</span>          alt: &quot;ステージに、五つの星が同じ間隔で横に並ぶ。&quot;
+<span class="ln" id="L157">157</span>          caption: &quot;個数5・間隔60で並んだ星&quot;
+<span class="ln" id="L158">158</span>        waitFor: advance
+</div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--practice-2">会話で読む</a><span class="ln" id="L159">159</span>    - Pura.say:
+<span class="ln" id="L160">160</span>        styles: [pura]
+<span class="ln" id="L161">161</span>        anchor: practice-2
+<span class="ln" id="L162">162</span>        text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
+<span class="ln" id="L163">163</span>        figure:
+<span class="ln" id="L164">164</span>          asset: result_cohesion_practice_2
+<span class="ln" id="L165">165</span>          alt: &quot;呼び出しの二つ目の値が40に変わり、赤い枠で囲まれている。ステージの五つの星は、間が狭くなっている。&quot;
+<span class="ln" id="L166">166</span>          caption: &quot;間隔を40に変えた後：数は同じで、間が狭い&quot;
+<span class="ln" id="L167">167</span>        waitFor: advance
+</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--practice-3">会話で読む</a><span class="ln" id="L168">168</span>    - Moko.say:
+<span class="ln" id="L169">169</span>        styles: [moko]
+<span class="ln" id="L170">170</span>        anchor: practice-3
+<span class="ln" id="L171">171</span>        text: 元の60へ戻し、どの手順が「並べ方」の仕事に含まれるかを説明してみるね。必要なら定義と呼び出しを分割画面に並べよう。
+<span class="ln" id="L172">172</span>        waitFor: advance
+</div><span class="ln" id="L173">173</span>    - broadcastMessageAndWait: 講座の操作を確かめる
+<span class="ln" id="L174">174</span>    - goto: more
+<span class="ln" id="L175">175</span><span id="scene-more"></span>  more:
+<span class="ln" id="L176">176</span>    # 4 補足
+<span class="ln" id="L177">177</span>    - stage: board
+<span class="ln" id="L178">178</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L179">179</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L180">180</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L181">181</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--question">会話で読む</a><span class="ln" id="L182">182</span>    - Pura.say:
+<span class="ln" id="L183">183</span>        styles: [pura]
+<span class="ln" id="L184">184</span>        anchor: question
+<span class="ln" id="L185">185</span>        text: |-
+<span class="ln" id="L186">186</span>          分け方を考えるよい手がかりは？
+<span class="ln" id="L187">187</span>          A：必ず1ブロックずつにする
+<span class="ln" id="L188">188</span>          B：目的と、一緒に変わる手順
+<span class="ln" id="L189">189</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L190">190</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--explanation">会話で読む</a><span class="ln" id="L191">191</span>    - Pura.say:
+<span class="ln" id="L192">192</span>        styles: [pura]
+<span class="ln" id="L193">193</span>        anchor: explanation
+<span class="ln" id="L194">194</span>        text: B。目的が一つに説明でき、一緒に変える手順がまとまると読みやすい。分けた後も全体の流れを読もう。
+<span class="ln" id="L195">195</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--caution-0">会話で読む</a><span class="ln" id="L196">196</span>    - Pura.say:
+<span class="ln" id="L197">197</span>        styles: [pura]
+<span class="ln" id="L198">198</span>        anchor: caution-0
+<span class="ln" id="L199">199</span>        text: ブロック数だけを目安に分割しない。引数・変更する状態・呼び出す順番も確認する。
+<span class="ln" id="L200">200</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--caution-1">会話で読む</a><span class="ln" id="L201">201</span>    - Moko.say:
+<span class="ln" id="L202">202</span>        styles: [moko]
+<span class="ln" id="L203">203</span>        anchor: caution-1
+<span class="ln" id="L204">204</span>        text: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
+<span class="ln" id="L205">205</span>        waitFor: advance
+</div><span class="ln" id="L206">206</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--takeaway">会話で読む</a><span class="ln" id="L207">207</span>    - Moko.say:
+<span class="ln" id="L208">208</span>        styles: [moko]
+<span class="ln" id="L209">209</span>        anchor: takeaway
+<span class="ln" id="L210">210</span>        text: |-
+<span class="ln" id="L211">211</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L212">212</span>          まとまりのある仕事を、目的が伝わる名前に
+<span class="ln" id="L213">213</span>          変更の理由が違う仕事は分離を検討
+<span class="ln" id="L214">214</span>          細分化しすぎて全体を読みにくくしない
+<span class="ln" id="L215">215</span>        waitFor: advance
+</div><span class="ln" id="L216">216</span>bubbleStyles:
+<span class="ln" id="L217">217</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L218">218</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L219">219</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L220">220</span>textStyles:
+<span class="ln" id="L221">221</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L222">222</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L223">223</span>assets:
+<span class="ln" id="L224">224</span>  result_cohesion_practice_2:
+<span class="ln" id="L225">225</span>    kind: image
+<span class="ln" id="L226">226</span>    file: figures/results/cohesion-practice-2.svg
+<span class="ln" id="L227">227</span>    delivery: embedded
+<span class="ln" id="L228">228</span>  result_cohesion_practice_1:
+<span class="ln" id="L229">229</span>    kind: image
+<span class="ln" id="L230">230</span>    file: figures/results/cohesion-practice-1.svg
+<span class="ln" id="L231">231</span>    delivery: embedded
+<span class="ln" id="L232">232</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L233">233</span>  blocks_cohesion_pair:
 <span class="ln" id="L234">234</span>    kind: image
-<span class="ln" id="L235">235</span>    file: figures/cohesion.svg
+<span class="ln" id="L235">235</span>    file: figures/blocks/cohesion-pair.svg
 <span class="ln" id="L236">236</span>    delivery: embedded
 <span class="ln" id="L237">237</span>    loading: eager
 <span class="ln" id="L238">238</span>    retention: story
-<span class="ln" id="L239">239</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L240">240</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L241">241</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L242">242</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L243">243</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L244">244</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L245">245</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L246">246</span>cover: { backdrop: board }
-<span class="ln" id="L247">247</span>controls:
-<span class="ln" id="L248">248</span>  keymaps:
-<span class="ln" id="L249">249</span>    tutorial:
-<span class="ln" id="L250">250</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L251">251</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L252">252</span>      ArrowUp: history.previousScene
-<span class="ln" id="L253">253</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L239">239</span>  figure_functions_cohesion:
+<span class="ln" id="L240">240</span>    kind: image
+<span class="ln" id="L241">241</span>    file: figures/cohesion.svg
+<span class="ln" id="L242">242</span>    delivery: embedded
+<span class="ln" id="L243">243</span>    loading: eager
+<span class="ln" id="L244">244</span>    retention: story
+<span class="ln" id="L245">245</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L246">246</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L247">247</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L248">248</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L249">249</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L250">250</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L251">251</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L252">252</span>cover: { backdrop: board }
+<span class="ln" id="L253">253</span>controls:
+<span class="ln" id="L254">254</span>  keymaps:
+<span class="ln" id="L255">255</span>    tutorial:
+<span class="ln" id="L256">256</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L257">257</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L258">258</span>      ArrowUp: history.previousScene
+<span class="ln" id="L259">259</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

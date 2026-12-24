@@ -173,9 +173,9 @@ scenes:
         point: {block: multiply}
         text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
         figure:
-          asset: blocks_testing_multiply
-          alt: "「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」の中の掛け算が赤い枠で囲まれています。"
-          caption: "わざと変えて戻すのは定義の掛け算（赤い枠）"
+          asset: result_testing_practice_3
+          alt: "定義の掛け算の一方が100に変わり、赤い枠で囲まれている。料金の記録は0、100、300。"
+          caption: "わざと間違えた定義では、期待値 0・120・360 と合わない"
         waitFor: advance
     - goto: more
   more:
@@ -227,6 +227,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_testing_practice_3:
+    kind: image
+    file: figures/results/testing-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_testing_t:
     kind: image
@@ -237,12 +241,6 @@ assets:
   blocks_testing_check:
     kind: image
     file: figures/blocks/testing-check.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_testing_multiply:
-    kind: image
-    file: figures/blocks/testing-multiply.svg
     delivery: embedded
     loading: eager
     retention: story

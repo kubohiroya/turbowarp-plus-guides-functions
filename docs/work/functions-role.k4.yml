@@ -174,9 +174,9 @@ scenes:
         point: {block: call, input: count}
         text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
         figure:
-          asset: blocks_role_change
-          alt: "上はGの台本で、呼び出し「星を並べる 5 60」が赤い枠で囲まれています。下は変えない定義「星を並べる 個数 間隔」の台本です。"
-          caption: "5を3へ変えるのは呼び出し（赤い枠）。下の定義はそのまま"
+          asset: result_role_practice_3
+          alt: "呼び出しの一つ目の値が3に変わり、赤い枠で囲まれている。ステージには星が三つ並ぶ。"
+          caption: "呼び出しを3に変えた後：星は三つ"
         waitFor: advance
     - broadcastMessageAndWait: 講座の操作を確かめる
     - goto: more
@@ -229,6 +229,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_role_practice_3:
+    kind: image
+    file: figures/results/role-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_role_call:
     kind: image
@@ -239,12 +243,6 @@ assets:
   blocks_role_definition:
     kind: image
     file: figures/blocks/role-definition.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_role_change:
-    kind: image
-    file: figures/blocks/role-change.svg
     delivery: embedded
     loading: eager
     retention: story

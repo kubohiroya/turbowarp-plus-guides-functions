@@ -74,8 +74,8 @@ scenes:
           - "すること。表示、保存、変数の変更などだ。"
         figure:
           asset: figure_functions_effects
-          alt: "副作用と状態の説明図"
-          caption: "副作用と状態"
+          alt: "「料金を計算する」は3×120を計算して料金を360にするほか、点数も9から0に変えている。料金は頼んだ結果、点数は予想外の変更。"
+          caption: "計算のほかに、何が変わる？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -175,6 +175,10 @@ scenes:
         styles: [moko]
         anchor: practice-3
         text: 料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。
+        figure:
+          asset: result_effects_practice_3
+          alt: "定義の中は「料金を個数×単価にする」だけになっている。料金は360、点数は9。"
+          caption: "「点数を0にする」を外した後：点数は9のまま"
         waitFor: advance
     - goto: more
   more:
@@ -226,6 +230,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_effects_practice_3:
+    kind: image
+    file: figures/results/effects-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_effects_g:
     kind: image

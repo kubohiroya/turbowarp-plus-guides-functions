@@ -76,8 +76,8 @@ scenes:
           - "として受け取ろう。"
         figure:
           asset: figure_functions_inputs
-          alt: "引数と戻り値の説明図"
-          caption: "引数と戻り値"
+          alt: "一般の関数は3と120から360を計算し、戻り値として呼んだ側へ渡す。この練習の定義ブロックは360を変数「料金」に書き、呼んだ側がその変数を読む。"
+          caption: "戻り値と、変数で受け渡す方法"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -178,9 +178,9 @@ scenes:
         point: {block: call, input: count}
         text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
         figure:
-          asset: blocks_inputs_count
-          alt: "Gの台本。点数を9にした後の「料金を計算する 3 120」が赤い枠で囲まれ、最後に料金を言います。"
-          caption: "最初の引数3を1や0へ変える呼び出し（赤い枠）"
+          asset: result_inputs_practice_3
+          alt: "呼び出しの一つ目の値が1に変わり、赤い枠で囲まれている。料金は120。"
+          caption: "個数を1に変えた後：料金は120"
         waitFor: advance
     - goto: more
   more:
@@ -232,6 +232,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_inputs_practice_3:
+    kind: image
+    file: figures/results/inputs-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_inputs_pair:
     kind: image
@@ -242,12 +246,6 @@ assets:
   blocks_inputs_result:
     kind: image
     file: figures/blocks/inputs-result.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_inputs_count:
-    kind: image
-    file: figures/blocks/inputs-count.svg
     delivery: embedded
     loading: eager
     retention: story
