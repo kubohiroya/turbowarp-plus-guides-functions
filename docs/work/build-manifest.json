@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "title": "プラとモコの関数講座",
-  "issue": "kubohiroya/turbowarp-plus-guides-intro#5",
+  "issue": "kubohiroya/turbowarp-plus-guides-editor#5",
   "app": {
     "formatVersion": 1,
     "repository": "kubohiroya/turbowarp-kamishibai-app",
@@ -27,7 +27,7 @@
   "sources": {
     "scripts/build.ts": "92ae4af63b1ffe125769102d963d3d8cec7906764039a995106958503ae815af",
     "scripts/kamishibai-loader.ts": "e4a9618a3547ea9e7807b8c9af78e6a586b10daa2cdf9378d313d67d126845eb",
-    "scripts/build-dsl-lessons.ts": "69288b2200fac90147335a96001dec784e0ec09aa867de7481014b23cef7946f",
+    "scripts/build-dsl-lessons.ts": "63e2504c4178a1a43bc2af237f8e33b51f0fc8e24a8014e8efb9604df3b6aff9",
     "scripts/lesson-dsl.ts": "eed3485a8c594de0be75649d62546563db78c10e52b952b62d79287d0e87704c",
     "story/course.json": "2e1a95dcee3839483f734e30fc804f04466dd32b47b52e31e5bef0ed040b3cdb",
     "story/lessons/functions-role.k4.yml": "a0ea960459dcce46a9b4f9d6d4ee99daf7dd98d55b127d30586ca57d75a56841",
