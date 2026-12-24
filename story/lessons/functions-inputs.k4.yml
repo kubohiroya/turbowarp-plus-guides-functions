@@ -76,8 +76,8 @@ scenes:
           - "として受け取ろう。"
         figure:
           asset: figure_functions_inputs
-          alt: "引数と戻り値の説明図"
-          caption: "引数と戻り値"
+          alt: "一般の関数は3と120から360を計算し、戻り値として呼んだ側へ渡す。この練習の定義ブロックは360を変数「料金」に書き、呼んだ側がその変数を読む。"
+          caption: "戻り値と、変数で受け渡す方法"
         waitFor: advance
     - Moko.say:
         styles: [moko]

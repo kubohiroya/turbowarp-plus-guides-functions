@@ -121,7 +121,7 @@
 </section>
 <section class="unit" id="inputs">
 <h2>2. 引数と戻り値</h2>
-<figure><img src="images/lesson/inputs.svg" width="480" height="360" loading="lazy" alt="個数 3・単価 120・二つの引数。3 × 120・料金を計算。戻り値 360・次の計算にも使える。"><figcaption>材料と結果</figcaption></figure>
+<figure><img src="images/lesson/inputs.svg" width="480" height="262" loading="lazy" alt="一般の関数は3と120から360を計算し、戻り値として呼んだ側へ渡す。この練習の定義ブロックは360を変数「料金」に書き、呼んだ側がその変数を読む。"><figcaption>材料と結果</figcaption></figure>
 <p>仮引数は定義にある受け取り口、実引数は呼び出すときに渡す具体的な値です。戻り値がある関数なら、その値を次の処理で使えます。</p>
 <ul><li>引数：仕事に必要な材料</li>
 <li>戻り値：呼んだ側が使える結果</li>
@@ -139,7 +139,7 @@
 </section>
 <section class="unit" id="effects">
 <h2>4. 副作用と状態</h2>
-<figure><img src="images/lesson/effects.svg" width="480" height="360" loading="lazy" alt="3 と 120・計算の材料。料金 360・計算だけで求める。「360」と言う・画面の表示が変わる。"><figcaption>計算から表示まで</figcaption></figure>
+<figure><img src="images/lesson/effects.svg" width="480" height="240" loading="lazy" alt="「料金を計算する」は3×120を計算して料金を360にするほか、点数も9から0に変えている。料金は頼んだ結果、点数は予想外の変更。"><figcaption>計算から表示まで</figcaption></figure>
 <p>位置、音、スコアの変更は作品に必要な働きです。計算と状態変更を区別し、関数が読み書きする状態が名前や引数から分かるようにします。</p>
 <ul><li>副作用は必要。ただし影響を明示する</li>
 <li>計算と外部への作用を分けて考える</li>

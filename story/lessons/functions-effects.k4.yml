@@ -74,8 +74,8 @@ scenes:
           - "すること。表示、保存、変数の変更などだ。"
         figure:
           asset: figure_functions_effects
-          alt: "副作用と状態の説明図"
-          caption: "副作用と状態"
+          alt: "「料金を計算する」は3×120を計算して料金を360にするほか、点数も9から0に変えている。料金は頼んだ結果、点数は予想外の変更。"
+          caption: "計算のほかに、何が変わる？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
