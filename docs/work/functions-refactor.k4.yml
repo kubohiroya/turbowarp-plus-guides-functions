@@ -176,6 +176,10 @@ scenes:
         styles: [moko]
         anchor: practice-3
         text: 星の数・間隔・消える動きが変更前と同じか比べるね。数やルールを変えたい場合は、別の変更として記録しよう。
+        figure:
+          asset: result_refactor_practice_3
+          alt: "呼び出しの名前が「星を横一列に並べる」に変わり、赤い枠で囲まれている。ステージには五つの星が並ぶ。"
+          caption: "名前を変えても、星の数と並び方は同じ"
         waitFor: advance
     - goto: more
   more:
@@ -227,6 +231,10 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_refactor_practice_3:
+    kind: image
+    file: figures/results/refactor-practice-3.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_refactor_definition:
     kind: image

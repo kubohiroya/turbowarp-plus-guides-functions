@@ -175,89 +175,97 @@
 <span class="ln" id="L175">175</span>        styles: [moko]
 <span class="ln" id="L176">176</span>        anchor: practice-3
 <span class="ln" id="L177">177</span>        text: 料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。
-<span class="ln" id="L178">178</span>        waitFor: advance
-</div><span class="ln" id="L179">179</span>    - goto: more
-<span class="ln" id="L180">180</span><span id="scene-more"></span>  more:
-<span class="ln" id="L181">181</span>    # 4 補足
-<span class="ln" id="L182">182</span>    - stage: board
-<span class="ln" id="L183">183</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L184">184</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L185">185</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L186">186</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#functions-effects--question">会話で読む</a><span class="ln" id="L187">187</span>    - Pura.say:
-<span class="ln" id="L188">188</span>        styles: [pura]
-<span class="ln" id="L189">189</span>        anchor: question
-<span class="ln" id="L190">190</span>        text: |-
-<span class="ln" id="L191">191</span>          変化の原因を追いやすい設計は？
-<span class="ln" id="L192">192</span>          A：計算と表示を分けてつなぐ
-<span class="ln" id="L193">193</span>          B：計算中に無関係な変数も変える
-<span class="ln" id="L194">194</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L195">195</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-effects--explanation">会話で読む</a><span class="ln" id="L196">196</span>    - Pura.say:
-<span class="ln" id="L197">197</span>        styles: [pura]
-<span class="ln" id="L198">198</span>        anchor: explanation
-<span class="ln" id="L199">199</span>        text: A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。
-<span class="ln" id="L200">200</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-effects--caution-0">会話で読む</a><span class="ln" id="L201">201</span>    - Pura.say:
-<span class="ln" id="L202">202</span>        styles: [pura]
-<span class="ln" id="L203">203</span>        anchor: caution-0
-<span class="ln" id="L204">204</span>        text: 副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。
-<span class="ln" id="L205">205</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-effects--caution-1">会話で読む</a><span class="ln" id="L206">206</span>    - Moko.say:
-<span class="ln" id="L207">207</span>        styles: [moko]
-<span class="ln" id="L208">208</span>        anchor: caution-1
-<span class="ln" id="L209">209</span>        text: この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。
-<span class="ln" id="L210">210</span>        waitFor: advance
-</div><span class="ln" id="L211">211</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-effects--takeaway">会話で読む</a><span class="ln" id="L212">212</span>    - Moko.say:
-<span class="ln" id="L213">213</span>        styles: [moko]
-<span class="ln" id="L214">214</span>        anchor: takeaway
-<span class="ln" id="L215">215</span>        text: |-
-<span class="ln" id="L216">216</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L217">217</span>          副作用は必要。ただし影響を明示する
-<span class="ln" id="L218">218</span>          計算と外部への作用を分けて考える
-<span class="ln" id="L219">219</span>          隠れた共有状態・乱数・時刻に注意
-<span class="ln" id="L220">220</span>        waitFor: advance
-</div><span class="ln" id="L221">221</span>bubbleStyles:
-<span class="ln" id="L222">222</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L223">223</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L224">224</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L225">225</span>textStyles:
-<span class="ln" id="L226">226</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L227">227</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L228">228</span>assets:
-<span class="ln" id="L229">229</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L230">230</span>  blocks_effects_g:
-<span class="ln" id="L231">231</span>    kind: image
-<span class="ln" id="L232">232</span>    file: figures/blocks/effects-g.svg
-<span class="ln" id="L233">233</span>    delivery: embedded
-<span class="ln" id="L234">234</span>    loading: eager
-<span class="ln" id="L235">235</span>    retention: story
-<span class="ln" id="L236">236</span>  blocks_effects_side:
-<span class="ln" id="L237">237</span>    kind: image
-<span class="ln" id="L238">238</span>    file: figures/blocks/effects-side.svg
-<span class="ln" id="L239">239</span>    delivery: embedded
-<span class="ln" id="L240">240</span>    loading: eager
-<span class="ln" id="L241">241</span>    retention: story
-<span class="ln" id="L242">242</span>  figure_functions_effects:
-<span class="ln" id="L243">243</span>    kind: image
-<span class="ln" id="L244">244</span>    file: figures/effects.svg
-<span class="ln" id="L245">245</span>    delivery: embedded
-<span class="ln" id="L246">246</span>    loading: eager
-<span class="ln" id="L247">247</span>    retention: story
-<span class="ln" id="L248">248</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L249">249</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L250">250</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L251">251</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L252">252</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L253">253</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L254">254</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L255">255</span>cover: { backdrop: board }
-<span class="ln" id="L256">256</span>controls:
-<span class="ln" id="L257">257</span>  keymaps:
-<span class="ln" id="L258">258</span>    tutorial:
-<span class="ln" id="L259">259</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L260">260</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L261">261</span>      ArrowUp: history.previousScene
-<span class="ln" id="L262">262</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L178">178</span>        figure:
+<span class="ln" id="L179">179</span>          asset: result_effects_practice_3
+<span class="ln" id="L180">180</span>          alt: &quot;定義の中は「料金を個数×単価にする」だけになっている。料金は360、点数は9。&quot;
+<span class="ln" id="L181">181</span>          caption: &quot;「点数を0にする」を外した後：点数は9のまま&quot;
+<span class="ln" id="L182">182</span>        waitFor: advance
+</div><span class="ln" id="L183">183</span>    - goto: more
+<span class="ln" id="L184">184</span><span id="scene-more"></span>  more:
+<span class="ln" id="L185">185</span>    # 4 補足
+<span class="ln" id="L186">186</span>    - stage: board
+<span class="ln" id="L187">187</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L188">188</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L189">189</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L190">190</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#functions-effects--question">会話で読む</a><span class="ln" id="L191">191</span>    - Pura.say:
+<span class="ln" id="L192">192</span>        styles: [pura]
+<span class="ln" id="L193">193</span>        anchor: question
+<span class="ln" id="L194">194</span>        text: |-
+<span class="ln" id="L195">195</span>          変化の原因を追いやすい設計は？
+<span class="ln" id="L196">196</span>          A：計算と表示を分けてつなぐ
+<span class="ln" id="L197">197</span>          B：計算中に無関係な変数も変える
+<span class="ln" id="L198">198</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L199">199</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-effects--explanation">会話で読む</a><span class="ln" id="L200">200</span>    - Pura.say:
+<span class="ln" id="L201">201</span>        styles: [pura]
+<span class="ln" id="L202">202</span>        anchor: explanation
+<span class="ln" id="L203">203</span>        text: A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。
+<span class="ln" id="L204">204</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-effects--caution-0">会話で読む</a><span class="ln" id="L205">205</span>    - Pura.say:
+<span class="ln" id="L206">206</span>        styles: [pura]
+<span class="ln" id="L207">207</span>        anchor: caution-0
+<span class="ln" id="L208">208</span>        text: 副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。
+<span class="ln" id="L209">209</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-effects--caution-1">会話で読む</a><span class="ln" id="L210">210</span>    - Moko.say:
+<span class="ln" id="L211">211</span>        styles: [moko]
+<span class="ln" id="L212">212</span>        anchor: caution-1
+<span class="ln" id="L213">213</span>        text: この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。
+<span class="ln" id="L214">214</span>        waitFor: advance
+</div><span class="ln" id="L215">215</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-effects--takeaway">会話で読む</a><span class="ln" id="L216">216</span>    - Moko.say:
+<span class="ln" id="L217">217</span>        styles: [moko]
+<span class="ln" id="L218">218</span>        anchor: takeaway
+<span class="ln" id="L219">219</span>        text: |-
+<span class="ln" id="L220">220</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L221">221</span>          副作用は必要。ただし影響を明示する
+<span class="ln" id="L222">222</span>          計算と外部への作用を分けて考える
+<span class="ln" id="L223">223</span>          隠れた共有状態・乱数・時刻に注意
+<span class="ln" id="L224">224</span>        waitFor: advance
+</div><span class="ln" id="L225">225</span>bubbleStyles:
+<span class="ln" id="L226">226</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L227">227</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L228">228</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L229">229</span>textStyles:
+<span class="ln" id="L230">230</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L231">231</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L232">232</span>assets:
+<span class="ln" id="L233">233</span>  result_effects_practice_3:
+<span class="ln" id="L234">234</span>    kind: image
+<span class="ln" id="L235">235</span>    file: figures/results/effects-practice-3.svg
+<span class="ln" id="L236">236</span>    delivery: embedded
+<span class="ln" id="L237">237</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L238">238</span>  blocks_effects_g:
+<span class="ln" id="L239">239</span>    kind: image
+<span class="ln" id="L240">240</span>    file: figures/blocks/effects-g.svg
+<span class="ln" id="L241">241</span>    delivery: embedded
+<span class="ln" id="L242">242</span>    loading: eager
+<span class="ln" id="L243">243</span>    retention: story
+<span class="ln" id="L244">244</span>  blocks_effects_side:
+<span class="ln" id="L245">245</span>    kind: image
+<span class="ln" id="L246">246</span>    file: figures/blocks/effects-side.svg
+<span class="ln" id="L247">247</span>    delivery: embedded
+<span class="ln" id="L248">248</span>    loading: eager
+<span class="ln" id="L249">249</span>    retention: story
+<span class="ln" id="L250">250</span>  figure_functions_effects:
+<span class="ln" id="L251">251</span>    kind: image
+<span class="ln" id="L252">252</span>    file: figures/effects.svg
+<span class="ln" id="L253">253</span>    delivery: embedded
+<span class="ln" id="L254">254</span>    loading: eager
+<span class="ln" id="L255">255</span>    retention: story
+<span class="ln" id="L256">256</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L257">257</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L258">258</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L259">259</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L260">260</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L261">261</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L262">262</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L263">263</span>cover: { backdrop: board }
+<span class="ln" id="L264">264</span>controls:
+<span class="ln" id="L265">265</span>  keymaps:
+<span class="ln" id="L266">266</span>    tutorial:
+<span class="ln" id="L267">267</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L268">268</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L269">269</span>      ArrowUp: history.previousScene
+<span class="ln" id="L270">270</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

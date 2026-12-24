@@ -151,15 +151,19 @@ scenes:
         styles: [moko]
         anchor: practice-1
         text: 個数5・間隔60で実行し、五つの星が横に並ぶことを確かめるね。
+        figure:
+          asset: result_cohesion_practice_1
+          alt: "ステージに、五つの星が同じ間隔で横に並ぶ。"
+          caption: "個数5・間隔60で並んだ星"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
         figure:
-          asset: blocks_cohesion_gap
-          alt: "Gの台本。「星を並べる 5 60」が赤い枠で囲まれています。2番目の値が間隔です。"
-          caption: "間隔60を40へ変える呼び出し（赤い枠）"
+          asset: result_cohesion_practice_2
+          alt: "呼び出しの二つ目の値が40に変わり、赤い枠で囲まれている。ステージの五つの星は、間が狭くなっている。"
+          caption: "間隔を40に変えた後：数は同じで、間が狭い"
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -217,16 +221,18 @@ textStyles:
   # 上部の見出し。単元名と場面名は variables から表示します。
   heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
 assets:
+  result_cohesion_practice_2:
+    kind: image
+    file: figures/results/cohesion-practice-2.svg
+    delivery: embedded
+  result_cohesion_practice_1:
+    kind: image
+    file: figures/results/cohesion-practice-1.svg
+    delivery: embedded
   # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
   blocks_cohesion_pair:
     kind: image
     file: figures/blocks/cohesion-pair.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_cohesion_gap:
-    kind: image
-    file: figures/blocks/cohesion-gap.svg
     delivery: embedded
     loading: eager
     retention: story

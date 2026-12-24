@@ -242,9 +242,9 @@ scenes:
           input: count
         text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
         figure:
-          asset: blocks_role_change
-          alt: 上はGの台本で、呼び出し「星を並べる 5 60」が赤い枠で囲まれています。下は変えない定義「星を並べる 個数 間隔」の台本です。
-          caption: 5を3へ変えるのは呼び出し（赤い枠）。下の定義はそのまま
+          asset: result_role_practice_3
+          alt: 呼び出しの一つ目の値が3に変わり、赤い枠で囲まれている。ステージには星が三つ並ぶ。
+          caption: 呼び出しを3に変えた後：星は三つ
         waitFor: advance
     - broadcastMessageAndWait: functions-role__講座の操作を確かめる
     - goto: functions-role__more
@@ -537,9 +537,9 @@ scenes:
           input: count
         text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
         figure:
-          asset: blocks_inputs_count
-          alt: Gの台本。点数を9にした後の「料金を計算する 3 120」が赤い枠で囲まれ、最後に料金を言います。
-          caption: 最初の引数3を1や0へ変える呼び出し（赤い枠）
+          asset: result_inputs_practice_3
+          alt: 呼び出しの一つ目の値が1に変わり、赤い枠で囲まれている。料金は120。
+          caption: 個数を1に変えた後：料金は120
         waitFor: advance
     - goto: functions-inputs__more
   functions-inputs__more:
@@ -797,6 +797,10 @@ scenes:
           - moko
         anchor: functions-cohesion__practice-1
         text: 個数5・間隔60で実行し、五つの星が横に並ぶことを確かめるね。
+        figure:
+          asset: result_cohesion_practice_1
+          alt: ステージに、五つの星が同じ間隔で横に並ぶ。
+          caption: 個数5・間隔60で並んだ星
         waitFor: advance
     - Pura.say:
         styles:
@@ -804,9 +808,9 @@ scenes:
         anchor: functions-cohesion__practice-2
         text: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
         figure:
-          asset: blocks_cohesion_gap
-          alt: Gの台本。「星を並べる 5 60」が赤い枠で囲まれています。2番目の値が間隔です。
-          caption: 間隔60を40へ変える呼び出し（赤い枠）
+          asset: result_cohesion_practice_2
+          alt: 呼び出しの二つ目の値が40に変わり、赤い枠で囲まれている。ステージの五つの星は、間が狭くなっている。
+          caption: 間隔を40に変えた後：数は同じで、間が狭い
         waitFor: advance
     - Moko.say:
         styles:
@@ -1099,6 +1103,10 @@ scenes:
           - moko
         anchor: functions-effects__practice-3
         text: 料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。
+        figure:
+          asset: result_effects_practice_3
+          alt: 定義の中は「料金を個数×単価にする」だけになっている。料金は360、点数は9。
+          caption: 「点数を0にする」を外した後：点数は9のまま
         waitFor: advance
     - goto: functions-effects__more
   functions-effects__more:
@@ -1383,9 +1391,9 @@ scenes:
           block: multiply
         text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
         figure:
-          asset: blocks_testing_multiply
-          alt: 「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」の中の掛け算が赤い枠で囲まれています。
-          caption: わざと変えて戻すのは定義の掛け算（赤い枠）
+          asset: result_testing_practice_3
+          alt: 定義の掛け算の一方が100に変わり、赤い枠で囲まれている。料金の記録は0、100、300。
+          caption: わざと間違えた定義では、期待値 0・120・360 と合わない
         waitFor: advance
     - goto: functions-testing__more
   functions-testing__more:
@@ -1673,6 +1681,10 @@ scenes:
           - moko
         anchor: functions-refactor__practice-3
         text: 星の数・間隔・消える動きが変更前と同じか比べるね。数やルールを変えたい場合は、別の変更として記録しよう。
+        figure:
+          asset: result_refactor_practice_3
+          alt: 呼び出しの名前が「星を横一列に並べる」に変わり、赤い枠で囲まれている。ステージには五つの星が並ぶ。
+          caption: 名前を変えても、星の数と並び方は同じ
         waitFor: advance
     - goto: functions-refactor__more
   functions-refactor__more:
@@ -1767,6 +1779,10 @@ assets:
     kind: costume
     target: Heading
     name: Heading
+  result_role_practice_3:
+    kind: image
+    file: lessons/figures/results/role-practice-3.svg
+    delivery: embedded
   blocks_role_call:
     kind: image
     file: lessons/figures/blocks/role-call.svg
@@ -1779,18 +1795,16 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
-  blocks_role_change:
-    kind: image
-    file: lessons/figures/blocks/role-change.svg
-    delivery: embedded
-    loading: eager
-    retention: story
   figure_functions_role:
     kind: image
     file: lessons/figures/role.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_inputs_practice_3:
+    kind: image
+    file: lessons/figures/results/inputs-practice-3.svg
+    delivery: embedded
   blocks_inputs_pair:
     kind: image
     file: lessons/figures/blocks/inputs-pair.svg
@@ -1803,27 +1817,23 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
-  blocks_inputs_count:
-    kind: image
-    file: lessons/figures/blocks/inputs-count.svg
-    delivery: embedded
-    loading: eager
-    retention: story
   figure_functions_inputs:
     kind: image
     file: lessons/figures/inputs.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_cohesion_practice_2:
+    kind: image
+    file: lessons/figures/results/cohesion-practice-2.svg
+    delivery: embedded
+  result_cohesion_practice_1:
+    kind: image
+    file: lessons/figures/results/cohesion-practice-1.svg
+    delivery: embedded
   blocks_cohesion_pair:
     kind: image
     file: lessons/figures/blocks/cohesion-pair.svg
-    delivery: embedded
-    loading: eager
-    retention: story
-  blocks_cohesion_gap:
-    kind: image
-    file: lessons/figures/blocks/cohesion-gap.svg
     delivery: embedded
     loading: eager
     retention: story
@@ -1833,6 +1843,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_effects_practice_3:
+    kind: image
+    file: lessons/figures/results/effects-practice-3.svg
+    delivery: embedded
   blocks_effects_g:
     kind: image
     file: lessons/figures/blocks/effects-g.svg
@@ -1851,6 +1865,10 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
+  result_testing_practice_3:
+    kind: image
+    file: lessons/figures/results/testing-practice-3.svg
+    delivery: embedded
   blocks_testing_t:
     kind: image
     file: lessons/figures/blocks/testing-t.svg
@@ -1863,18 +1881,16 @@ assets:
     delivery: embedded
     loading: eager
     retention: story
-  blocks_testing_multiply:
-    kind: image
-    file: lessons/figures/blocks/testing-multiply.svg
-    delivery: embedded
-    loading: eager
-    retention: story
   figure_functions_testing:
     kind: image
     file: lessons/figures/testing.svg
     delivery: embedded
     loading: eager
     retention: story
+  result_refactor_practice_3:
+    kind: image
+    file: lessons/figures/results/refactor-practice-3.svg
+    delivery: embedded
   blocks_refactor_definition:
     kind: image
     file: lessons/figures/blocks/refactor-definition.svg
