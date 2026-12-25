@@ -19,7 +19,7 @@ inlineStyles:
   important: {fontWeight: bold}
 variables:
   title: 関数：副作用と状態
-  summary: 計算の結果と、変数など外部の状態への変更を分けて確認できます。
+  summary: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
   motivation_title: 動機
   feature_title: 機能
   practice_title: 使い方
@@ -58,7 +58,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 計算の結果と、変数など外部の状態への変更を分けて確認できます。
+        text: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -115,12 +115,37 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: 乱数や現在時刻、外の変数を読むと変わる場合がある。そうした依存を除いた純粋な計算なら予測しやすいよ。
+        text: 乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあるよ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-10
         text: 計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: pure
+        text: 同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼ぶよ。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        anchor: pure-example
+        text: 個数と単価だけで料金を計算して返すんだね。料金を画面に出すのは、呼び出した側の仕事！
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: pure-mark
+        text: Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付くよ。引数に数を直接入れた呼び出しにも付くんだ。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        anchor: pure-question
+        text: じゃあ、チェックが付かない関数は、直さないといけないの？
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: pure-limit
+        text: 印がなくても間違いとは限らないよ。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
@@ -145,40 +170,64 @@ scenes:
         styles: [pura]
         anchor: practice-0
         point: {block: key}
-        text: Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。
+        text: Gのかたまりをクリックしよう。最初に点数を9にしてから、3個分の料金を計算するよ。
         figure:
           asset: blocks_effects_g
           alt: "Gの台本。最初の「点数を9にする」と、その次の「料金を計算する 3 120」が赤い枠で囲まれています。"
           caption: "Gの台本（赤い枠：点数を9にする・料金を計算する 3 120）"
         waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: read-values
+        point: panel.variables
+        text: 左端の「変数」を開いて、「料金」と「点数」の値を見てね。確認したら「自由配置」に戻ろう。
+        waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: reset}
-        text: 右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。
+        text: 料金は360、点数は0だ。右の定義を見ると、掛け算の結果を返す前に「点数を0にする」がある。定義にもGの呼び出しにも、まだチェックがないね。
         figure:
           asset: blocks_effects_side
-          alt: "「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。"
+          alt: "「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。"
           caption: "料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-2
         point: {block: reset}
-        text: その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。
+        text: 「点数を0にする」を下のブロックごと右へ動かそう。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直してね。
         figure:
           asset: blocks_effects_side
-          alt: "「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。"
+          alt: "「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。"
           caption: "料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ"
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: check-def
+        point: {block: def}
+        text: 「個数 × 単価」を返すブロックが定義につながっているかな？ 定義の帽子に緑のチェックが付くよ。
+        waitFor: advance
+    - Moko.say:
+        styles: [moko]
+        anchor: check-call
+        point: {block: call}
+        text: Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうだね。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: rerun
+        point: {block: key}
+        text: もう一度Gをクリックしよう。さっきと同じ方法で、料金と点数の両方を確かめてね。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。
+        text: 定義とGの呼び出しに緑のチェックが付いて、料金は360、点数は9のまま。計算だけを取り出せたね！
         figure:
           asset: result_effects_practice_3
-          alt: "定義の中は「料金を個数×単価にする」だけになっている。料金は360、点数は9。"
-          caption: "「点数を0にする」を外した後：点数は9のまま"
+          alt: "定義には個数×単価を返すブロックだけが残り、定義とGの呼び出しに緑のチェックが付く。料金は360、点数は9。"
+          caption: "定義と呼び出しに緑のチェック。料金は360、点数は9"
         waitFor: advance
     - goto: more
   more:
@@ -205,22 +254,26 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。
+        text: 自分の作品でも、計算や判定をできるだけ純粋関数に切り出そう。必要な値は引数で渡して、表示や保存は呼び出し側に任せるんだ。
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。
+        text: ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返す関数にしよう。点数を書き換えるのは呼び出し側だね。
+        waitFor: advance
+    - Pura.say:
+        styles: [pura]
+        anchor: test-link
+        text: それならゲームを進めなくても、9と3を渡して12が返るか試せるね。第5単元「どう確かめる？」では、料金の純粋関数をテストしよう。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          副作用は必要。ただし影響を明示する
-          計算と外部への作用を分けて考える
-          隠れた共有状態・乱数・時刻に注意
+          必要な値は引数で渡す。
+          計算した値を返し、表示や保存は外で。
+          緑のチェックを見つけたら、次はテスト！
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

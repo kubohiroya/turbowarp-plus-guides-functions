@@ -949,7 +949,7 @@ scenes:
         styles:
           - pura
         anchor: functions-effects__capability
-        text: 計算の結果と、変数など外部の状態への変更を分けて確認できます。
+        text: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
         waitFor: advance
     - Moko.say:
         styles:
@@ -1018,13 +1018,43 @@ scenes:
         styles:
           - pura
         anchor: functions-effects__feature-9
-        text: 乱数や現在時刻、外の変数を読むと変わる場合がある。そうした依存を除いた純粋な計算なら予測しやすいよ。
+        text: 乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあるよ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: functions-effects__feature-10
         text: 計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__pure
+        text: 同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼ぶよ。
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__pure-example
+        text: 個数と単価だけで料金を計算して返すんだね。料金を画面に出すのは、呼び出した側の仕事！
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__pure-mark
+        text: Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付くよ。引数に数を直接入れた呼び出しにも付くんだ。
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__pure-question
+        text: じゃあ、チェックが付かない関数は、直さないといけないの？
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__pure-limit
+        text: 印がなくても間違いとは限らないよ。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんだ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -1068,11 +1098,18 @@ scenes:
         anchor: functions-effects__practice-0
         point:
           block: key
-        text: Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。
+        text: Gのかたまりをクリックしよう。最初に点数を9にしてから、3個分の料金を計算するよ。
         figure:
           asset: blocks_effects_g
           alt: Gの台本。最初の「点数を9にする」と、その次の「料金を計算する 3 120」が赤い枠で囲まれています。
           caption: Gの台本（赤い枠：点数を9にする・料金を計算する 3 120）
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__read-values
+        point: panel.variables
+        text: 左端の「変数」を開いて、「料金」と「点数」の値を見てね。確認したら「自由配置」に戻ろう。
         waitFor: advance
     - Moko.say:
         styles:
@@ -1080,10 +1117,10 @@ scenes:
         anchor: functions-effects__practice-1
         point:
           block: reset
-        text: 右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。
+        text: 料金は360、点数は0だ。右の定義を見ると、掛け算の結果を返す前に「点数を0にする」がある。定義にもGの呼び出しにも、まだチェックがないね。
         figure:
           asset: blocks_effects_side
-          alt: 「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。
+          alt: 「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。
           caption: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
         waitFor: advance
     - Pura.say:
@@ -1092,21 +1129,45 @@ scenes:
         anchor: functions-effects__practice-2
         point:
           block: reset
-        text: その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。
+        text: 「点数を0にする」を下のブロックごと右へ動かそう。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直してね。
         figure:
           asset: blocks_effects_side
-          alt: 「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。
+          alt: 「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。
           caption: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__check-def
+        point:
+          block: def
+        text: 「個数 × 単価」を返すブロックが定義につながっているかな？ 定義の帽子に緑のチェックが付くよ。
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__check-call
+        point:
+          block: call
+        text: Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうだね。
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__rerun
+        point:
+          block: key
+        text: もう一度Gをクリックしよう。さっきと同じ方法で、料金と点数の両方を確かめてね。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: functions-effects__practice-3
-        text: 料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。
+        text: 定義とGの呼び出しに緑のチェックが付いて、料金は360、点数は9のまま。計算だけを取り出せたね！
         figure:
           asset: result_effects_practice_3
-          alt: 定義の中は「料金を個数×単価にする」だけになっている。料金は360、点数は9。
-          caption: 「点数を0にする」を外した後：点数は9のまま
+          alt: 定義には個数×単価を返すブロックだけが残り、定義とGの呼び出しに緑のチェックが付く。料金は360、点数は9。
+          caption: 定義と呼び出しに緑のチェック。料金は360、点数は9
         waitFor: advance
     - goto: functions-effects__more
   functions-effects__more:
@@ -1151,13 +1212,19 @@ scenes:
         styles:
           - pura
         anchor: functions-effects__caution-0
-        text: 副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。
+        text: 自分の作品でも、計算や判定をできるだけ純粋関数に切り出そう。必要な値は引数で渡して、表示や保存は呼び出し側に任せるんだ。
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: functions-effects__caution-1
-        text: この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。
+        text: ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返す関数にしよう。点数を書き換えるのは呼び出し側だね。
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__test-link
+        text: それならゲームを進めなくても、9と3を渡して12が返るか試せるね。第5単元「どう確かめる？」では、料金の純粋関数をテストしよう。
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -1165,10 +1232,9 @@ scenes:
           - moko
         anchor: functions-effects__takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          副作用は必要。ただし影響を明示する
-          計算と外部への作用を分けて考える
-          隠れた共有状態・乱数・時刻に注意
+          必要な値は引数で渡す。
+          計算した値を返し、表示や保存は外で。
+          緑のチェックを見つけたら、次はテスト！
         waitFor: advance
     - goto: functions-testing__motivation
   functions-testing__motivation:
@@ -1305,13 +1371,13 @@ scenes:
         styles:
           - moko
         anchor: functions-testing__feature-8
-        text: Scratchなら、個数0、1、5で実行して動きを観察できる。自動チェックは結果の受け渡しも設計が要るね。
+        text: 第4単元「副作用と状態」の純粋関数には緑のチェックが付いたよ。もう料金のテストは合格？
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: functions-testing__feature-9
-        text: 中の手順をそのまま写したテストでは、同じ勘違いをしがち。使う側が欲しい振る舞いを確かめよう。
+        text: 印が付いても式を間違えているかもしれないよ。でも純粋関数なら、点数や画面を毎回元に戻さず、引数と返る値だけでテストできるんだ。
         waitFor: advance
     - Moko.say:
         styles:
@@ -1367,7 +1433,7 @@ scenes:
         anchor: functions-testing__practice-1
         point:
           block: tkey
-        text: Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。
+        text: Tの中に緑のチェックが三つあるね。Tのかたまりをクリックして、返ってきた料金を順に記録するよ。
         figure:
           asset: blocks_testing_t
           alt: Tの台本。料金の記録を空にした後、個数0・1・3で料金を計算し、そのたびに「料金を料金の記録に追加する」。追加する三つのブロックが赤い枠で囲まれています。
@@ -1377,7 +1443,8 @@ scenes:
         styles:
           - pura
         anchor: functions-testing__practice-2
-        text: リストの1番目から順に、期待値0・120・360と照合しよう。「確認結果」の文は最後の料金だけを調べているので、リストも読む必要がある。
+        point: panel.variables
+        text: 左端の「変数」で「料金の記録」の値を見て、順に0・120・360と比べよう。「確認結果」が調べるのは最後の料金だけだよ。見終わったら「自由配置」に戻ろう。
         figure:
           asset: blocks_testing_check
           alt: Tの台本。最後の「もし 料金＝360 なら／でなければ」が赤い枠で囲まれています。ここでは最後の料金が360かどうかだけを調べ、確認結果を書きます。
@@ -1389,11 +1456,19 @@ scenes:
         anchor: functions-testing__practice-3
         point:
           block: multiply
-        text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
+        text: 定義の掛け算から「単価」を外して、右の空き場所に置くね。空いた欄に100を入れてみよう。緑のチェックは残っているけど、Tをクリックすると0・100・300。二つ違う！
         figure:
           asset: result_testing_practice_3
           alt: 定義の掛け算の一方が100に変わり、赤い枠で囲まれている。料金の記録は0、100、300。
-          caption: わざと間違えた定義では、期待値 0・120・360 と合わない
+          caption: 緑のチェックは付いたまま。料金は0・100・300で二つが不一致
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__restore
+        point:
+          block: multiply
+        text: 外した「単価」を100に重ねて戻し、もう一度Tをクリックしよう。緑のチェックが付いたまま、記録が0・120・360に戻るか確かめてね。
         waitFor: advance
     - goto: functions-testing__more
   functions-testing__more:

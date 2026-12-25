@@ -65,6 +65,9 @@ try{
    await page.waitForTimeout(1200);
    await page.evaluate(n=>{const x=vm.runtime.targets.find(t=>t.getName()===n);if(vm.editingTarget!==x)vm.setEditingTarget(x.id)},sprite.name);
    await page.waitForTimeout(1000);
+   for(const id of f.pure??[]){
+    await page.locator(`.blocklyBlockCanvas [data-id="${id}"] > [data-tw-plus-pure-function]`).first().waitFor({state:'attached',timeout:10000});
+   }
    const drawn=[];let count=0;
    for(const part of parts){
     const root=part.script??part.block,mine=t.marks.filter(k=>{for(let b=k;b;b=sprite.blocks[b]?.parent)if(b===root)return true;return false});

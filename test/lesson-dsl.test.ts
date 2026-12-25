@@ -160,7 +160,10 @@ test('every SB3 starts on practice blocks beside the stage and keeps its editabl
         assert.deepEqual(options.plusStage, {backdrop: 'original', ...author.stage});
         // Units whose lines carry `point` also name the practice sprite for the popout guide.
         assert.equal(options.plusPresentation.guideAutoPopout, true);
-        const {guideAutoPopout, guidePractices, ...presentation} = options.plusPresentation;
+        const {guideAutoPopout, guidePractices, lessonNavigation, ...presentation} = options.plusPresentation;
+        const expectedNavigation = sourceName === 'functions-effects.k4.yml' ? {course: 'functions', next: 'functions-testing'} :
+            sourceName === 'functions-testing.k4.yml' ? {course: 'functions', next: null} : undefined;
+        assert.deepEqual(lessonNavigation, expectedNavigation);
         assert.equal(!!guidePractices, /^\s+point:/m.test(source), artifact.filename + ': guidePractices follows point');
         for (const binding of Object.values(guidePractices ?? {}) as any[]) assert.ok(project.targets.some((t: any) => t.name === binding.name));
         assert.deepEqual(presentation, {layout: 'chat', history: true, chatTitle: 'プラとモコ',
@@ -241,4 +244,32 @@ test('block figures show the practice scripts as static SVG beside the lines tha
         }
     }
     assert.deepEqual((await readdir(path.join(dir, spec.output))).sort(), [...listed].sort());
+});
+
+test('the effects and testing lessons link to each other and use the same fee calculation', async () => {
+    for (const [unit, chapter] of [['effects', '05'], ['testing', '04']]) {
+        const lesson = await readJSON('docs/talk-lessons/' + unit + '.json');
+        const steps = lesson.sections.flatMap((section: any) => section.steps);
+        assert.ok(steps.some((step: any) => step.links?.some((link: any) => link.url === 'index.html#chapter-' + chapter)));
+        const files = unzipSync(await readFile(path.join(root, 'docs/work/functions-' + unit + '-4.0.sb3')));
+        const {blocks} = JSON.parse(strFromU8(files['project.json'])).targets[1];
+        if (unit === 'effects') {
+            assert.equal(blocks.def.next, 'reset');
+            assert.equal(blocks.reset.fields.VARIABLE[0], '点数');
+            assert.equal(blocks.reset.next, 'return');
+        } else {
+            assert.equal(blocks.def.next, 'return');
+            assert.deepEqual(blocks.multiply.inputs.NUM2[2], [4, '']);
+        }
+        assert.equal(blocks.return.opcode, 'procedures_return');
+        assert.equal(blocks.return.next, null);
+        assert.equal(blocks.return.inputs.VALUE[1], 'multiply');
+        assert.equal(blocks.multiply.opcode, 'operator_multiply');
+        const calls = Object.values(blocks).filter((b: any) => b.opcode === 'procedures_call') as any[];
+        assert.equal(calls.length, 4);
+        for (const call of calls) {
+            assert.equal(call.mutation.return, '1');
+            assert.equal(blocks[call.parent].fields.VARIABLE[0], '料金');
+        }
+    }
 });

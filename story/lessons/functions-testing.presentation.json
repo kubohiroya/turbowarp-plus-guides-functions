@@ -43,7 +43,14 @@
     "feature-5": {},
     "feature-6": {},
     "feature-7": {},
-    "feature-8": {},
+    "feature-8": {
+      "links": [
+        {
+          "label": "第4単元「副作用と状態」で純粋関数の印を確かめる",
+          "url": "index.html#chapter-04"
+        }
+      ]
+    },
     "feature-9": {},
     "feature-10": {},
     "how": {},
@@ -76,7 +83,14 @@
     "practice-0": {},
     "practice-1": {},
     "practice-2": {},
-    "practice-3": {},
+    "practice-3": {
+      "links": [
+        {
+          "label": "機能ガイド「純粋関数の印を見る」",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#pure-functions"
+        }
+      ]
+    },
     "question": {},
     "explanation": {},
     "caution-0": {},
@@ -87,6 +101,10 @@
         "alt": "確認するポイントを整理したモコ"
       },
       "links": [
+        {
+          "label": "第4単元「副作用と状態」で純粋関数の印を確かめる",
+          "url": "index.html#chapter-04"
+        },
         {
           "label": "この単元の詳しい操作と確認事項",
           "url": "../index.html#talk-testing"

@@ -88,6 +88,10 @@
       },
       "links": [
         {
+          "label": "第5単元「どう確かめる？」で料金をテストする",
+          "url": "index.html#chapter-05"
+        },
+        {
           "label": "この単元の詳しい操作と確認事項",
           "url": "../index.html#talk-effects"
         },
@@ -98,6 +102,22 @@
         {
           "label": "機能ガイド：テスト",
           "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/testing/#workflow"
+        }
+      ]
+    },
+    "test-link": {
+      "links": [
+        {
+          "label": "第5単元「どう確かめる？」で料金をテストする",
+          "url": "index.html#chapter-05"
+        }
+      ]
+    },
+    "pure-mark": {
+      "links": [
+        {
+          "label": "機能ガイド「純粋関数の印を見る」",
+          "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#pure-functions"
         }
       ]
     }

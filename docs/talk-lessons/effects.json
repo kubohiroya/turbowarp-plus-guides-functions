@@ -16,7 +16,7 @@
     }
   },
   "title": "関数：副作用と状態",
-  "summary": "計算の結果と、変数など外部の状態への変更を分けて確認できます。",
+  "summary": "料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。",
   "sections": [
     {
       "id": "motivation",
@@ -80,7 +80,7 @@
         {
           "id": "capability",
           "actor": "pura",
-          "text": "計算の結果と、変数など外部の状態への変更を分けて確認できます。",
+          "text": "料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -230,7 +230,7 @@
         {
           "id": "feature-9",
           "actor": "pura",
-          "text": "乱数や現在時刻、外の変数を読むと変わる場合がある。そうした依存を除いた純粋な計算なら予測しやすいよ。",
+          "text": "乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあるよ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -246,6 +246,87 @@
           "id": "feature-10",
           "actor": "moko",
           "text": "計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "pure",
+          "actor": "pura",
+          "text": "同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼ぶよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "pure-example",
+          "actor": "moko",
+          "text": "個数と単価だけで料金を計算して返すんだね。料金を画面に出すのは、呼び出した側の仕事！",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "pure-mark",
+          "actor": "pura",
+          "text": "Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付くよ。引数に数を直接入れた呼び出しにも付くんだ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "機能ガイド「純粋関数の印を見る」",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#pure-functions"
+            }
+          ]
+        },
+        {
+          "id": "pure-question",
+          "actor": "moko",
+          "text": "じゃあ、チェックが付かない関数は、直さないといけないの？",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "pure-limit",
+          "actor": "pura",
+          "text": "印がなくても間違いとは限らないよ。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんだ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -311,7 +392,7 @@
         {
           "id": "practice-0",
           "actor": "pura",
-          "text": "Gのかたまりをクリックしよう。「料金」は360、「点数」は0になる。Gの最初では点数を9にしているよ。",
+          "text": "Gのかたまりをクリックしよう。最初に点数を9にしてから、3個分の料金を計算するよ。",
           "point": {
             "block": "key"
           },
@@ -327,9 +408,25 @@
           }
         },
         {
+          "id": "read-values",
+          "actor": "pura",
+          "text": "左端の「変数」を開いて、「料金」と「点数」の値を見てね。確認したら「自由配置」に戻ろう。",
+          "point": "panel.variables",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
           "id": "practice-1",
           "actor": "moko",
-          "text": "右側の料金の定義を読むね。掛け算の後に「点数を0にする」があり、呼び出すたびに点数も変えている。",
+          "text": "料金は360、点数は0だ。右の定義を見ると、掛け算の結果を返す前に「点数を0にする」がある。定義にもGの呼び出しにも、まだチェックがないね。",
           "point": {
             "block": "reset"
           },
@@ -347,7 +444,7 @@
         {
           "id": "practice-2",
           "actor": "pura",
-          "text": "その定義の「点数を0にする」だけを取り外し、Gのかたまりをもう一度実行しよう。",
+          "text": "「点数を0にする」を下のブロックごと右へ動かそう。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直してね。",
           "point": {
             "block": "reset"
           },
@@ -363,9 +460,63 @@
           }
         },
         {
+          "id": "check-def",
+          "actor": "pura",
+          "text": "「個数 × 単価」を返すブロックが定義につながっているかな？ 定義の帽子に緑のチェックが付くよ。",
+          "point": {
+            "block": "def"
+          },
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "check-call",
+          "actor": "moko",
+          "text": "Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうだね。",
+          "point": {
+            "block": "call"
+          },
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
+          "id": "rerun",
+          "actor": "pura",
+          "text": "もう一度Gをクリックしよう。さっきと同じ方法で、料金と点数の両方を確かめてね。",
+          "point": {
+            "block": "key"
+          },
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
           "id": "practice-3",
           "actor": "moko",
-          "text": "料金が360のまま、点数が9で残るか確かめるね。計算と別の状態変更を分離できたかを、二つの値で比べよう。",
+          "text": "定義とGの呼び出しに緑のチェックが付いて、料金は360、点数は9のまま。計算だけを取り出せたね！",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -416,7 +567,7 @@
         {
           "id": "caution-0",
           "actor": "pura",
-          "text": "副作用が常に悪いわけではない。表示や保存など必要な変更は、名前と役割から読み取れるようにする。",
+          "text": "自分の作品でも、計算や判定をできるだけ純粋関数に切り出そう。必要な値は引数で渡して、表示や保存は呼び出し側に任せるんだ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -431,7 +582,7 @@
         {
           "id": "caution-1",
           "actor": "moko",
-          "text": "この練習の「点数」はスプライト専用で、既存作品の同名変数は変更しない。外したブロックはUndoでも戻せる。",
+          "text": "ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返す関数にしよう。点数を書き換えるのは呼び出し側だね。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -444,9 +595,30 @@
           }
         },
         {
+          "id": "test-link",
+          "actor": "pura",
+          "text": "それならゲームを進めなくても、9と3を渡して12が返るか試せるね。第5単元「どう確かめる？」では、料金の純粋関数をテストしよう。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "第5単元「どう確かめる？」で料金をテストする",
+              "url": "index.html#chapter-05"
+            }
+          ]
+        },
+        {
           "id": "takeaway",
           "actor": "moko",
-          "text": "操作した場所と結果を自分で確かめるね。\n副作用は必要。ただし影響を明示する\n計算と外部への作用を分けて考える\n隠れた共有状態・乱数・時刻に注意",
+          "text": "必要な値は引数で渡す。\n計算した値を返し、表示や保存は外で。\n緑のチェックを見つけたら、次はテスト！",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -462,6 +634,10 @@
             "alt": "確認するポイントを整理したモコ"
           },
           "links": [
+            {
+              "label": "第5単元「どう確かめる？」で料金をテストする",
+              "url": "index.html#chapter-05"
+            },
             {
               "label": "この単元の詳しい操作と確認事項",
               "url": "../index.html#talk-effects"
@@ -483,7 +659,7 @@
     {
       "category": "仕組み",
       "title": "副作用と状態",
-      "description": "計算の結果と、変数など外部の状態への変更を分けて確認できます。",
+      "description": "料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。",
       "src": "assets/diagram-functions-effects-0.gif",
       "captions": [
         "計算前の点数は9",

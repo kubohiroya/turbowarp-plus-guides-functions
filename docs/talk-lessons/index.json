@@ -43,7 +43,7 @@
       "source": "lessons/functions-effects.k4.yml",
       "presentation": "lessons/functions-effects.presentation.json",
       "title": "関数：副作用と状態",
-      "summary": "計算の結果と、変数など外部の状態への変更を分けて確認できます。",
+      "summary": "料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。",
       "project": "../work/functions-effects-4.0.sb3",
       "script": "../work/functions-effects.k4.yml"
     },
