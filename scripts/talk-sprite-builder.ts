@@ -2,7 +2,7 @@
 // Shared authoring helpers; lesson text and exercises stay in their owning course.
 import assert from 'node:assert/strict';
 export interface Block {opcode: string; inputs?: Record<string, unknown>; fields?: Record<string, unknown[]>;
-    mutation?: Record<string, unknown>; shadow?: boolean; id?: string}
+    mutation?: Record<string, unknown>; shadow?: boolean; numberShadow?: boolean; id?: string}
 export const block = (opcode: string, inputs: Record<string, unknown> = {}, fields: Record<string, unknown[]> = {},
     extra: Partial<Block> = {}): Block => ({opcode, inputs, fields, ...extra});
 /** Give a block a stable ID so a lesson line can point at it (`point: {block: id}`). */
@@ -41,7 +41,7 @@ export class SpriteBuilder {
     say(value: unknown) {return block('looks_say', {MESSAGE: value});}
     argument(name: string) {return block('argument_reporter_string_number', {}, {VALUE: [name, null]});}
     procedure(name: string, args: string[], defaults: Array<string | number>, body: Block[], x = 420, y = 40,
-        names: {definition?: string; inputs?: string[]} = {}) {
+        names: {definition?: string; inputs?: string[]; reporter?: boolean} = {}) {
         assert.ok(!names.inputs || names.inputs.length === args.length, name + ': one input name per argument');
         const ids = names.inputs ?? args.map((_, i) => this.prefix + '-argument-' + name + '-' + i);
         const proccode = name + args.map(() => ' %s').join('');
@@ -50,7 +50,9 @@ export class SpriteBuilder {
             {shadow: true, mutation: {...mutation, argumentnames: JSON.stringify(args), argumentdefaults: JSON.stringify(defaults)}});
         const definition = block('procedures_definition', {custom_block: prototype});
         this.stack([names.definition ? named(names.definition, definition) : definition, ...body], x, y);
-        return (...values: unknown[]) => block('procedures_call', Object.fromEntries(ids.map((id, i) => [id, values[i]])), {}, {mutation});
+        // TurboWarp marks reporter calls with return type 1. The prototype stays unchanged.
+        const callMutation = names.reporter ? {...mutation, return: '1'} : mutation;
+        return (...values: unknown[]) => block('procedures_call', Object.fromEntries(ids.map((id, i) => [id, values[i]])), {}, {mutation: callMutation});
     }
     private compile(spec: Block, parent: string | null): string {
         const id = spec.id ?? this.id();
@@ -62,8 +64,12 @@ export class SpriteBuilder {
             if (Array.isArray(value)) {
                 const first = this.sequence(value as Block[], id); if (first) result.inputs[name] = [2, first];
             } else if (value && typeof value === 'object' && 'primitive' in value) result.inputs[name] = [1, value.primitive];
-            else if (value && typeof value === 'object' && 'opcode' in value) result.inputs[name] = [(value as Block).shadow ? 1 : 2, this.compile(value as Block, id)];
-            else result.inputs[name] = [1, [typeof value === 'number' ? 4 : 10, String(value ?? '')]];
+            else if (value && typeof value === 'object' && 'opcode' in value) {
+                const input = value as Block;
+                const child = this.compile(input, id);
+                // Keep an editable number field when the learner pulls the reporter out.
+                result.inputs[name] = input.numberShadow ? [3, child, [4, '']] : [input.shadow ? 1 : 2, child];
+            } else result.inputs[name] = [1, [typeof value === 'number' ? 4 : 10, String(value ?? '')]];
         }
         return id;
     }

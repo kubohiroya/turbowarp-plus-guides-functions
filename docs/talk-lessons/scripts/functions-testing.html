@@ -112,12 +112,12 @@
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#functions-testing--feature-8">会話で読む</a><span class="ln" id="L112">112</span>    - Moko.say:
 <span class="ln" id="L113">113</span>        styles: [moko]
 <span class="ln" id="L114">114</span>        anchor: feature-8
-<span class="ln" id="L115">115</span>        text: Scratchなら、個数0、1、5で実行して動きを観察できる。自動チェックは結果の受け渡しも設計が要るね。
+<span class="ln" id="L115">115</span>        text: 第4単元「副作用と状態」の純粋関数には緑のチェックが付いたよ。もう料金のテストは合格？
 <span class="ln" id="L116">116</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#functions-testing--feature-9">会話で読む</a><span class="ln" id="L117">117</span>    - Pura.say:
 <span class="ln" id="L118">118</span>        styles: [pura]
 <span class="ln" id="L119">119</span>        anchor: feature-9
-<span class="ln" id="L120">120</span>        text: 中の手順をそのまま写したテストでは、同じ勘違いをしがち。使う側が欲しい振る舞いを確かめよう。
+<span class="ln" id="L120">120</span>        text: 印が付いても式を間違えているかもしれないよ。でも純粋関数なら、点数や画面を毎回元に戻さず、引数と返る値だけでテストできるんだ。
 <span class="ln" id="L121">121</span>        waitFor: advance
 </div><div class="action" id="feature-10"><a class="say" href="../../talk-lessons/index.html#functions-testing--feature-10">会話で読む</a><span class="ln" id="L122">122</span>    - Moko.say:
 <span class="ln" id="L123">123</span>        styles: [moko]
@@ -152,7 +152,7 @@
 <span class="ln" id="L152">152</span>        styles: [moko]
 <span class="ln" id="L153">153</span>        anchor: practice-1
 <span class="ln" id="L154">154</span>        point: {block: tkey}
-<span class="ln" id="L155">155</span>        text: Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。
+<span class="ln" id="L155">155</span>        text: Tの中に緑のチェックが三つあるね。Tのかたまりをクリックして、返ってきた料金を順に記録するよ。
 <span class="ln" id="L156">156</span>        figure:
 <span class="ln" id="L157">157</span>          asset: blocks_testing_t
 <span class="ln" id="L158">158</span>          alt: &quot;Tの台本。料金の記録を空にした後、個数0・1・3で料金を計算し、そのたびに「料金を料金の記録に追加する」。追加する三つのブロックが赤い枠で囲まれています。&quot;
@@ -161,108 +161,115 @@
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#functions-testing--practice-2">会話で読む</a><span class="ln" id="L161">161</span>    - Pura.say:
 <span class="ln" id="L162">162</span>        styles: [pura]
 <span class="ln" id="L163">163</span>        anchor: practice-2
-<span class="ln" id="L164">164</span>        text: リストの1番目から順に、期待値0・120・360と照合しよう。「確認結果」の文は最後の料金だけを調べているので、リストも読む必要がある。
-<span class="ln" id="L165">165</span>        figure:
-<span class="ln" id="L166">166</span>          asset: blocks_testing_check
-<span class="ln" id="L167">167</span>          alt: &quot;Tの台本。最後の「もし 料金＝360 なら／でなければ」が赤い枠で囲まれています。ここでは最後の料金が360かどうかだけを調べ、確認結果を書きます。&quot;
-<span class="ln" id="L168">168</span>          caption: &quot;確認結果を決める「もし 料金＝360 なら」（赤い枠）。調べるのは最後の料金だけ&quot;
-<span class="ln" id="L169">169</span>        waitFor: advance
-</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#functions-testing--practice-3">会話で読む</a><span class="ln" id="L170">170</span>    - Moko.say:
-<span class="ln" id="L171">171</span>        styles: [moko]
-<span class="ln" id="L172">172</span>        anchor: practice-3
-<span class="ln" id="L173">173</span>        point: {block: multiply}
-<span class="ln" id="L174">174</span>        text: 定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。
-<span class="ln" id="L175">175</span>        figure:
-<span class="ln" id="L176">176</span>          asset: result_testing_practice_3
-<span class="ln" id="L177">177</span>          alt: &quot;定義の掛け算の一方が100に変わり、赤い枠で囲まれている。料金の記録は0、100、300。&quot;
-<span class="ln" id="L178">178</span>          caption: &quot;わざと間違えた定義では、期待値 0・120・360 と合わない&quot;
-<span class="ln" id="L179">179</span>        waitFor: advance
-</div><span class="ln" id="L180">180</span>    - goto: more
-<span class="ln" id="L181">181</span><span id="scene-more"></span>  more:
-<span class="ln" id="L182">182</span>    # 4 補足
-<span class="ln" id="L183">183</span>    - stage: board
-<span class="ln" id="L184">184</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
-<span class="ln" id="L185">185</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
-<span class="ln" id="L186">186</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
-<span class="ln" id="L187">187</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
-<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#functions-testing--question">会話で読む</a><span class="ln" id="L188">188</span>    - Pura.say:
-<span class="ln" id="L189">189</span>        styles: [pura]
-<span class="ln" id="L190">190</span>        anchor: question
-<span class="ln" id="L191">191</span>        text: |-
-<span class="ln" id="L192">192</span>          通常の例に加えて確かめたいのは？
-<span class="ln" id="L193">193</span>          A：中身を見ず、成功したと思う
-<span class="ln" id="L194">194</span>          B：0個・1個など境界のケース
-<span class="ln" id="L195">195</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
-<span class="ln" id="L196">196</span>        waitFor: advance
-</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-testing--explanation">会話で読む</a><span class="ln" id="L197">197</span>    - Pura.say:
-<span class="ln" id="L198">198</span>        styles: [pura]
-<span class="ln" id="L199">199</span>        anchor: explanation
-<span class="ln" id="L200">200</span>        text: B。境界では、繰り返しの回数などの間違いが見つかることがある。対象外の入力の方針も決めておこう。
-<span class="ln" id="L201">201</span>        waitFor: advance
-</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-testing--caution-0">会話で読む</a><span class="ln" id="L202">202</span>    - Pura.say:
-<span class="ln" id="L203">203</span>        styles: [pura]
-<span class="ln" id="L204">204</span>        anchor: caution-0
-<span class="ln" id="L205">205</span>        text: マイナスや小数を許すかは別の仕様。今回の約束は個数が0以上の整数、単価が0以上という範囲だよ。
-<span class="ln" id="L206">206</span>        waitFor: advance
-</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-testing--caution-1">会話で読む</a><span class="ln" id="L207">207</span>    - Moko.say:
-<span class="ln" id="L208">208</span>        styles: [moko]
-<span class="ln" id="L209">209</span>        anchor: caution-1
-<span class="ln" id="L210">210</span>        text: 確認コード自身が何を調べるかも読む。最後の一件の一致を、全ケースの成功として扱わない。
-<span class="ln" id="L211">211</span>        waitFor: advance
-</div><span class="ln" id="L212">212</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-testing--takeaway">会話で読む</a><span class="ln" id="L213">213</span>    - Moko.say:
-<span class="ln" id="L214">214</span>        styles: [moko]
-<span class="ln" id="L215">215</span>        anchor: takeaway
-<span class="ln" id="L216">216</span>        text: |-
-<span class="ln" id="L217">217</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L218">218</span>          入力・結果・対象外入力の約束を決める
-<span class="ln" id="L219">219</span>          普通の例と境界、不具合の再現例を選ぶ
-<span class="ln" id="L220">220</span>          期待値は実装の写しから作らない
-<span class="ln" id="L221">221</span>        waitFor: advance
-</div><span class="ln" id="L222">222</span>bubbleStyles:
-<span class="ln" id="L223">223</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L224">224</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L225">225</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L226">226</span>textStyles:
-<span class="ln" id="L227">227</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L228">228</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L229">229</span>assets:
-<span class="ln" id="L230">230</span>  result_testing_practice_3:
-<span class="ln" id="L231">231</span>    kind: image
-<span class="ln" id="L232">232</span>    file: figures/results/testing-practice-3.svg
-<span class="ln" id="L233">233</span>    delivery: embedded
-<span class="ln" id="L234">234</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L235">235</span>  blocks_testing_t:
-<span class="ln" id="L236">236</span>    kind: image
-<span class="ln" id="L237">237</span>    file: figures/blocks/testing-t.svg
-<span class="ln" id="L238">238</span>    delivery: embedded
-<span class="ln" id="L239">239</span>    loading: eager
-<span class="ln" id="L240">240</span>    retention: story
-<span class="ln" id="L241">241</span>  blocks_testing_check:
-<span class="ln" id="L242">242</span>    kind: image
-<span class="ln" id="L243">243</span>    file: figures/blocks/testing-check.svg
-<span class="ln" id="L244">244</span>    delivery: embedded
-<span class="ln" id="L245">245</span>    loading: eager
-<span class="ln" id="L246">246</span>    retention: story
-<span class="ln" id="L247">247</span>  figure_functions_testing:
-<span class="ln" id="L248">248</span>    kind: image
-<span class="ln" id="L249">249</span>    file: figures/testing.svg
-<span class="ln" id="L250">250</span>    delivery: embedded
-<span class="ln" id="L251">251</span>    loading: eager
-<span class="ln" id="L252">252</span>    retention: story
-<span class="ln" id="L253">253</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L254">254</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L255">255</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L256">256</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L257">257</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L258">258</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L259">259</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L260">260</span>cover: { backdrop: board }
-<span class="ln" id="L261">261</span>controls:
-<span class="ln" id="L262">262</span>  keymaps:
-<span class="ln" id="L263">263</span>    tutorial:
-<span class="ln" id="L264">264</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L265">265</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L266">266</span>      ArrowUp: history.previousScene
-<span class="ln" id="L267">267</span>      ArrowDown: navigation.nextScene
+<span class="ln" id="L164">164</span>        point: panel.variables
+<span class="ln" id="L165">165</span>        text: 左端の「変数」で「料金の記録」の値を見て、順に0・120・360と比べよう。「確認結果」が調べるのは最後の料金だけだよ。見終わったら「自由配置」に戻ろう。
+<span class="ln" id="L166">166</span>        figure:
+<span class="ln" id="L167">167</span>          asset: blocks_testing_check
+<span class="ln" id="L168">168</span>          alt: &quot;Tの台本。最後の「もし 料金＝360 なら／でなければ」が赤い枠で囲まれています。ここでは最後の料金が360かどうかだけを調べ、確認結果を書きます。&quot;
+<span class="ln" id="L169">169</span>          caption: &quot;確認結果を決める「もし 料金＝360 なら」（赤い枠）。調べるのは最後の料金だけ&quot;
+<span class="ln" id="L170">170</span>        waitFor: advance
+</div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#functions-testing--practice-3">会話で読む</a><span class="ln" id="L171">171</span>    - Moko.say:
+<span class="ln" id="L172">172</span>        styles: [moko]
+<span class="ln" id="L173">173</span>        anchor: practice-3
+<span class="ln" id="L174">174</span>        point: {block: multiply}
+<span class="ln" id="L175">175</span>        text: 定義の掛け算から「単価」を外して、右の空き場所に置くね。空いた欄に100を入れてみよう。緑のチェックは残っているけど、Tをクリックすると0・100・300。二つ違う！
+<span class="ln" id="L176">176</span>        figure:
+<span class="ln" id="L177">177</span>          asset: result_testing_practice_3
+<span class="ln" id="L178">178</span>          alt: &quot;定義の掛け算の一方が100に変わり、赤い枠で囲まれている。料金の記録は0、100、300。&quot;
+<span class="ln" id="L179">179</span>          caption: &quot;緑のチェックは付いたまま。料金は0・100・300で二つが不一致&quot;
+<span class="ln" id="L180">180</span>        waitFor: advance
+</div><div class="action" id="restore"><a class="say" href="../../talk-lessons/index.html#functions-testing--restore">会話で読む</a><span class="ln" id="L181">181</span>    - Pura.say:
+<span class="ln" id="L182">182</span>        styles: [pura]
+<span class="ln" id="L183">183</span>        anchor: restore
+<span class="ln" id="L184">184</span>        point: {block: multiply}
+<span class="ln" id="L185">185</span>        text: 外した「単価」を100に重ねて戻し、もう一度Tをクリックしよう。緑のチェックが付いたまま、記録が0・120・360に戻るか確かめてね。
+<span class="ln" id="L186">186</span>        waitFor: advance
+</div><span class="ln" id="L187">187</span>    - goto: more
+<span class="ln" id="L188">188</span><span id="scene-more"></span>  more:
+<span class="ln" id="L189">189</span>    # 4 補足
+<span class="ln" id="L190">190</span>    - stage: board
+<span class="ln" id="L191">191</span>    - Pura.show: { skin: PuraExplain, x: -85, y: -95, scale: 22 }
+<span class="ln" id="L192">192</span>    - Moko.show: { skin: MokoThink, x: 85, y: -95, scale: 22 }
+<span class="ln" id="L193">193</span>    - Heading.show: { skin: Heading, x: 0, y: 146, scale: 100 }
+<span class="ln" id="L194">194</span>    - Heading.setText: { style: heading, text: { interpolate: { join: [{ variable: title }, { join: [&quot;\n4 &quot;, { variable: more_title }] }] } } }
+<div class="action" id="question"><a class="say" href="../../talk-lessons/index.html#functions-testing--question">会話で読む</a><span class="ln" id="L195">195</span>    - Pura.say:
+<span class="ln" id="L196">196</span>        styles: [pura]
+<span class="ln" id="L197">197</span>        anchor: question
+<span class="ln" id="L198">198</span>        text: |-
+<span class="ln" id="L199">199</span>          通常の例に加えて確かめたいのは？
+<span class="ln" id="L200">200</span>          A：中身を見ず、成功したと思う
+<span class="ln" id="L201">201</span>          B：0個・1個など境界のケース
+<span class="ln" id="L202">202</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L203">203</span>        waitFor: advance
+</div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-testing--explanation">会話で読む</a><span class="ln" id="L204">204</span>    - Pura.say:
+<span class="ln" id="L205">205</span>        styles: [pura]
+<span class="ln" id="L206">206</span>        anchor: explanation
+<span class="ln" id="L207">207</span>        text: B。境界では、繰り返しの回数などの間違いが見つかることがある。対象外の入力の方針も決めておこう。
+<span class="ln" id="L208">208</span>        waitFor: advance
+</div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-testing--caution-0">会話で読む</a><span class="ln" id="L209">209</span>    - Pura.say:
+<span class="ln" id="L210">210</span>        styles: [pura]
+<span class="ln" id="L211">211</span>        anchor: caution-0
+<span class="ln" id="L212">212</span>        text: マイナスや小数を許すかは別の仕様。今回の約束は個数が0以上の整数、単価が0以上という範囲だよ。
+<span class="ln" id="L213">213</span>        waitFor: advance
+</div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-testing--caution-1">会話で読む</a><span class="ln" id="L214">214</span>    - Moko.say:
+<span class="ln" id="L215">215</span>        styles: [moko]
+<span class="ln" id="L216">216</span>        anchor: caution-1
+<span class="ln" id="L217">217</span>        text: 確認コード自身が何を調べるかも読む。最後の一件の一致を、全ケースの成功として扱わない。
+<span class="ln" id="L218">218</span>        waitFor: advance
+</div><span class="ln" id="L219">219</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-testing--takeaway">会話で読む</a><span class="ln" id="L220">220</span>    - Moko.say:
+<span class="ln" id="L221">221</span>        styles: [moko]
+<span class="ln" id="L222">222</span>        anchor: takeaway
+<span class="ln" id="L223">223</span>        text: |-
+<span class="ln" id="L224">224</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L225">225</span>          入力・結果・対象外入力の約束を決める
+<span class="ln" id="L226">226</span>          普通の例と境界、不具合の再現例を選ぶ
+<span class="ln" id="L227">227</span>          期待値は実装の写しから作らない
+<span class="ln" id="L228">228</span>        waitFor: advance
+</div><span class="ln" id="L229">229</span>bubbleStyles:
+<span class="ln" id="L230">230</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L231">231</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L232">232</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L233">233</span>textStyles:
+<span class="ln" id="L234">234</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L235">235</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L236">236</span>assets:
+<span class="ln" id="L237">237</span>  result_testing_practice_3:
+<span class="ln" id="L238">238</span>    kind: image
+<span class="ln" id="L239">239</span>    file: figures/results/testing-practice-3.svg
+<span class="ln" id="L240">240</span>    delivery: embedded
+<span class="ln" id="L241">241</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L242">242</span>  blocks_testing_t:
+<span class="ln" id="L243">243</span>    kind: image
+<span class="ln" id="L244">244</span>    file: figures/blocks/testing-t.svg
+<span class="ln" id="L245">245</span>    delivery: embedded
+<span class="ln" id="L246">246</span>    loading: eager
+<span class="ln" id="L247">247</span>    retention: story
+<span class="ln" id="L248">248</span>  blocks_testing_check:
+<span class="ln" id="L249">249</span>    kind: image
+<span class="ln" id="L250">250</span>    file: figures/blocks/testing-check.svg
+<span class="ln" id="L251">251</span>    delivery: embedded
+<span class="ln" id="L252">252</span>    loading: eager
+<span class="ln" id="L253">253</span>    retention: story
+<span class="ln" id="L254">254</span>  figure_functions_testing:
+<span class="ln" id="L255">255</span>    kind: image
+<span class="ln" id="L256">256</span>    file: figures/testing.svg
+<span class="ln" id="L257">257</span>    delivery: embedded
+<span class="ln" id="L258">258</span>    loading: eager
+<span class="ln" id="L259">259</span>    retention: story
+<span class="ln" id="L260">260</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L261">261</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L262">262</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L263">263</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L264">264</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L265">265</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L266">266</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L267">267</span>cover: { backdrop: board }
+<span class="ln" id="L268">268</span>controls:
+<span class="ln" id="L269">269</span>  keymaps:
+<span class="ln" id="L270">270</span>    tutorial:
+<span class="ln" id="L271">271</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L272">272</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L273">273</span>      ArrowUp: history.previousScene
+<span class="ln" id="L274">274</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

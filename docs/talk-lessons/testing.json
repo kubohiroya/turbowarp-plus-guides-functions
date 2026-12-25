@@ -215,7 +215,7 @@
         {
           "id": "feature-8",
           "actor": "moko",
-          "text": "Scratchなら、個数0、1、5で実行して動きを観察できる。自動チェックは結果の受け渡しも設計が要るね。",
+          "text": "第4単元「副作用と状態」の純粋関数には緑のチェックが付いたよ。もう料金のテストは合格？",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -225,12 +225,18 @@
               "target": "code.workspace",
               "side": "bottom"
             }
-          }
+          },
+          "links": [
+            {
+              "label": "第4単元「副作用と状態」で純粋関数の印を確かめる",
+              "url": "index.html#chapter-04"
+            }
+          ]
         },
         {
           "id": "feature-9",
           "actor": "pura",
-          "text": "中の手順をそのまま写したテストでは、同じ勘違いをしがち。使う側が欲しい振る舞いを確かめよう。",
+          "text": "印が付いても式を間違えているかもしれないよ。でも純粋関数なら、点数や画面を毎回元に戻さず、引数と返る値だけでテストできるんだ。",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -326,7 +332,7 @@
         {
           "id": "practice-1",
           "actor": "moko",
-          "text": "Tのかたまりをクリックするね。「料金の記録」リストに、実際の結果が三つ追加される。",
+          "text": "Tの中に緑のチェックが三つあるね。Tのかたまりをクリックして、返ってきた料金を順に記録するよ。",
           "point": {
             "block": "tkey"
           },
@@ -344,7 +350,8 @@
         {
           "id": "practice-2",
           "actor": "pura",
-          "text": "リストの1番目から順に、期待値0・120・360と照合しよう。「確認結果」の文は最後の料金だけを調べているので、リストも読む必要がある。",
+          "text": "左端の「変数」で「料金の記録」の値を見て、順に0・120・360と比べよう。「確認結果」が調べるのは最後の料金だけだよ。見終わったら「自由配置」に戻ろう。",
+          "point": "panel.variables",
           "placement": {
             "pura": {
               "target": "code.workspace",
@@ -359,7 +366,31 @@
         {
           "id": "practice-3",
           "actor": "moko",
-          "text": "定義の掛け算の一方を別の数へ変え、同じTで不一致が出るか確かめるね。確認したら元へ戻して、三つとも一致するか再実行する。",
+          "text": "定義の掛け算から「単価」を外して、右の空き場所に置くね。空いた欄に100を入れてみよう。緑のチェックは残っているけど、Tをクリックすると0・100・300。二つ違う！",
+          "point": {
+            "block": "multiply"
+          },
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "機能ガイド「純粋関数の印を見る」",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#pure-functions"
+            }
+          ]
+        },
+        {
+          "id": "restore",
+          "actor": "pura",
+          "text": "外した「単価」を100に重ねて戻し、もう一度Tをクリックしよう。緑のチェックが付いたまま、記録が0・120・360に戻るか確かめてね。",
           "point": {
             "block": "multiply"
           },
@@ -459,6 +490,10 @@
             "alt": "確認するポイントを整理したモコ"
           },
           "links": [
+            {
+              "label": "第4単元「副作用と状態」で純粋関数の印を確かめる",
+              "url": "index.html#chapter-04"
+            },
             {
               "label": "この単元の詳しい操作と確認事項",
               "url": "../index.html#talk-testing"

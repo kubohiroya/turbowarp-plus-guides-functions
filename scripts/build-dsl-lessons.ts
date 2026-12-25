@@ -175,7 +175,10 @@ export async function buildDslLessons() {
                 dsl4NarrativeControl: true, dsl4TurboWarpActionSurface: true, dsl4SpeechAdvanceTypewriter: true},
             replaceExisting: true, distributionProfile: 'source', embeddedSourceDocuments: true});
         const built = unzipSync(result.bytes), builtProject = JSON.parse(strFromU8(built['project.json']));
-        installPopout(builtProject, job.lessons, guides);
+        // The chat footer supports a next lesson and the course catalog, but no previous button.
+        const navigation = job.name === 'functions-effects' ? {course: course.id, next: 'functions-testing'} :
+            job.name === 'functions-testing' ? {course: course.id, next: null} : undefined;
+        installPopout(builtProject, job.lessons, guides, navigation);
         builtProject.extensionStorage.kubohiroyakamishibai4.components.kubohiroyakamishibairuntime4.application.startup = 'story';
         bindRuntime(builtProject, playback);
         built['project.json'] = strToU8(JSON.stringify(builtProject));

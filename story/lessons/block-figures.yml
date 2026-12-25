@@ -58,7 +58,7 @@ figures:
       parts: [{script: {opcode: procedures_definition}}]
       highlight: [{opcode: setvariableto, label: 点数, hat: {opcode: procedures_definition}}]
       caption: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
-      alt: 「定義 料金を計算する 個数 単価」の台本。掛け算で料金を決めた後の「点数を0にする」が赤い枠で囲まれています。
+      alt: 「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。
   cohesion:
     - anchors: [practice-0]
       file: cohesion-pair.svg
