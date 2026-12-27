@@ -24,5 +24,5 @@ jobs:
       - run: python scripts/build-map.py && git diff --exit-code docs/map
       - run: node tests/map.mjs
       - run: pip install playwright==1.56.0
-      - run: python -m playwright install --with-deps chromium
+      - run: python -m playwright install --with-deps --only-shell chromium
       - run: python tests/map.py
