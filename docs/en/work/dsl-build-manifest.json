@@ -2,17 +2,17 @@
   "version": 1,
   "course": "functions",
   "app": {
-    "version": "4.0.124",
-    "baseSha256": "b10bc849b7f7c385a184e1eebc3ce777e1de787803cd106f836cb05bb681f4f6",
-    "runtimeSha256": "9fbb0695c5d720e959317eaf4503e23dc340f892d2afb3e986679f59c334c3f3",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.124/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.136",
+    "baseSha256": "3eddf152b12519666bfb397d64b93551f81e5bdb7a8ca470cc959eb11f2408e0",
+    "runtimeSha256": "9eed1bbdeda5504243829b08aa932336416d3eb2fc852860861db048aa551017",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.136/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "functions-role-4.0.sb3",
       "bytes": 97100,
-      "sha256": "4741579a1f03aa844b60ee42d47173195f9adfaa6eab9f2e397b9d71830bc585",
+      "sha256": "d820cd41f700f4ed7e4c1434cbd5f9aa1bd8c94aaa7529cfb5e66c33efa1acca",
       "source": "docs/en/work/functions-role.k4.yml",
       "sourceSha256": "dba31827f9c8ea8b2f25c1dfb23e82c2700a9127fc952980e1c0faf69e119a09",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "functions-inputs-4.0.sb3",
-      "bytes": 95188,
-      "sha256": "e6d48ac742e3f90d026bc20898437056affc96f2acf4b7583ab9f3ae3ce29774",
+      "bytes": 95187,
+      "sha256": "6e34f7e597797670df2bc414ee271114926326c083e00255fade521040348fe9",
       "source": "docs/en/work/functions-inputs.k4.yml",
       "sourceSha256": "39694d779448f1ac803d20edf673659e8d622d2e471091a2748789a05f6d4d34",
       "sections": 4,
@@ -46,7 +46,7 @@
     {
       "filename": "functions-cohesion-4.0.sb3",
       "bytes": 97272,
-      "sha256": "9d45a63bca9b1fd60ccc15e0ae9450ba86c3947e1d3ecff3b156fff4aee0d01a",
+      "sha256": "540daaab5f270d9695cadda4b460bb95aa0cfc2056c11dcc8b483a61a26b0d04",
       "source": "docs/en/work/functions-cohesion.k4.yml",
       "sourceSha256": "1a4cbc6997b9045518b1a720721caa3e6815c196ed4c7e459c38d7275f025d1c",
       "sections": 4,
@@ -63,7 +63,7 @@
     {
       "filename": "functions-effects-4.0.sb3",
       "bytes": 97726,
-      "sha256": "832fb8b6ddb29c911ef36103f31110fc19c1c4eeccef2a01f2c82062d5934ced",
+      "sha256": "ebd38eabb07386f881c268a1c3c05c98f0eafe7341ad73411b62c0e2cc5da84f",
       "source": "docs/en/work/functions-effects.k4.yml",
       "sourceSha256": "dbb0ca139f8927e336bee6c93abc1d7a3bbd7a4db7de1812fce75b67ab4acb0e",
       "sections": 4,
@@ -79,8 +79,8 @@
     },
     {
       "filename": "functions-testing-4.0.sb3",
-      "bytes": 99840,
-      "sha256": "878140aecde757f82d9f7b349ed865e328eb597bdec6a6346472c6b785131037",
+      "bytes": 99838,
+      "sha256": "7f850e62ae34c64bfe397f4b655fdd4061b00b8e2ebd58cd3ac464054f03c855",
       "source": "docs/en/work/functions-testing.k4.yml",
       "sourceSha256": "dc2fb1f86c2b2a3457948e1b5d2fc3adeed200e1163fadcf373ac5dd5b4aa051",
       "sections": 4,
@@ -97,7 +97,7 @@
     {
       "filename": "functions-refactor-4.0.sb3",
       "bytes": 96898,
-      "sha256": "3650eaa1964f9baf1bba5afd5bfb3f0ba3ed200218e516094ee59eb11676349f",
+      "sha256": "7a6909119ab8dcb35184a65b3a0f5f966d017b00c885baa40de1a4e65bafc4e5",
       "source": "docs/en/work/functions-refactor.k4.yml",
       "sourceSha256": "e7bc4370b68c2f3b9c464cd4db0bf7396674a838726cb97e0e519aa2102feaa1",
       "sections": 4,
@@ -113,8 +113,8 @@
     },
     {
       "filename": "functions-4.0.sb3",
-      "bytes": 178452,
-      "sha256": "44060904fb2d4cf2c25c47634e2a4213cec36710c6ea1b5cacb16f6d875742e0",
+      "bytes": 178449,
+      "sha256": "5287bb7065d6d7458578ce3a0df496472e5af85b7a4bce95ffb5e6a0d13b0f95",
       "source": "docs/en/work/functions.k4.yml",
       "sourceSha256": "0ddb2e138f78940db55f26607201041c3530efdf01d03ae15af32085ee847c97",
       "sections": 24,
