@@ -1,0 +1,88 @@
+# 全単元に共通する英訳。ja は原文と一致しなければならず、違えばビルドが止まります。
+strings:
+  - ja: プラとモコ
+    en: Pura and Moko
+  - ja: プラ
+    en: Pura
+  - ja: モコ
+    en: Moko
+  - ja: 動機
+    en: Motivation
+  - ja: 機能
+    en: What it does
+  - ja: 使い方
+    en: Try it
+  - ja: 補足
+    en: More
+  - ja: ステージをクリックして進む　Space で一時停止・再生
+    en: Click the stage to continue. Press Space to pause or play.
+  - ja: 講座の操作結果
+    en: "lesson action result "
+  - ja: 講座の操作を確かめる
+    en: check lesson action
+  - ja: やりたいことを考えるモコ
+    en: Moko thinking about what to do
+  - ja: 確認するポイントを整理したモコ
+    en: Moko with the points to check worked out
+  - ja: この単元の詳しい操作と確認事項
+    en: Detailed steps for this unit (Japanese)
+  - ja: 機能ガイド：検索
+    en: "Feature guide: Search and replace"
+  - ja: 機能ガイド：ブレークポイント
+    en: "Feature guide: Blocks and breakpoints"
+  - ja: 機能ガイド：テスト
+    en: "Feature guide: Test projects"
+  - ja: 表示した数
+    en: stars shown
+  - ja: 最後の個数
+    en: last count
+  - ja: 最後の間隔
+    en: last spacing
+  - ja: クローンか
+    en: is clone
+  - ja: 星を並べる %s %s
+    en: line up stars %s %s
+  - ja: '["個数","間隔"]'
+    en: '["count","spacing"]'
+  - ja: 個数
+    en: count
+  - ja: 間隔
+    en: spacing
+  - ja: 星
+    en: star
+  - ja: Gのかたまりをコード画面でクリックして実行します。呼び出しの個数と間隔を一つずつ変更して比べます。変数はこのスプライト専用です。
+    en: Click the G script in the code area to run it. Change the count or the spacing in the call, one at a time, and compare. The variables belong to this sprite only.
+  - ja: 星を並べる
+    en: line up stars
+  - ja: 機能ガイド：ハットと関数
+    en: "Feature guide: Hats and functions"
+  - ja: 機能ガイド「純粋関数の印を見る」
+    en: "Feature guide: Recognize pure functions"
+  - ja: 料金
+    en: price
+  - ja: 点数
+    en: score
+  - ja: 確認結果
+    en: check result
+  - ja: 未実行
+    en: not run
+  - ja: 料金の記録
+    en: price log
+  - ja: 料金を計算する %s %s
+    en: work out price %s %s
+  - ja: '["個数","単価"]'
+    en: '["count","unit price"]'
+  - ja: 単価
+    en: unit price
+  - ja: 最後の料金は360
+    en: last price is 360
+  - ja: 最後の料金が不一致
+    en: last price does not match
+  - ja: Scratch標準の定義ブロックは値を返しません。この例では、このスプライトの変数「料金」に結果を書きます。Tの記録 [0,120,360] を期待値と一つずつ比べます。
+    en: Standard Scratch custom blocks don't return a value. This example writes the result to this sprite's variable "price". Compare the log from T, [0,120,360], with the expected values one by one.
+  - ja: Plus Editorでは、関数が返した値を呼び出し側で「料金」に入れられます。緑のチェックは純粋関数の印です。計算が正しいかは、Tの記録を期待値 0・120・360 と比べて確かめます。
+    en: In the Plus Editor, the caller can put the value a function returns into "price". A green check marks a pure function. To see whether the calculation is right, compare the log from T with the expected values 0, 120 and 360.
+lines:
+  prepare:
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.

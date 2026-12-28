@@ -1,0 +1,412 @@
+# Functions: What a function really is
+# Generated from the Japanese source story/lessons/functions-role.k4.yml and story/locales/en/functions-role.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Functions: What a function really is"
+  summary: Tell a definition from a call, and check in the code what job a name stands for.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I want to give a name to the code that lines up five stars, so it's easier to read later. How about "Star Line-Up Master"?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: Do you want to change how the stars look? Or how the steps that line them up read?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: I want the steps to be easier to read. And I'd like to use the same line-up with a different number of stars.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can tell a definition from a call, and check in the code what job a name stands for.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: Functions? Those scary things in math tests? I'm calling in sick today!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "Please don't! In a program, we give "
+          - span:
+              text: a name to one whole job
+              style: keyword
+          - " so that we can "
+          - span:
+              text: call it
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_role
+          alt: A diagram of what a function really is
+          caption: What a function really is
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: Then I'll make a function called "make it kind of nice"! That one will finish everything!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: If the name is vague, it's hard on whoever asks for the job. With "line up stars", you can guess what it does.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: You write the job in the definition, and use it with a call. It's like the person who writes the recipe and the person who orders the dish!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        text: Right. Where you call it, you see what you want to do now, rather than the small steps. That's what abstraction is for.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: If I only use a job once, shouldn't I make it a function?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: Even once is worth it if the name helps you sort out your thinking and makes the steps easier to read. Don't decide just by how many times you use it.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: In Scratch, that's a custom block. With "line up stars", I can hide the steps inside!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-9
+        text: "Yes. A standard custom block is a procedure: it does things such as moving. We'll look at how that differs from a function that returns a value in the next unit."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-10
+        point: project.search
+        text: Pura has gone off on a trip outside the stage, into the editor itself! Let's look for "line up stars" from the search box.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "What a function really is" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        text: Look for "line up stars 5 60" under the G hat. That's the call.
+        figure:
+          asset: blocks_role_call
+          alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red.
+          caption: The call "line up stars 5 60" in the G script (outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: I'll look for "define line up stars count spacing" on the right. It has the steps that make as many stars as the count it receives.
+        figure:
+          asset: blocks_role_definition
+          alt: The "define line up stars count spacing" script. After it hides the sprite, resets the variables and sets the position, a loop creates a clone and moves sideways. The define hat and the loop are outlined in red.
+          caption: The definition "line up stars count spacing" and the part that repeats count times (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: key
+        text: Click the G script in the code area, open the Run view drawer and count the stars. The variable "stars shown" becomes 5.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        point:
+          block: call
+          input: count
+        text: I'll change the first 5 in the call to 3, and click the same script again. Now there are three stars, and I can see that the definition hasn't changed.
+        figure:
+          asset: result_role_practice_3
+          alt: The first value in the call is now 3, outlined in red. Three stars are lined up on the stage.
+          caption: "After changing the call to 3: three stars"
+        waitFor: advance
+    - broadcastMessageAndWait: check lesson action
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: line up stars
+          B: various steps no. 2
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. "line up stars" tells you what the job is for. A name is also a note to yourself for when you read the code later.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: The count and the spacing are passed in by the call. Don't decide that the steps inside are right just from the name of the definition.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: The stars disappear after about 1.8 seconds. If they're hard to count, check "stars shown" for the selected sprite too.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          A name says what the job is for.
+          A definition is different from a call.
+          It's for reuse, and for sorting out my thinking too.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_role_practice_3:
+    kind: image
+    file: figures/results/role-practice-3.svg
+    delivery: embedded
+  blocks_role_call:
+    kind: image
+    file: figures/blocks/role-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_role_definition:
+    kind: image
+    file: figures/blocks/role-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_role:
+    kind: image
+    file: figures/role.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

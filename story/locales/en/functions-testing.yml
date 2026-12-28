@@ -1,0 +1,164 @@
+# functions-testing の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 関数：どう確かめる？
+    en: "Functions: How do I check it?"
+  - ja: 講座：どう確かめる？
+    en: "Lesson: How do I check it?"
+  - ja: 通常の入力と境界の入力を用意し、実装とは別に決めた期待値と比べられます。
+    en: Prepare ordinary and boundary inputs, and compare the results with expected values you decided separately from the implementation.
+  - ja: 第4単元「副作用と状態」で純粋関数の印を確かめる
+    en: 'Unit 4 "Side effects and state": check the pure function mark'
+lines:
+  want:
+    ja: 料金が一度360になっただけで、計算が正しいと言ってよいか迷っている。一回当たっただけで、占い師を名乗るのは早いよね。
+    en: The price came to 360 once. I'm not sure I can say the calculation is right just from that. One lucky guess doesn't make me a fortune-teller.
+  clarify:
+    ja: 個数がゼロや一つの場合も、同じ約束で動くかを確かめたいのかな？
+    en: So you want to check that it keeps the same promise when the count is zero or one?
+  answer:
+    ja: そう。0個、1個、3個について、先に期待する料金を決めたい。
+    en: Yes. I want to decide the prices I expect for 0, 1 and 3 items first.
+  capability:
+    ja: 通常の入力と境界の入力を用意し、実装とは別に決めた期待値と比べられます。
+    en: You can prepare ordinary and boundary inputs, and compare the results with expected values you decided separately from the implementation.
+  feature-0:
+    ja: テストした！ 料金(3,120)が360。宇宙のすべてを保証します！
+    en: I tested it! price(3,120) is 360. I hereby guarantee the entire universe!
+  feature-1:
+    ja: 一例の成功だけでは、すべては保証できないよ。まず入力と結果の約束、つまり契約を考えよう。
+    en:
+      - "One success can't guarantee everything. First, think about "
+      - span:
+          text: the promise between input and result
+          style: keyword
+      - ", in other words, the "
+      - span:
+          text: contract
+          style: keyword
+      - .
+    figure:
+      alt:
+        ja: どう確かめる？の説明図
+        en: A diagram about how to check a function
+      caption:
+        ja: どう確かめる？
+        en: How do I check it?
+  feature-2:
+    ja: 今回は、個数は0以上の整数、単価も0以上。料金は掛け算の結果だね。
+    en: Here, the count is a whole number of 0 or more, and the unit price is 0 or more too. The price is the two multiplied together.
+  feature-3:
+    ja: その約束から、普通の例、ゼロ、一個などの境界を選ぶ。期待する結果は、実装とは別に考えるんだ。
+    en: From that promise, choose an ordinary case and boundary cases such as zero and one. Work out the expected result separately from the implementation.
+  feature-4:
+    ja: 個数がマイナスだったら、逆にお金がもらえる？
+    en: If the count is negative, do I get paid instead?
+  feature-5:
+    ja: どう扱うかは仕様次第。拒否する、対象外とするなどを決めよう。勝手に補正してよいとは限らない。
+    en: That depends on the spec. Decide whether to reject it, or say it isn't covered. It isn't always right to quietly correct it.
+  feature-6:
+    ja: バグが出た入力も、テストに残せるね。また同じバグが出たら気づける！
+    en: I can keep the input that caused a bug as a test. If the same bug comes back, I'll notice!
+  feature-7:
+    ja: そう。テストを先に失敗させ、直したら成功するか確かめると、その不具合を検出できると分かる。
+    en: Right. If you see the test fail first, and then pass after the fix, you know it can detect that bug.
+  feature-8:
+    ja: 第4単元「副作用と状態」の純粋関数には緑のチェックが付いたよ。もう料金のテストは合格？
+    en: The pure function in unit 4, "Side effects and state", got a green check. Does that mean the price has passed its test?
+  feature-9:
+    ja: 印が付いても式を間違えているかもしれないよ。でも純粋関数なら、点数や画面を毎回元に戻さず、引数と返る値だけでテストできるんだ。
+    en: Even with the mark, the formula could be wrong. But with a pure function, you can test using just the arguments and the returned value, without resetting the score or the screen each time.
+  feature-10:
+    ja: テストはお守りじゃなくて、約束と観察のセット。ぼくの漫才も毎回テスト……観客が厳しい！
+    en: A test isn't a lucky charm. It's a promise and an observation, as a set. My comedy act gets tested every time too, and the audience is tough!
+  how:
+    ja: 「どう確かめる？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "How do I check it?" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: 単価120なら、個数0・1・3の期待値をそれぞれ0・120・360と書こう。
+    en: "With a unit price of 120, write down the expected values for counts 0, 1 and 3: 0, 120 and 360."
+  practice-1:
+    ja: Tの中に緑のチェックが三つあるね。Tのかたまりをクリックして、返ってきた料金を順に記録するよ。
+    en: There are three green checks in T. I'll click the T script, and it logs the returned prices in order.
+    figure:
+      alt:
+        ja: Tの台本。料金の記録を空にした後、個数0・1・3で料金を計算し、そのたびに「料金を料金の記録に追加する」。追加する三つのブロックが赤い枠で囲まれています。
+        en: The T script. After emptying the price log, it works out the price for counts 0, 1 and 3, and runs "add price to price log" each time. The three add blocks are outlined in red.
+      caption:
+        ja: Tの台本で結果をリストへ追加する三か所（赤い枠）
+        en: The three places in the T script that add a result to the list (outlined in red)
+  practice-2:
+    ja: 左端の「変数」で「料金の記録」の値を見て、順に0・120・360と比べよう。「確認結果」が調べるのは最後の料金だけだよ。見終わったら「自由配置」に戻ろう。
+    en: Look at "price log" under "Variables" at the left edge, and compare it with 0, 120 and 360 in order. "check result" only looks at the last price. Then go back to "Free layout".
+    figure:
+      alt:
+        ja: Tの台本。最後の「もし 料金＝360 なら／でなければ」が赤い枠で囲まれています。ここでは最後の料金が360かどうかだけを調べ、確認結果を書きます。
+        en: The T script. The last block, "if price = 360 then / else", is outlined in red. It only checks whether the last price is 360, and sets check result.
+      caption:
+        ja: 確認結果を決める「もし 料金＝360 なら」（赤い枠）。調べるのは最後の料金だけ
+        en: '"if price = 360", which decides check result (outlined in red). It only looks at the last price'
+  practice-3:
+    ja: 定義の掛け算から「単価」を外して、右の空き場所に置くね。空いた欄に100を入れてみよう。緑のチェックは残っているけど、Tをクリックすると0・100・300。二つ違う！
+    en: I'll take "unit price" out of the multiplication in the definition, and put it in the empty space on the right. Then I'll type 100 in the empty slot. The green checks are still there, but clicking T gives 0, 100, 300. Two are wrong!
+    figure:
+      alt:
+        ja: 定義の掛け算の一方が100に変わり、赤い枠で囲まれている。料金の記録は0、100、300。
+        en: One side of the multiplication in the definition is now 100, outlined in red. The price log is 0, 100, 300.
+      caption:
+        ja: 緑のチェックは付いたまま。料金は0・100・300で二つが不一致
+        en: The green check is still there. The prices are 0, 100 and 300, and two don't match
+  restore:
+    ja: 外した「単価」を100に重ねて戻し、もう一度Tをクリックしよう。緑のチェックが付いたまま、記録が0・120・360に戻るか確かめてね。
+    en: Drop "unit price" back onto the 100, and click T again. Check that the log goes back to 0, 120, 360, with the green checks still on.
+  question:
+    ja: |-
+      通常の例に加えて確かめたいのは？
+      A：中身を見ず、成功したと思う
+      B：0個・1個など境界のケース
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which would you try here?
+      A: Assume it worked, without looking inside
+      B: Boundary cases, such as 0 and 1 items
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: B。境界では、繰り返しの回数などの間違いが見つかることがある。対象外の入力の方針も決めておこう。
+    en: B. Boundaries can reveal mistakes, such as a loop running the wrong number of times. Decide what to do about inputs that aren't covered too.
+  caution-0:
+    ja: マイナスや小数を許すかは別の仕様。今回の約束は個数が0以上の整数、単価が0以上という範囲だよ。
+    en: Whether to allow negative numbers or decimals is a separate matter for the spec. This time, the promise covers whole-number counts of 0 or more, and unit prices of 0 or more.
+  caution-1:
+    ja: 確認コード自身が何を調べるかも読む。最後の一件の一致を、全ケースの成功として扱わない。
+    en: I'll also read what the checking code itself looks at. A match on the last case doesn't mean that every case passed.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      入力・結果・対象外入力の約束を決める
+      普通の例と境界、不具合の再現例を選ぶ
+      期待値は実装の写しから作らない
+    en: |-
+      I'll check for myself what I used and what happened.
+      Decide the promise: inputs, results, and inputs that aren't covered.
+      Choose ordinary cases, boundaries, and cases that reproduce a bug.
+      Don't copy the expected values from the implementation.
+figures:
+  figures/testing.svg:
+    - ja: どう確かめる？
+      en: How do I check it?
+    - ja: 境目から試す
+      en: Try the boundaries first
+    - ja: 個数 0
+      en: count 0
+    - ja: 期待する料金 0
+      en: expected price 0
+    - ja: 個数 1
+      en: count 1
+    - ja: 期待する料金 120
+      en: expected price 120
+    - ja: 個数 3
+      en: count 3
+    - ja: 期待する料金 360
+      en: expected price 360
+resultLabels:
+  - ja: Tを実行した後
+    en: After running T

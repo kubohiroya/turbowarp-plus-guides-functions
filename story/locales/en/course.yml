@@ -1,0 +1,177 @@
+# 目次と用語索引の英訳。ja を原文（story の各台本、story/terms.tsv）と照合します。
+title:
+  ja: プラとモコの関数講座
+  en: Functions with Pura and Moko
+summary:
+  ja: 仕事の名前・入力・結果・変更の影響を、実際の定義ブロックで確かめます。
+  en: Use real custom blocks to look at what a job is called, what goes in, what comes out and what else it changes.
+units:
+  functions-role:
+    title:
+      ja: 関数：関数の正体
+      en: "Functions: What a function really is"
+    summary:
+      ja: 定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。
+      en: Tell a definition from a call, and check in the code what job a name stands for.
+  functions-inputs:
+    title:
+      ja: 関数：引数と戻り値
+      en: "Functions: Arguments and return values"
+    summary:
+      ja: 引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。
+      en: Tell the values you pass as arguments from the result you get back, and check with real prices.
+  functions-cohesion:
+    title:
+      ja: 関数：どう分ける？
+      en: "Functions: How should I split it?"
+    summary:
+      ja: 呼び出しと定義を読み比べ、一緒に理解・変更する手順のまとまりを考えられます。
+      en: Compare the calls with the definitions, and think about which steps belong together to understand and change.
+  functions-effects:
+    title:
+      ja: 関数：副作用と状態
+      en: "Functions: Side effects and state"
+    summary:
+      ja: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
+      en: Take the score change out of the price calculation, and look for the green check of a pure function.
+  functions-testing:
+    title:
+      ja: 関数：どう確かめる？
+      en: "Functions: How do I check it?"
+    summary:
+      ja: 通常の入力と境界の入力を用意し、実装とは別に決めた期待値と比べられます。
+      en: Prepare ordinary and boundary inputs, and compare the results with expected values you decided separately from the implementation.
+  functions-refactor:
+    title:
+      ja: 関数：育てる・直す
+      en: "Functions: Grow it and fix it"
+    summary:
+      ja: 変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えられます。
+      en: Compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
+terms:
+  function:
+    term:
+      ja: 関数
+      en: function
+    definition:
+      ja: ひとまとまりの仕事に名前を付けて呼び出せるようにしたもの。入力を受け取ったり、結果を返したりできるものもある。
+      en: One whole job with a name, so that you can call it. Some take inputs, and some return a result.
+  definition:
+    term:
+      ja: 定義
+      en: definition
+    definition:
+      ja: 仕事の名前や受け取る材料、実際に行う手順を決めるところ。
+      en: The place where you decide what a job is called, what it receives, and the steps it carries out.
+  call:
+    term:
+      ja: 呼び出し
+      en: call
+    definition:
+      ja: 定義した仕事を、その名前を使って実行すること。必要な材料もこのときに渡す。
+      en: To run a job you have defined, by using its name. This is also when you pass in what it needs.
+  reuse:
+    term:
+      ja: 再利用
+      en: reuse
+    definition:
+      ja: 一度作った処理を、別の場所や別の値でも使うこと。
+      en: To use steps you have already made in another place, or with other values.
+  argument:
+    term:
+      ja: 引数
+      en: argument
+    definition:
+      ja: 仕事に渡す材料。定義の中の受け取り口が仮引数で、呼ぶときに渡す具体的な値が実引数。
+      en: What you pass to a job. The slot in the definition is a parameter, and the actual value you pass in the call is an argument.
+  return-value:
+    term:
+      ja: 戻り値
+      en: return value
+    definition:
+      ja: 関数が呼び出した側に返す結果。画面に表示するだけの数と違い、次の計算に使える。
+      en: The result a function hands back to its caller. Unlike a number that is only shown on the screen, it can be used in the next calculation.
+  local-variable:
+    term:
+      ja: ローカル変数
+      en: local variable
+    definition:
+      ja: 使える範囲が限られた変数。この練習では、特定のスプライトの中で計算結果を渡すために使う。
+      en: A variable that can only be used in a limited area. In this practice, it is used to pass a result within one sprite.
+  side-effect:
+    term:
+      ja: 副作用
+      en: side effect
+    definition:
+      ja: 結果を返すことのほかに、表示や外の変数などを変えること。必要な変更かどうかを確認する。
+      en: Something a function does besides returning a result, such as showing something or changing an outside variable. Check whether the change is needed.
+  shared-state:
+    term:
+      ja: 共有状態
+      en: shared state
+    definition:
+      ja: 複数の処理から使える変数などの情報。一方が値を変えると、もう一方が読む値にも影響する。
+      en: Information, such as a variable, that several scripts can use. If one of them changes the value, it affects what the others read.
+  random:
+    term:
+      ja: 乱数
+      en: random number
+    definition:
+      ja: 決めた範囲から、どの数になるかを前もって決めずに選んだ数。
+      en: A number picked from a chosen range without deciding beforehand which one it will be.
+  split:
+    term:
+      ja: 分割
+      en: split
+    definition:
+      ja: 一つのものをいくつかに分けること。コードを仕事ごとに分ける場合と、表示する画面だけを分ける場合がある。
+      en: To divide one thing into several. You can split code into separate jobs, or split just the view on the screen.
+  behavior:
+    term:
+      ja: 振る舞い
+      en: behavior
+    definition:
+      ja: 同じ操作や入力に対して外から確かめられる動きや結果。星の個数や消えるまでの時間も含む。
+      en: The actions and results you can check from outside for the same operation or input. It includes the number of stars and how long they stay.
+  refactor:
+    term:
+      ja: リファクタリング
+      en: refactoring
+    definition:
+      ja: 外から見える動きを保ったまま、コードの名前や組み立て方を改善すること。
+      en: Improving the names and structure of code while keeping how it runs, as seen from outside.
+  diff:
+    term:
+      ja: 差分
+      en: diff
+    definition:
+      ja: 変更前と変更後を比べて、加えたところ、消したところ、直したところを示すもの。
+      en: A comparison of before and after that shows what was added, removed or changed.
+  contract:
+    term:
+      ja: 契約
+      en: contract
+    definition:
+      ja: どんな入力を受け付け、どんな結果を返すかについて、使う側と作る側で決める約束。
+      en: "What the user and the maker of a function agree on: which inputs it accepts and what results it returns."
+  boundary:
+    term:
+      ja: 境界
+      en: boundary
+    definition:
+      ja: 入力の扱いが変わる境目。個数が0以上なら、受け付ける最小の個数は0。
+      en: The point where the way an input is handled changes. If the count is 0 or more, the smallest count accepted is 0.
+  expected:
+    term:
+      ja: 期待値
+      en: expected value
+    definition:
+      ja: 入力と約束から、実行する前に決めておく正しいはずの値。調べたいコードとは別の方法で求める。
+      en: The value that should be correct, decided from the input and the contract before you run it. Work it out in a different way from the code you are checking.
+  implementation:
+    term:
+      ja: 実装
+      en: implementation
+    definition:
+      ja: 決めた約束どおりに動くように、実際にブロックやコードで作った仕組み。
+      en: What you actually build with blocks or code so that it works the way you agreed.

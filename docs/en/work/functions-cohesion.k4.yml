@@ -1,0 +1,398 @@
+# Functions: How should I split it?
+# Generated from the Japanese source story/lessons/functions-cohesion.k4.yml and story/locales/en/functions-cohesion.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Functions: How should I split it?"
+  summary: Compare the calls with the definitions, and think about which steps belong together to understand and change.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I want to split up some long code, but when I made every single block its own definition, it got harder to read. I cut it so small that it turned into puzzle pieces.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So rather than making it short, you want people to be able to read what job it does?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. In the job of lining up stars, I want to find the parts that change together.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can compare the calls with the definitions, and think about which steps belong together to understand and change.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: I heard short functions are good, so I gave every block its own definition!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "If the pieces are too small, you go back and forth just to read the whole thing. "
+          - span:
+              text: Length alone doesn't make a function good
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_cohesion
+          alt: A diagram about how to split code
+          caption: How should I split it?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: Then I'll put making the game, saving and music all together in "do everything"!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: From one extreme to the other! Look for a group of steps that you want to understand together and change together. That's called cohesion.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: '"line up stars" is about how things are arranged. "change the volume" is about sound. They change for different reasons.'
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        text: Right. The caller shows that we want to line up stars, and inside we work out the positions and draw. Split those steps up too if you need to.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: If I end up with ten arguments, do I just cram them all into the brackets?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: That's a sign to check whether they're all needed. But there's no magic number that is always right.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: With count and spacing, I can try different line-ups. I can read the call in the practice blocks!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-9
+        point:
+          block: call
+        text: Change either the count or the spacing in the call in the lesson sprite. Moving the conversation forward doesn't check whether your result is right.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "How should I split it?" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        point:
+          block: call
+        text: Compare the G call with the definition of "line up stars". The definition has a starting position, a loop and the move by the spacing.
+        figure:
+          asset: blocks_cohesion_pair
+          alt: The G script is at the top, with "line up stars 5 60" outlined in red. Below is the definition, with the block that goes to the starting position and the loop that creates a clone and moves by the spacing outlined in red.
+          caption: The call and the steps that line up the stars (call, starting position and loop outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: I'll run it with count 5 and spacing 60, and check that five stars line up side by side.
+        figure:
+          asset: result_cohesion_practice_1
+          alt: Five stars are lined up side by side on the stage with even gaps.
+          caption: Stars lined up with count 5 and spacing 60
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        text: Change only the spacing in the call, from 60 to 40, and run it. The count is the same, and the stars are closer together.
+        figure:
+          asset: result_cohesion_practice_2
+          alt: The second value in the call is now 40, outlined in red. The five stars on the stage are closer together.
+          caption: "After changing the spacing to 40: same count, smaller gaps"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I'll set it back to 60, and explain which steps belong to the job of lining things up. If I need to, I'll put the definition and the call side by side in a split view.
+        waitFor: advance
+    - broadcastMessageAndWait: check lesson action
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which would you try here?
+          A: Always make one definition per block
+          B: The purpose, and the steps that change together
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: B. It's easier to read when you can explain one purpose, and the steps that change together are in one place. After splitting, read the whole flow again.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Don't split just by counting blocks. Check the arguments, the state it changes and the order of the calls too.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: Moving scripts around or splitting the view only makes them easier to read. It doesn't necessarily change the order in which the code runs.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Give a job that belongs together a name that says its purpose.
+          Think about separating jobs that change for different reasons.
+          Don't cut things so small that the whole gets hard to read.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_cohesion_practice_2:
+    kind: image
+    file: figures/results/cohesion-practice-2.svg
+    delivery: embedded
+  result_cohesion_practice_1:
+    kind: image
+    file: figures/results/cohesion-practice-1.svg
+    delivery: embedded
+  blocks_cohesion_pair:
+    kind: image
+    file: figures/blocks/cohesion-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_cohesion:
+    kind: image
+    file: figures/cohesion.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene
