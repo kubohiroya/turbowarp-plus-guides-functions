@@ -144,7 +144,7 @@ lines:
       B：計算中に無関係な変数も変える
       自分の答えを考えてから、ステージをクリックして説明を読もう。
     en: |-
-      Which would you try here?
+      Which design makes it easier to trace why something changed?
       A: Separate the calculation from the display, and connect them
       B: Change unrelated variables during the calculation
       Decide on your answer, then click the stage to read the explanation.

@@ -298,7 +298,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          What's a good clue for deciding how to split a job?
           A: Always make one definition per block
           B: The purpose, and the steps that change together
           Decide on your answer, then click the stage to read the explanation.

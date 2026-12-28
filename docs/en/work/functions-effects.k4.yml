@@ -370,7 +370,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          Which design makes it easier to trace why something changed?
           A: Separate the calculation from the display, and connect them
           B: Change unrelated variables during the calculation
           Decide on your answer, then click the stage to read the explanation.

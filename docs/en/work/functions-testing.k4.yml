@@ -316,7 +316,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          What do you want to check besides the usual example?
           A: Assume it worked, without looking inside
           B: Boundary cases, such as 0 and 1 items
           Decide on your answer, then click the stage to read the explanation.

@@ -275,7 +275,7 @@ scenes:
           - pura
         anchor: functions-role__question
         text: |-
-          Which would you try here?
+          Which name makes the place that calls it easy to read?
           A: line up stars
           B: various steps no. 2
           Decide on your answer, then click the stage to read the explanation.
@@ -569,7 +569,7 @@ scenes:
           - pura
         anchor: functions-inputs__question
         text: |-
-          Which would you try here?
+          Which is true of a return value?
           A: A result the caller can use
           B: Exactly the words said on the screen
           Decide on your answer, then click the stage to read the explanation.
@@ -847,7 +847,7 @@ scenes:
           - pura
         anchor: functions-cohesion__question
         text: |-
-          Which would you try here?
+          What's a good clue for deciding how to split a job?
           A: Always make one definition per block
           B: The purpose, and the steps that change together
           Decide on your answer, then click the stage to read the explanation.
@@ -1197,7 +1197,7 @@ scenes:
           - pura
         anchor: functions-effects__question
         text: |-
-          Which would you try here?
+          Which design makes it easier to trace why something changed?
           A: Separate the calculation from the display, and connect them
           B: Change unrelated variables during the calculation
           Decide on your answer, then click the stage to read the explanation.
@@ -1498,7 +1498,7 @@ scenes:
           - pura
         anchor: functions-testing__question
         text: |-
-          Which would you try here?
+          What do you want to check besides the usual example?
           A: Assume it worked, without looking inside
           B: Boundary cases, such as 0 and 1 items
           Decide on your answer, then click the stage to read the explanation.
@@ -1789,7 +1789,7 @@ scenes:
           - pura
         anchor: functions-refactor__question
         text: |-
-          Which would you try here?
+          Which of these is refactoring?
           A: Take a job out into a function, and keep how it runs
           B: Change how you win and how points are scored
           Decide on your answer, then click the stage to read the explanation.

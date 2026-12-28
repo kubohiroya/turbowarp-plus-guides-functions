@@ -314,7 +314,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          Which is true of a return value?
           A: A result the caller can use
           B: Exactly the words said on the screen
           Decide on your answer, then click the stage to read the explanation.

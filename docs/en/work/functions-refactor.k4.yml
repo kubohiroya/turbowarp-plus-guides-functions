@@ -311,7 +311,7 @@ scenes:
           - pura
         anchor: question
         text: |-
-          Which would you try here?
+          Which of these is refactoring?
           A: Take a job out into a function, and keep how it runs
           B: Change how you win and how points are scored
           Decide on your answer, then click the stage to read the explanation.
