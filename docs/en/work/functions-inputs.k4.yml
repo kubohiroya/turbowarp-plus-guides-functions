@@ -1,0 +1,416 @@
+# Functions: Arguments and return values
+# Generated from the Japanese source story/lessons/functions-inputs.k4.yml and story/locales/en/functions-inputs.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Functions: Arguments and return values"
+  summary: Tell the values you pass as arguments from the result you get back, and check with real prices.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I want to make a price calculation that still works when I change the count and the unit price. I could use it for my snack budget too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: Do you want words to show on the screen? Or a number to use in the next step?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: A number I can use in the next step. First I want to check that 3 items at 120 each come to 360.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can tell the values you pass as arguments from the result you get back, and check with real prices.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: I put money into "work out price", and a can of juice came out!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "That's a vending machine. Here, we pass in what the job needs as "
+          - span:
+              text: arguments
+              style: keyword
+          - ", and get the result back as a "
+          - span:
+              text: return value
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_inputs
+          alt: A function in general works out 360 from 3 and 120, and hands it back to the caller as a return value. The custom block in this practice writes 360 to the variable "price", and the caller reads that variable.
+          caption: Return values, and passing a result through a variable
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: So the count and unit price in the brackets after "price" are where the ingredients go?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: The slots written in the definition are called parameters. The 3 and 120 you pass when you call it are the actual arguments.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: Three at 120 yen each is 360 yen! If I make a sprite say "360", have I returned it?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        text: Saying it shows it on the screen. A return value is a result the caller can use, for example in the next calculation. They go to different places.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: I can pass the 360 that comes back to "price after discount". So I can connect one job to the next!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: When you're clear about what goes in and what comes out, it's easier to see how to connect jobs and what to check.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: But I can't use Scratch's standard custom blocks as a round value block, can I?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-9
+        text: That's right. Standard custom blocks have no return values. Don't think of them as the same as functions in general, which do return values.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-10
+        text: I could pass the result through a variable, but then we need a rule about who writes to it and when.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-11
+        text: In this practice, a standard custom block writes the result to the variable "price". Keep that separate from the return value of a function in general.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Arguments and return values" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        text: Compare "work out price 3 120" in the G script with the definition on the right.
+        figure:
+          asset: blocks_inputs_pair
+          alt: The G script is at the top, with "work out price 3 120" outlined in red. Below is the hat "define work out price count unit price", outlined in red. The 3 and 120 in the call go to count and unit price in the definition.
+          caption: The call and the definition ("work out price 3 120" and the define hat outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        text: The definition works out count × unit price, and writes it to this sprite's variable "price".
+        figure:
+          asset: blocks_inputs_result
+          alt: The "define work out price count unit price" script. "set price to count × unit price" is outlined in red.
+          caption: The block that writes the result to the variable "price" (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        point:
+          block: key
+        text: Click the G script and check that the variable "price" becomes 360. The "say" at the end is a separate step that shows the variable.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        point:
+          block: call
+          input: count
+        text: I'll change the first argument to 1 and run it. If price is 120, I'll try 0 as well, and check that it comes to 0.
+        figure:
+          asset: result_inputs_practice_3
+          alt: The first value in the call is now 1, outlined in red. The price is 120.
+          caption: "After changing the count to 1: the price is 120"
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which is true of a return value?
+          A: A result the caller can use
+          B: Exactly the words said on the screen
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. A return value is a result handed to the caller. Whoever receives it decides whether to show it or use it in another calculation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Standard Scratch custom blocks don't return a value. This practice passes the result through a local variable, which is not the same as a function with a return value.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: If several scripts write to the same variable, the results get mixed up. Decide who writes, who reads, and in what order things are called.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Arguments: what the job needs.
+          Return value: a result the caller can use.
+          Standard Scratch custom blocks don't return a value.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_inputs_practice_3:
+    kind: image
+    file: figures/results/inputs-practice-3.svg
+    delivery: embedded
+  blocks_inputs_pair:
+    kind: image
+    file: figures/blocks/inputs-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_inputs_result:
+    kind: image
+    file: figures/blocks/inputs-result.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_inputs:
+    kind: image
+    file: figures/inputs.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

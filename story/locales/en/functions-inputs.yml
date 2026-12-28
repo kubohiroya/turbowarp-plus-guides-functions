@@ -1,0 +1,166 @@
+# functions-inputs の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 関数：引数と戻り値
+    en: "Functions: Arguments and return values"
+  - ja: 講座：引数と戻り値
+    en: "Lesson: Arguments and return values"
+  - ja: 引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。
+    en: Tell the values you pass as arguments from the result you get back, and check with real prices.
+lines:
+  want:
+    ja: 個数と単価を変えても使える料金の計算を作りたい。おやつ代の計算にも使えそう。
+    en: I want to make a price calculation that still works when I change the count and the unit price. I could use it for my snack budget too.
+  clarify:
+    ja: 欲しいのは画面に見せるセリフかな。それとも次の処理で使う数値かな？
+    en: Do you want words to show on the screen? Or a number to use in the next step?
+  answer:
+    ja: 次の処理で使える数値が欲しい。まず3個、単価120で360になるか調べたい。
+    en: A number I can use in the next step. First I want to check that 3 items at 120 each come to 360.
+  capability:
+    ja: 引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。
+    en: You can tell the values you pass as arguments from the result you get back, and check with real prices.
+  feature-0:
+    ja: 「料金を計算する」に、お金を入れたらジュースが出た！
+    en: I put money into "work out price", and a can of juice came out!
+  feature-1:
+    ja: それは自動販売機。ここでは材料を引数で渡して、計算結果を戻り値として受け取ろう。
+    en:
+      - "That's a vending machine. Here, we pass in what the job needs as "
+      - span:
+          text: arguments
+          style: keyword
+      - ", and get the result back as a "
+      - span:
+          text: return value
+          style: keyword
+      - .
+    figure:
+      alt:
+        ja: 一般の関数は3と120から360を計算し、戻り値として呼んだ側へ渡す。この練習の定義ブロックは360を変数「料金」に書き、呼んだ側がその変数を読む。
+        en: A function in general works out 360 from 3 and 120, and hands it back to the caller as a return value. The custom block in this practice writes 360 to the variable "price", and the caller reads that variable.
+      caption:
+        ja: 戻り値と、変数で受け渡す方法
+        en: Return values, and passing a result through a variable
+  feature-2:
+    ja: 「料金」のカッコにある個数と単価は、材料の置き場所？
+    en: So the count and unit price in the brackets after "price" are where the ingredients go?
+  feature-3:
+    ja: 定義に書く受け取り口が仮引数。呼ぶときに渡す3や120が実引数だよ。
+    en: The slots written in the definition are called parameters. The 3 and 120 you pass when you call it are the actual arguments.
+  feature-4:
+    ja: 3個、1個120円なら360円！ 「360」って言えば、返したことになる？
+    en: Three at 120 yen each is 360 yen! If I make a sprite say "360", have I returned it?
+  feature-5:
+    ja: セリフは画面への表示。戻り値は、呼んだ側が次の計算などに使える結果。行き先が違うんだ。
+    en: Saying it shows it on the screen. A return value is a result the caller can use, for example in the next calculation. They go to different places.
+  feature-6:
+    ja: 戻った360を「割引後の料金」の計算に渡せる。仕事をつなげられるね！
+    en: I can pass the 360 that comes back to "price after discount". So I can connect one job to the next!
+  feature-7:
+    ja: 入力と出力をはっきりさせると、つなぎ方も、何を確かめるかも分かりやすい。
+    en: When you're clear about what goes in and what comes out, it's easier to see how to connect jobs and what to check.
+  feature-8:
+    ja: でもScratchの標準の定義ブロック、丸い値としては使えないよ？
+    en: But I can't use Scratch's standard custom blocks as a round value block, can I?
+  feature-9:
+    ja: そのとおり。標準の定義ブロックには戻り値の仕組みがない。値を返す一般の関数と同じだと思わないでね。
+    en: That's right. Standard custom blocks have no return values. Don't think of them as the same as functions in general, which do return values.
+  feature-10:
+    ja: 変数で結果を受け渡す方法はあるけど、誰がいつ書くか、約束が必要になるんだね。
+    en: I could pass the result through a variable, but then we need a rule about who writes to it and when.
+  feature-11:
+    ja: この練習では標準の定義ブロックから変数「料金」へ結果を書くよ。一般の関数の戻り値と、Scratchでの受け渡し方法を分けて確かめよう。
+    en: In this practice, a standard custom block writes the result to the variable "price". Keep that separate from the return value of a function in general.
+  how:
+    ja: 「引数と戻り値」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Arguments and return values" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: Gのかたまりにある「料金を計算する 3 120」と、右側の定義を見比べよう。
+    en: Compare "work out price 3 120" in the G script with the definition on the right.
+    figure:
+      alt:
+        ja: 上はGの台本で「料金を計算する 3 120」が赤い枠、下は「定義 料金を計算する 個数 単価」の帽子が赤い枠です。呼び出しの3と120が、定義の個数と単価に渡ります。
+        en: The G script is at the top, with "work out price 3 120" outlined in red. Below is the hat "define work out price count unit price", outlined in red. The 3 and 120 in the call go to count and unit price in the definition.
+      caption:
+        ja: 呼び出しと定義（赤い枠：料金を計算する 3 120・定義の帽子）
+        en: The call and the definition ("work out price 3 120" and the define hat outlined in red)
+  practice-1:
+    ja: 定義では「個数 × 単価」を計算し、このスプライトの変数「料金」へ書いているね。
+    en: The definition works out count × unit price, and writes it to this sprite's variable "price".
+    figure:
+      alt:
+        ja: 「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」が赤い枠で囲まれています。
+        en: The "define work out price count unit price" script. "set price to count × unit price" is outlined in red.
+      caption:
+        ja: 結果を変数「料金」へ書くブロック（赤い枠）
+        en: The block that writes the result to the variable "price" (outlined in red)
+  practice-2:
+    ja: Gのかたまりをクリックし、変数「料金」が360になることを確認しよう。最後の「言う」は、その変数を表示する別の処理だよ。
+    en: Click the G script and check that the variable "price" becomes 360. The "say" at the end is a separate step that shows the variable.
+  practice-3:
+    ja: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
+    en: I'll change the first argument to 1 and run it. If price is 120, I'll try 0 as well, and check that it comes to 0.
+    figure:
+      alt:
+        ja: 呼び出しの一つ目の値が1に変わり、赤い枠で囲まれている。料金は120。
+        en: The first value in the call is now 1, outlined in red. The price is 120.
+      caption:
+        ja: 個数を1に変えた後：料金は120
+        en: "After changing the count to 1: the price is 120"
+  question:
+    ja: |-
+      戻り値について正しい説明は？
+      A：呼んだ側が使える結果
+      B：画面に言ったセリフそのもの
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which is true of a return value?
+      A: A result the caller can use
+      B: Exactly the words said on the screen
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。戻り値は呼び出した側に渡る結果。表示するか、さらに計算するかは、受け取った側が決められるね。
+    en: A. A return value is a result handed to the caller. Whoever receives it decides whether to show it or use it in another calculation.
+  caution-0:
+    ja: Scratch標準の定義ブロックは値を返さない。この練習はローカル変数で結果を受け渡す例で、一般の戻り値付き関数とは区別する。
+    en: Standard Scratch custom blocks don't return a value. This practice passes the result through a local variable, which is not the same as a function with a return value.
+  caution-1:
+    ja: 同じ変数を複数の処理が書くと結果が混ざる。書き手と読み手、呼び出す順番を決めよう。
+    en: If several scripts write to the same variable, the results get mixed up. Decide who writes, who reads, and in what order things are called.
+  takeaway:
+    ja: |-
+      操作した場所と結果を自分で確かめるね。
+      引数：仕事に必要な材料
+      戻り値：呼んだ側が使える結果
+      Scratch標準の定義ブロックは値を返さない
+    en: |-
+      I'll check for myself what I used and what happened.
+      Arguments: what the job needs.
+      Return value: a result the caller can use.
+      Standard Scratch custom blocks don't return a value.
+figures:
+  figures/inputs.svg:
+    - ja: 戻り値と、変数で受け渡す方法
+      en: Return values and passing by variable
+    - ja: 一般の関数
+      en: A function in general
+    - ja: 3 と 120
+      en: 3 and 120
+    - ja: 戻り値
+      en: returns
+    - ja: 360 を使う
+      en: uses 360
+    - ja: この練習の定義ブロック
+      en: The custom block in this practice
+    - ja: 料金 360
+      en: price 360
+    - ja: 読む
+      en: read
+    - ja: 変数に書く
+      en: write to variable
+    - ja: 値を直接返さないので、呼んだ後に「料金」を読む
+      en: It returns no value itself, so read "price" after calling it
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G

@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "course": "functions",
+  "app": {
+    "version": "4.0.124",
+    "baseSha256": "b10bc849b7f7c385a184e1eebc3ce777e1de787803cd106f836cb05bb681f4f6",
+    "runtimeSha256": "9fbb0695c5d720e959317eaf4503e23dc340f892d2afb3e986679f59c334c3f3",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.124/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "requiredCapability": "direct-story-start-v1"
+  },
+  "artifacts": [
+    {
+      "filename": "functions-role-4.0.sb3",
+      "bytes": 97100,
+      "sha256": "4741579a1f03aa844b60ee42d47173195f9adfaa6eab9f2e397b9d71830bc585",
+      "source": "docs/en/work/functions-role.k4.yml",
+      "sourceSha256": "dba31827f9c8ea8b2f25c1dfb23e82c2700a9127fc952980e1c0faf69e119a09",
+      "sections": 4,
+      "speeches": 26,
+      "targets": [
+        "Stage",
+        "Lesson: What a function really is",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "functions-inputs-4.0.sb3",
+      "bytes": 95188,
+      "sha256": "e6d48ac742e3f90d026bc20898437056affc96f2acf4b7583ab9f3ae3ce29774",
+      "source": "docs/en/work/functions-inputs.k4.yml",
+      "sourceSha256": "39694d779448f1ac803d20edf673659e8d622d2e471091a2748789a05f6d4d34",
+      "sections": 4,
+      "speeches": 27,
+      "targets": [
+        "Stage",
+        "Lesson: Arguments and return values",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "functions-cohesion-4.0.sb3",
+      "bytes": 97272,
+      "sha256": "9d45a63bca9b1fd60ccc15e0ae9450ba86c3947e1d3ecff3b156fff4aee0d01a",
+      "source": "docs/en/work/functions-cohesion.k4.yml",
+      "sourceSha256": "1a4cbc6997b9045518b1a720721caa3e6815c196ed4c7e459c38d7275f025d1c",
+      "sections": 4,
+      "speeches": 25,
+      "targets": [
+        "Stage",
+        "Lesson: How should I split it?",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 1
+    },
+    {
+      "filename": "functions-effects-4.0.sb3",
+      "bytes": 97726,
+      "sha256": "832fb8b6ddb29c911ef36103f31110fc19c1c4eeccef2a01f2c82062d5934ced",
+      "source": "docs/en/work/functions-effects.k4.yml",
+      "sourceSha256": "dbb0ca139f8927e336bee6c93abc1d7a3bbd7a4db7de1812fce75b67ab4acb0e",
+      "sections": 4,
+      "speeches": 36,
+      "targets": [
+        "Stage",
+        "Lesson: Side effects and state",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "functions-testing-4.0.sb3",
+      "bytes": 99840,
+      "sha256": "878140aecde757f82d9f7b349ed865e328eb597bdec6a6346472c6b785131037",
+      "source": "docs/en/work/functions-testing.k4.yml",
+      "sourceSha256": "dc2fb1f86c2b2a3457948e1b5d2fc3adeed200e1163fadcf373ac5dd5b4aa051",
+      "sections": 4,
+      "speeches": 27,
+      "targets": [
+        "Stage",
+        "Lesson: How do I check it?",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "functions-refactor-4.0.sb3",
+      "bytes": 96898,
+      "sha256": "3650eaa1964f9baf1bba5afd5bfb3f0ba3ed200218e516094ee59eb11676349f",
+      "source": "docs/en/work/functions-refactor.k4.yml",
+      "sourceSha256": "e7bc4370b68c2f3b9c464cd4db0bf7396674a838726cb97e0e519aa2102feaa1",
+      "sections": 4,
+      "speeches": 27,
+      "targets": [
+        "Stage",
+        "Lesson: Grow it and fix it",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 0
+    },
+    {
+      "filename": "functions-4.0.sb3",
+      "bytes": 178452,
+      "sha256": "44060904fb2d4cf2c25c47634e2a4213cec36710c6ea1b5cacb16f6d875742e0",
+      "source": "docs/en/work/functions.k4.yml",
+      "sourceSha256": "0ddb2e138f78940db55f26607201041c3530efdf01d03ae15af32085ee847c97",
+      "sections": 24,
+      "speeches": 168,
+      "targets": [
+        "Stage",
+        "Lesson: What a function really is",
+        "Lesson: Arguments and return values",
+        "Lesson: How should I split it?",
+        "Lesson: Side effects and state",
+        "Lesson: How do I check it?",
+        "Lesson: Grow it and fix it",
+        "Pura",
+        "Moko",
+        "Heading"
+      ],
+      "operationWaits": 2
+    }
+  ]
+}

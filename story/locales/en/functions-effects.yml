@@ -1,0 +1,194 @@
+# functions-effects の英訳。lines は台本の anchor、ja は原文です。
+# 原文を直したら、訳を見直してから ja も同じ文に直します（それまでビルドが止まります）。
+strings:
+  - ja: 関数：副作用と状態
+    en: "Functions: Side effects and state"
+  - ja: 講座：副作用と状態
+    en: "Lesson: Side effects and state"
+  - ja: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
+    en: Take the score change out of the price calculation, and look for the green check of a pure function.
+  - ja: 第5単元「どう確かめる？」で料金をテストする
+    en: 'Unit 5 "How do I check it?": test the price'
+lines:
+  want:
+    ja: 料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。お会計しただけなのに、テストの点が下がったみたいな気分。
+    en: All I did was work out a price, and my score changed. I want to know what changed it. It's like paying at the shop and finding that my test mark has gone down.
+  clarify:
+    ja: 計算結果の360は合っていて、点数がゼロになることが予想外なのかな？
+    en: So the result, 360, is right, but you didn't expect the score to become zero?
+  answer:
+    ja: うん。料金と無関係な変更を見つけて、影響を説明したい。
+    en: Yes. I want to find the change that has nothing to do with the price, and explain its effect.
+  capability:
+    ja: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
+    en: You can take the score change out of the price calculation, and look for the green check of a pure function.
+  feature-0:
+    ja: 副作用って、関数を使うと眠くなるやつ？
+    en: Side effects? Like when a medicine makes you sleepy?
+  feature-1:
+    ja: 薬じゃないよ。ここでは、値を返す以外に、外の状態へ影響すること。表示、保存、変数の変更などだ。
+    en:
+      - "Not that kind. Here it means "
+      - span:
+          text: affecting the state outside
+          style: keyword
+      - " the function, besides returning a value: showing something, saving, or changing a variable, for example."
+    figure:
+      alt:
+        ja: 「料金を計算する」は3×120を計算して料金を360にするほか、点数も9から0に変えている。料金は頼んだ結果、点数は予想外の変更。
+        en: "\"work out price\" works out 3 × 120 and gives a price of 360, but it also changes the score from 9 to 0. The price is what we asked for. The score is a change we didn't expect."
+      caption:
+        ja: 計算のほかに、何が変わる？
+        en: Besides the calculation, what else changes?
+  feature-2:
+    ja: じゃあスプライトを動かすのも副作用？ 作品から全部消す？
+    en: So moving a sprite is a side effect too? Do I have to get rid of all of them?
+  feature-3:
+    ja: 必要な働きだよ。大切なのは、何が変わるか分かること。副作用そのものが悪いわけじゃない。
+    en: No, we need them. What matters is knowing what changes. Side effects aren't bad in themselves.
+  feature-4:
+    ja: 「料金を計算する」を呼んだら、点数がゼロになった。これはびっくり。
+    en: I called "work out price", and the score went to zero. That's a surprise.
+  feature-5:
+    ja: 名前から読めない変更は追いにくいね。計算と画面の更新を分けると、確かめる場所も絞れる。
+    en: It's hard to track a change that you can't guess from the name. If you separate the calculation from updating the screen, there are fewer places to check.
+  feature-6:
+    ja: 世界中の変数をこっそり読む関数は、材料がカッコに見えないね。
+    en: If a function secretly reads variables from all over the place, you can't see what it uses from the brackets.
+  feature-7:
+    ja: 隠れた依存だね。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなる。
+    en: That's a hidden dependency. If you spell out what a function needs, and decide who changes shared state, it's easier to investigate.
+  feature-8:
+    ja: 同じ引数なら、どの関数も同じ結果になるんでしょ？
+    en: With the same arguments, every function gives the same result, right?
+  feature-9:
+    ja: 乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあるよ。
+    en: If it reads a random number, the time or an outside variable, the result can change even with the same arguments.
+  feature-10:
+    ja: 計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！
+    en: One part for calculating, one part for moving sprites. Let's separate the jobs, and connect them where we need to!
+  pure:
+    ja: 同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼ぶよ。
+    en: A function that always returns the same value for the same arguments, and doesn't change anything outside, is called a "pure function".
+  pure-example:
+    ja: 個数と単価だけで料金を計算して返すんだね。料金を画面に出すのは、呼び出した側の仕事！
+    en: So it works out the price from just the count and the unit price, and returns it. Showing the price on the screen is the caller's job!
+  pure-mark:
+    ja: Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付くよ。引数に数を直接入れた呼び出しにも付くんだ。
+    en: When the Plus Editor confirms that a function is pure, its definition gets a white circle with a green check. Calls with numbers typed straight into the arguments get one too.
+  pure-question:
+    ja: じゃあ、チェックが付かない関数は、直さないといけないの？
+    en: Then do I have to fix functions that don't get a check?
+  pure-limit:
+    ja: 印がなくても間違いとは限らないよ。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんだ。
+    en: No check doesn't mean something is wrong. Functions that read or write variables, or move sprites, don't get one.
+  how:
+    ja: 「副作用と状態」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+    en: I want to try "Side effects and state" for myself. What do I use, and what should I check?
+  practice-0:
+    ja: Gのかたまりをクリックしよう。最初に点数を9にしてから、3個分の料金を計算するよ。
+    en: Click the G script. It first sets the score to 9, then works out the price of 3 items.
+    figure:
+      alt:
+        ja: Gの台本。最初の「点数を9にする」と、その次の「料金を計算する 3 120」が赤い枠で囲まれています。
+        en: The G script. The first block, "set score to 9", and the next one, "work out price 3 120", are outlined in red.
+      caption:
+        ja: Gの台本（赤い枠：点数を9にする・料金を計算する 3 120）
+        en: The G script ("set score to 9" and "work out price 3 120" outlined in red)
+  read-values:
+    ja: 左端の「変数」を開いて、「料金」と「点数」の値を見てね。確認したら「自由配置」に戻ろう。
+    en: Open "Variables" at the left edge and look at the values of "price" and "score". Then go back to "Free layout".
+  practice-1:
+    ja: 料金は360、点数は0だ。右の定義を見ると、掛け算の結果を返す前に「点数を0にする」がある。定義にもGの呼び出しにも、まだチェックがないね。
+    en: Price is 360 and score is 0. In the definition on the right, there's a "set score to 0" before it returns the product. There's no check yet on the definition or on the G call.
+    figure:
+      alt:
+        ja: 「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。
+        en: The "define work out price count unit price" script. "set score to 0", before it returns the product, is outlined in red.
+      caption:
+        ja: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
+        en: '"set score to 0" inside the definition of the price (outlined in red). This is the only block to take out'
+  practice-2:
+    ja: 「点数を0にする」を下のブロックごと右へ動かそう。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直してね。
+    en: Drag "set score to 0" to the right, together with the block below it. Then grab the pink part that says "return", and put it back right under the definition, product and all.
+    figure:
+      alt:
+        ja: 「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。
+        en: The "define work out price count unit price" script. "set score to 0", before it returns the product, is outlined in red.
+      caption:
+        ja: 料金の定義の中の「点数を0にする」（赤い枠）。取り外すのはこれだけ
+        en: '"set score to 0" inside the definition of the price (outlined in red). This is the only block to take out'
+  check-def:
+    ja: 「個数 × 単価」を返すブロックが定義につながっているかな？ 定義の帽子に緑のチェックが付くよ。
+    en: Is the block that returns count × unit price attached to the definition? A green check appears on the define hat.
+  check-call:
+    ja: Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうだね。
+    en: "\"work out price 3 120\" in G got the same mark! Unlike unit 2, it's G that puts the returned value into \"price\"."
+  rerun:
+    ja: もう一度Gをクリックしよう。さっきと同じ方法で、料金と点数の両方を確かめてね。
+    en: Click G again. Check both price and score in the same way as before.
+  practice-3:
+    ja: 定義とGの呼び出しに緑のチェックが付いて、料金は360、点数は9のまま。計算だけを取り出せたね！
+    en: The definition and the G call have green checks, price is 360, and score stays at 9. I've taken out just the calculation!
+    figure:
+      alt:
+        ja: 定義には個数×単価を返すブロックだけが残り、定義とGの呼び出しに緑のチェックが付く。料金は360、点数は9。
+        en: Only the block that returns count × unit price is left in the definition, and the definition and the G call have green checks. The price is 360 and the score is 9.
+      caption:
+        ja: 定義と呼び出しに緑のチェック。料金は360、点数は9
+        en: Green checks on the definition and the call. Price is 360 and score is 9
+  question:
+    ja: |-
+      変化の原因を追いやすい設計は？
+      A：計算と表示を分けてつなぐ
+      B：計算中に無関係な変数も変える
+      自分の答えを考えてから、ステージをクリックして説明を読もう。
+    en: |-
+      Which design makes it easier to trace why something changed?
+      A: Separate the calculation from the display, and connect them
+      B: Change unrelated variables during the calculation
+      Decide on your answer, then click the stage to read the explanation.
+  explanation:
+    ja: A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。
+    en: A. You can look at the input and result of the calculation separately from the change on the screen. If you do change shared state, spell out the rule for it.
+  caution-0:
+    ja: 自分の作品でも、計算や判定をできるだけ純粋関数に切り出そう。必要な値は引数で渡して、表示や保存は呼び出し側に任せるんだ。
+    en: In your own projects too, move calculations and decisions into pure functions where you can. Pass in the values they need as arguments, and leave showing and saving to the caller.
+  caution-1:
+    ja: ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返す関数にしよう。点数を書き換えるのは呼び出し側だね。
+    en: In a game, I could pass "score now" and "bonus" to a function that returns the new score. The caller is the one that changes the score.
+  test-link:
+    ja: それならゲームを進めなくても、9と3を渡して12が返るか試せるね。第5単元「どう確かめる？」では、料金の純粋関数をテストしよう。
+    en: Then you can check that passing 9 and 3 returns 12, without playing the game. In unit 5, "How do I check it?", let's test the pure function for the price.
+  takeaway:
+    ja: |-
+      必要な値は引数で渡す。
+      計算した値を返し、表示や保存は外で。
+      緑のチェックを見つけたら、次はテスト！
+    en: |-
+      Pass in the values it needs as arguments.
+      Return the result, and show or save it outside.
+      Once I spot the green check, testing comes next!
+figures:
+  figures/effects.svg:
+    - ja: 計算のほかに、何が変わる？
+      en: Besides the calculation, what else changes?
+    - ja: 3 と 120
+      en: 3 and 120
+    - ja: 料金を計算する
+      en: work out price
+    - ja: 点数を0にする
+      en: set score to 0
+    - ja: 料金 360
+      en: price 360
+    - ja: 点数 9 → 0
+      en: score 9 → 0
+    - ja: 頼んだ結果
+      en: What we asked for
+    - ja: 予想外の変更
+      en: Unexpected change
+    - ja: 名前から読み取れない変更は、原因を追いにくい
+      en: It's hard to trace a change that the name doesn't tell you about
+resultLabels:
+  - ja: Gを実行した後
+    en: After running G

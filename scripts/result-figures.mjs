@@ -1,4 +1,4 @@
-const rename=(t,to)=>{for(const b of Object.values(t.blocks))if(b.mutation?.proccode)b.mutation.proccode=b.mutation.proccode.replace('星を並べる',to)};
+const rename=(t,to)=>{for(const b of Object.values(t.blocks))if(b.mutation?.proccode)b.mutation.proccode=b.mutation.proccode.replace(t.say('星を並べる'),t.say(to))};
 export const results={
  'functions-role':{'practice-3':{expect:{"表示した数":3},caption:'呼び出しを3に変えた後：星は三つ',alt:'呼び出しの一つ目の値が3に変わり、赤い枠で囲まれている。ステージには星が三つ並ぶ。',show:['表示した数'],stage:true,
   edit(t){t.set('call','count',3);return [{script:'key'}]},do:[['key','g'],['wait',900],['snap','Gを実行した後']]}},

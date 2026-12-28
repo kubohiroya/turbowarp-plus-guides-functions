@@ -1,0 +1,2005 @@
+# The whole course, generated from the translated units. You can edit it inside the project.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+variables:
+  title: Functions with Pura and Moko
+  summary: Use real custom blocks to look at what a job is called, what goes in, what comes out and what else it changes.
+scenes:
+  functions-role__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: What a function really is
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__want
+        text: I want to give a name to the code that lines up five stars, so it's easier to read later. How about "Star Line-Up Master"?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__clarify
+        text: Do you want to change how the stars look? Or how the steps that line them up read?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__answer
+        text: I want the steps to be easier to read. And I'd like to use the same line-up with a different number of stars.
+        waitFor: advance
+    - goto: functions-role__feature
+  functions-role__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: What a function really is
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__capability
+        text: You can tell a definition from a call, and check in the code what job a name stands for.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__feature-0
+        text: Functions? Those scary things in math tests? I'm calling in sick today!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__feature-1
+        text:
+          - "Please don't! In a program, we give "
+          - span:
+              text: a name to one whole job
+              style: keyword
+          - " so that we can "
+          - span:
+              text: call it
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_role
+          alt: A diagram of what a function really is
+          caption: What a function really is
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__feature-2
+        text: Then I'll make a function called "make it kind of nice"! That one will finish everything!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__feature-3
+        text: If the name is vague, it's hard on whoever asks for the job. With "line up stars", you can guess what it does.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__feature-4
+        text: You write the job in the definition, and use it with a call. It's like the person who writes the recipe and the person who orders the dish!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__feature-5
+        text: Right. Where you call it, you see what you want to do now, rather than the small steps. That's what abstraction is for.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__feature-6
+        text: If I only use a job once, shouldn't I make it a function?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__feature-7
+        text: Even once is worth it if the name helps you sort out your thinking and makes the steps easier to read. Don't decide just by how many times you use it.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__feature-8
+        text: In Scratch, that's a custom block. With "line up stars", I can hide the steps inside!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__feature-9
+        text: "Yes. A standard custom block is a procedure: it does things such as moving. We'll look at how that differs from a function that returns a value in the next unit."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__feature-10
+        point: project.search
+        text: Pura has gone off on a trip outside the stage, into the editor itself! Let's look for "line up stars" from the search box.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__how
+        text: I want to try "What a function really is" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: functions-role__practice
+  functions-role__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: What a function really is
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__practice-0
+        text: Look for "line up stars 5 60" under the G hat. That's the call.
+        figure:
+          asset: blocks_role_call
+          alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red.
+          caption: The call "line up stars 5 60" in the G script (outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__practice-1
+        text: I'll look for "define line up stars count spacing" on the right. It has the steps that make as many stars as the count it receives.
+        figure:
+          asset: blocks_role_definition
+          alt: The "define line up stars count spacing" script. After it hides the sprite, resets the variables and sets the position, a loop creates a clone and moves sideways. The define hat and the loop are outlined in red.
+          caption: The definition "line up stars count spacing" and the part that repeats count times (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__practice-2
+        point:
+          block: key
+        text: Click the G script in the code area, open the Run view drawer and count the stars. The variable "stars shown" becomes 5.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__practice-3
+        point:
+          block: call
+          input: count
+        text: I'll change the first 5 in the call to 3, and click the same script again. Now there are three stars, and I can see that the definition hasn't changed.
+        figure:
+          asset: result_role_practice_3
+          alt: The first value in the call is now 3, outlined in red. Three stars are lined up on the stage.
+          caption: "After changing the call to 3: three stars"
+        waitFor: advance
+    - broadcastMessageAndWait: functions-role__check lesson action
+    - goto: functions-role__more
+  functions-role__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: What a function really is
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__question
+        text: |-
+          Which name makes the place that calls it easy to read?
+          A: line up stars
+          B: various steps no. 2
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__explanation
+        text: A. "line up stars" tells you what the job is for. A name is also a note to yourself for when you read the code later.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-role__caution-0
+        text: The count and the spacing are passed in by the call. Don't decide that the steps inside are right just from the name of the definition.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__caution-1
+        text: The stars disappear after about 1.8 seconds. If they're hard to count, check "stars shown" for the selected sprite too.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-role__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          A name says what the job is for.
+          A definition is different from a call.
+          It's for reuse, and for sorting out my thinking too.
+        waitFor: advance
+    - goto: functions-inputs__motivation
+  functions-inputs__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Arguments and return values
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__want
+        text: I want to make a price calculation that still works when I change the count and the unit price. I could use it for my snack budget too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__clarify
+        text: Do you want words to show on the screen? Or a number to use in the next step?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__answer
+        text: A number I can use in the next step. First I want to check that 3 items at 120 each come to 360.
+        waitFor: advance
+    - goto: functions-inputs__feature
+  functions-inputs__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Arguments and return values
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__capability
+        text: You can tell the values you pass as arguments from the result you get back, and check with real prices.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__feature-0
+        text: I put money into "work out price", and a can of juice came out!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__feature-1
+        text:
+          - "That's a vending machine. Here, we pass in what the job needs as "
+          - span:
+              text: arguments
+              style: keyword
+          - ", and get the result back as a "
+          - span:
+              text: return value
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_inputs
+          alt: A function in general works out 360 from 3 and 120, and hands it back to the caller as a return value. The custom block in this practice writes 360 to the variable "price", and the caller reads that variable.
+          caption: Return values, and passing a result through a variable
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__feature-2
+        text: So the count and unit price in the brackets after "price" are where the ingredients go?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__feature-3
+        text: The slots written in the definition are called parameters. The 3 and 120 you pass when you call it are the actual arguments.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__feature-4
+        text: Three at 120 yen each is 360 yen! If I make a sprite say "360", have I returned it?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__feature-5
+        text: Saying it shows it on the screen. A return value is a result the caller can use, for example in the next calculation. They go to different places.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__feature-6
+        text: I can pass the 360 that comes back to "price after discount". So I can connect one job to the next!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__feature-7
+        text: When you're clear about what goes in and what comes out, it's easier to see how to connect jobs and what to check.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__feature-8
+        text: But I can't use Scratch's standard custom blocks as a round value block, can I?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__feature-9
+        text: That's right. Standard custom blocks have no return values. Don't think of them as the same as functions in general, which do return values.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__feature-10
+        text: I could pass the result through a variable, but then we need a rule about who writes to it and when.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__feature-11
+        text: In this practice, a standard custom block writes the result to the variable "price". Keep that separate from the return value of a function in general.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__how
+        text: I want to try "Arguments and return values" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: functions-inputs__practice
+  functions-inputs__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Arguments and return values
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__practice-0
+        text: Compare "work out price 3 120" in the G script with the definition on the right.
+        figure:
+          asset: blocks_inputs_pair
+          alt: The G script is at the top, with "work out price 3 120" outlined in red. Below is the hat "define work out price count unit price", outlined in red. The 3 and 120 in the call go to count and unit price in the definition.
+          caption: The call and the definition ("work out price 3 120" and the define hat outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__practice-1
+        text: The definition works out count × unit price, and writes it to this sprite's variable "price".
+        figure:
+          asset: blocks_inputs_result
+          alt: The "define work out price count unit price" script. "set price to count × unit price" is outlined in red.
+          caption: The block that writes the result to the variable "price" (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__practice-2
+        point:
+          block: key
+        text: Click the G script and check that the variable "price" becomes 360. The "say" at the end is a separate step that shows the variable.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__practice-3
+        point:
+          block: call
+          input: count
+        text: I'll change the first argument to 1 and run it. If price is 120, I'll try 0 as well, and check that it comes to 0.
+        figure:
+          asset: result_inputs_practice_3
+          alt: The first value in the call is now 1, outlined in red. The price is 120.
+          caption: "After changing the count to 1: the price is 120"
+        waitFor: advance
+    - goto: functions-inputs__more
+  functions-inputs__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Arguments and return values
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__question
+        text: |-
+          Which is true of a return value?
+          A: A result the caller can use
+          B: Exactly the words said on the screen
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__explanation
+        text: A. A return value is a result handed to the caller. Whoever receives it decides whether to show it or use it in another calculation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-inputs__caution-0
+        text: Standard Scratch custom blocks don't return a value. This practice passes the result through a local variable, which is not the same as a function with a return value.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__caution-1
+        text: If several scripts write to the same variable, the results get mixed up. Decide who writes, who reads, and in what order things are called.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-inputs__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Arguments: what the job needs.
+          Return value: a result the caller can use.
+          Standard Scratch custom blocks don't return a value.
+        waitFor: advance
+    - goto: functions-cohesion__motivation
+  functions-cohesion__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How should I split it?
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__want
+        text: I want to split up some long code, but when I made every single block its own definition, it got harder to read. I cut it so small that it turned into puzzle pieces.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__clarify
+        text: So rather than making it short, you want people to be able to read what job it does?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__answer
+        text: Yes. In the job of lining up stars, I want to find the parts that change together.
+        waitFor: advance
+    - goto: functions-cohesion__feature
+  functions-cohesion__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How should I split it?
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__capability
+        text: You can compare the calls with the definitions, and think about which steps belong together to understand and change.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__feature-0
+        text: I heard short functions are good, so I gave every block its own definition!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__feature-1
+        text:
+          - "If the pieces are too small, you go back and forth just to read the whole thing. "
+          - span:
+              text: Length alone doesn't make a function good
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_cohesion
+          alt: A diagram about how to split code
+          caption: How should I split it?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__feature-2
+        text: Then I'll put making the game, saving and music all together in "do everything"!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__feature-3
+        text: From one extreme to the other! Look for a group of steps that you want to understand together and change together. That's called cohesion.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__feature-4
+        text: '"line up stars" is about how things are arranged. "change the volume" is about sound. They change for different reasons.'
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__feature-5
+        text: Right. The caller shows that we want to line up stars, and inside we work out the positions and draw. Split those steps up too if you need to.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__feature-6
+        text: If I end up with ten arguments, do I just cram them all into the brackets?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__feature-7
+        text: That's a sign to check whether they're all needed. But there's no magic number that is always right.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__feature-8
+        text: With count and spacing, I can try different line-ups. I can read the call in the practice blocks!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__feature-9
+        point:
+          block: call
+        text: Change either the count or the spacing in the call in the lesson sprite. Moving the conversation forward doesn't check whether your result is right.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__how
+        text: I want to try "How should I split it?" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: functions-cohesion__practice
+  functions-cohesion__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How should I split it?
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__practice-0
+        point:
+          block: call
+        text: Compare the G call with the definition of "line up stars". The definition has a starting position, a loop and the move by the spacing.
+        figure:
+          asset: blocks_cohesion_pair
+          alt: The G script is at the top, with "line up stars 5 60" outlined in red. Below is the definition, with the block that goes to the starting position and the loop that creates a clone and moves by the spacing outlined in red.
+          caption: The call and the steps that line up the stars (call, starting position and loop outlined in red)
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__practice-1
+        text: I'll run it with count 5 and spacing 60, and check that five stars line up side by side.
+        figure:
+          asset: result_cohesion_practice_1
+          alt: Five stars are lined up side by side on the stage with even gaps.
+          caption: Stars lined up with count 5 and spacing 60
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__practice-2
+        text: Change only the spacing in the call, from 60 to 40, and run it. The count is the same, and the stars are closer together.
+        figure:
+          asset: result_cohesion_practice_2
+          alt: The second value in the call is now 40, outlined in red. The five stars on the stage are closer together.
+          caption: "After changing the spacing to 40: same count, smaller gaps"
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__practice-3
+        text: I'll set it back to 60, and explain which steps belong to the job of lining things up. If I need to, I'll put the definition and the call side by side in a split view.
+        waitFor: advance
+    - broadcastMessageAndWait: functions-cohesion__check lesson action
+    - goto: functions-cohesion__more
+  functions-cohesion__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How should I split it?
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__question
+        text: |-
+          What's a good clue for deciding how to split a job?
+          A: Always make one definition per block
+          B: The purpose, and the steps that change together
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__explanation
+        text: B. It's easier to read when you can explain one purpose, and the steps that change together are in one place. After splitting, read the whole flow again.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__caution-0
+        text: Don't split just by counting blocks. Check the arguments, the state it changes and the order of the calls too.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__caution-1
+        text: Moving scripts around or splitting the view only makes them easier to read. It doesn't necessarily change the order in which the code runs.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Give a job that belongs together a name that says its purpose.
+          Think about separating jobs that change for different reasons.
+          Don't cut things so small that the whole gets hard to read.
+        waitFor: advance
+    - goto: functions-effects__motivation
+  functions-effects__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Side effects and state
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__want
+        text: All I did was work out a price, and my score changed. I want to know what changed it. It's like paying at the shop and finding that my test mark has gone down.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__clarify
+        text: So the result, 360, is right, but you didn't expect the score to become zero?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__answer
+        text: Yes. I want to find the change that has nothing to do with the price, and explain its effect.
+        waitFor: advance
+    - goto: functions-effects__feature
+  functions-effects__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Side effects and state
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__capability
+        text: You can take the score change out of the price calculation, and look for the green check of a pure function.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__feature-0
+        text: Side effects? Like when a medicine makes you sleepy?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__feature-1
+        text:
+          - "Not that kind. Here it means "
+          - span:
+              text: affecting the state outside
+              style: keyword
+          - " the function, besides returning a value: showing something, saving, or changing a variable, for example."
+        figure:
+          asset: figure_functions_effects
+          alt: "\"work out price\" works out 3 × 120 and gives a price of 360, but it also changes the score from 9 to 0. The price is what we asked for. The score is a change we didn't expect."
+          caption: Besides the calculation, what else changes?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__feature-2
+        text: So moving a sprite is a side effect too? Do I have to get rid of all of them?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__feature-3
+        text: No, we need them. What matters is knowing what changes. Side effects aren't bad in themselves.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__feature-4
+        text: I called "work out price", and the score went to zero. That's a surprise.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__feature-5
+        text: It's hard to track a change that you can't guess from the name. If you separate the calculation from updating the screen, there are fewer places to check.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__feature-6
+        text: If a function secretly reads variables from all over the place, you can't see what it uses from the brackets.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__feature-7
+        text: That's a hidden dependency. If you spell out what a function needs, and decide who changes shared state, it's easier to investigate.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__feature-8
+        text: With the same arguments, every function gives the same result, right?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__feature-9
+        text: If it reads a random number, the time or an outside variable, the result can change even with the same arguments.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__feature-10
+        text: One part for calculating, one part for moving sprites. Let's separate the jobs, and connect them where we need to!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__pure
+        text: A function that always returns the same value for the same arguments, and doesn't change anything outside, is called a "pure function".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__pure-example
+        text: So it works out the price from just the count and the unit price, and returns it. Showing the price on the screen is the caller's job!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__pure-mark
+        text: When the Plus Editor confirms that a function is pure, its definition gets a white circle with a green check. Calls with numbers typed straight into the arguments get one too.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__pure-question
+        text: Then do I have to fix functions that don't get a check?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__pure-limit
+        text: No check doesn't mean something is wrong. Functions that read or write variables, or move sprites, don't get one.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__how
+        text: I want to try "Side effects and state" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: functions-effects__practice
+  functions-effects__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Side effects and state
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__practice-0
+        point:
+          block: key
+        text: Click the G script. It first sets the score to 9, then works out the price of 3 items.
+        figure:
+          asset: blocks_effects_g
+          alt: The G script. The first block, "set score to 9", and the next one, "work out price 3 120", are outlined in red.
+          caption: The G script ("set score to 9" and "work out price 3 120" outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__read-values
+        point: panel.variables
+        text: Open "Variables" at the left edge and look at the values of "price" and "score". Then go back to "Free layout".
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__practice-1
+        point:
+          block: reset
+        text: Price is 360 and score is 0. In the definition on the right, there's a "set score to 0" before it returns the product. There's no check yet on the definition or on the G call.
+        figure:
+          asset: blocks_effects_side
+          alt: The "define work out price count unit price" script. "set score to 0", before it returns the product, is outlined in red.
+          caption: '"set score to 0" inside the definition of the price (outlined in red). This is the only block to take out'
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__practice-2
+        point:
+          block: reset
+        text: Drag "set score to 0" to the right, together with the block below it. Then grab the pink part that says "return", and put it back right under the definition, product and all.
+        figure:
+          asset: blocks_effects_side
+          alt: The "define work out price count unit price" script. "set score to 0", before it returns the product, is outlined in red.
+          caption: '"set score to 0" inside the definition of the price (outlined in red). This is the only block to take out'
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__check-def
+        point:
+          block: def
+        text: Is the block that returns count × unit price attached to the definition? A green check appears on the define hat.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__check-call
+        point:
+          block: call
+        text: "\"work out price 3 120\" in G got the same mark! Unlike unit 2, it's G that puts the returned value into \"price\"."
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__rerun
+        point:
+          block: key
+        text: Click G again. Check both price and score in the same way as before.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__practice-3
+        text: The definition and the G call have green checks, price is 360, and score stays at 9. I've taken out just the calculation!
+        figure:
+          asset: result_effects_practice_3
+          alt: Only the block that returns count × unit price is left in the definition, and the definition and the G call have green checks. The price is 360 and the score is 9.
+          caption: Green checks on the definition and the call. Price is 360 and score is 9
+        waitFor: advance
+    - goto: functions-effects__more
+  functions-effects__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Side effects and state
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__question
+        text: |-
+          Which design makes it easier to trace why something changed?
+          A: Separate the calculation from the display, and connect them
+          B: Change unrelated variables during the calculation
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__explanation
+        text: A. You can look at the input and result of the calculation separately from the change on the screen. If you do change shared state, spell out the rule for it.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__caution-0
+        text: In your own projects too, move calculations and decisions into pure functions where you can. Pass in the values they need as arguments, and leave showing and saving to the caller.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__caution-1
+        text: In a game, I could pass "score now" and "bonus" to a function that returns the new score. The caller is the one that changes the score.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-effects__test-link
+        text: Then you can check that passing 9 and 3 returns 12, without playing the game. In unit 5, "How do I check it?", let's test the pure function for the price.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-effects__takeaway
+        text: |-
+          Pass in the values it needs as arguments.
+          Return the result, and show or save it outside.
+          Once I spot the green check, testing comes next!
+        waitFor: advance
+    - goto: functions-testing__motivation
+  functions-testing__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How do I check it?
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__want
+        text: The price came to 360 once. I'm not sure I can say the calculation is right just from that. One lucky guess doesn't make me a fortune-teller.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__clarify
+        text: So you want to check that it keeps the same promise when the count is zero or one?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__answer
+        text: Yes. I want to decide the prices I expect for 0, 1 and 3 items first.
+        waitFor: advance
+    - goto: functions-testing__feature
+  functions-testing__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How do I check it?
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__capability
+        text: You can prepare ordinary and boundary inputs, and compare the results with expected values you decided separately from the implementation.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__feature-0
+        text: I tested it! price(3,120) is 360. I hereby guarantee the entire universe!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__feature-1
+        text:
+          - "One success can't guarantee everything. First, think about "
+          - span:
+              text: the promise between input and result
+              style: keyword
+          - ", in other words, the "
+          - span:
+              text: contract
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_testing
+          alt: A diagram about how to check a function
+          caption: How do I check it?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__feature-2
+        text: Here, the count is a whole number of 0 or more, and the unit price is 0 or more too. The price is the two multiplied together.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__feature-3
+        text: From that promise, choose an ordinary case and boundary cases such as zero and one. Work out the expected result separately from the implementation.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__feature-4
+        text: If the count is negative, do I get paid instead?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__feature-5
+        text: That depends on the spec. Decide whether to reject it, or say it isn't covered. It isn't always right to quietly correct it.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__feature-6
+        text: I can keep the input that caused a bug as a test. If the same bug comes back, I'll notice!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__feature-7
+        text: Right. If you see the test fail first, and then pass after the fix, you know it can detect that bug.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__feature-8
+        text: The pure function in unit 4, "Side effects and state", got a green check. Does that mean the price has passed its test?
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__feature-9
+        text: Even with the mark, the formula could be wrong. But with a pure function, you can test using just the arguments and the returned value, without resetting the score or the screen each time.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__feature-10
+        text: A test isn't a lucky charm. It's a promise and an observation, as a set. My comedy act gets tested every time too, and the audience is tough!
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__how
+        text: I want to try "How do I check it?" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: functions-testing__practice
+  functions-testing__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How do I check it?
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__practice-0
+        text: "With a unit price of 120, write down the expected values for counts 0, 1 and 3: 0, 120 and 360."
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__practice-1
+        point:
+          block: tkey
+        text: There are three green checks in T. I'll click the T script, and it logs the returned prices in order.
+        figure:
+          asset: blocks_testing_t
+          alt: The T script. After emptying the price log, it works out the price for counts 0, 1 and 3, and runs "add price to price log" each time. The three add blocks are outlined in red.
+          caption: The three places in the T script that add a result to the list (outlined in red)
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__practice-2
+        point: panel.variables
+        text: Look at "price log" under "Variables" at the left edge, and compare it with 0, 120 and 360 in order. "check result" only looks at the last price. Then go back to "Free layout".
+        figure:
+          asset: blocks_testing_check
+          alt: The T script. The last block, "if price = 360 then / else", is outlined in red. It only checks whether the last price is 360, and sets check result.
+          caption: '"if price = 360", which decides check result (outlined in red). It only looks at the last price'
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__practice-3
+        point:
+          block: multiply
+        text: I'll take "unit price" out of the multiplication in the definition, and put it in the empty space on the right. Then I'll type 100 in the empty slot. The green checks are still there, but clicking T gives 0, 100, 300. Two are wrong!
+        figure:
+          asset: result_testing_practice_3
+          alt: One side of the multiplication in the definition is now 100, outlined in red. The price log is 0, 100, 300.
+          caption: The green check is still there. The prices are 0, 100 and 300, and two don't match
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__restore
+        point:
+          block: multiply
+        text: Drop "unit price" back onto the 100, and click T again. Check that the log goes back to 0, 120, 360, with the green checks still on.
+        waitFor: advance
+    - goto: functions-testing__more
+  functions-testing__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: How do I check it?
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__question
+        text: |-
+          What do you want to check besides the usual example?
+          A: Assume it worked, without looking inside
+          B: Boundary cases, such as 0 and 1 items
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__explanation
+        text: B. Boundaries can reveal mistakes, such as a loop running the wrong number of times. Decide what to do about inputs that aren't covered too.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-testing__caution-0
+        text: Whether to allow negative numbers or decimals is a separate matter for the spec. This time, the promise covers whole-number counts of 0 or more, and unit prices of 0 or more.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__caution-1
+        text: I'll also read what the checking code itself looks at. A match on the last case doesn't mean that every case passed.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-testing__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Decide the promise: inputs, results, and inputs that aren't covered.
+          Choose ordinary cases, boundaries, and cases that reproduce a bug.
+          Don't copy the expected values from the implementation.
+        waitFor: advance
+    - goto: functions-refactor__motivation
+  functions-refactor__motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Grow it and fix it
+          1 Motivation
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__want
+        text: I want to tidy up the steps that line up the stars, but I'm afraid of changing what they do. It's like tidying my room and throwing out something important.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__clarify
+        text: So what you want to keep is the number of stars, the spacing, and how long they stay?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__answer
+        text: Yes. I want to keep five stars, spacing 60 and the same time before they disappear, and make the names easier to read.
+        waitFor: advance
+    - goto: functions-refactor__feature
+  functions-refactor__feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Grow it and fix it
+          2 What it does
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__capability
+        text: You can compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__feature-0
+        text: I did some refactoring! My star line-up game has turned into a giant robot!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__feature-1
+        text:
+          - "That's a change of spec. "
+          - span:
+              text: Refactoring
+              style: keyword
+          - " means improving the structure inside while "
+          - span:
+              text: keeping the behavior you can see from outside
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_refactor
+          alt: A diagram about growing and fixing code
+          caption: Grow it and fix it
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__feature-2
+        text: First check how it works now. Next, fix the name. Then check again. So we go in small steps.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__feature-3
+        text: Right. If you take out a function, check what inputs it needs and what state it changes before you move it.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__feature-4
+        text: I found two bits of similar code! Into one shared function they go, right now!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__feature-5
+        text: Do they stand for the same knowledge or rule? If they just happen to look alike, forcing them together tangles up later changes.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__feature-6
+        text: A discount calculation and damage in a game. The multiplication looks alike, but they may change for different reasons.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__feature-7
+        text: Good example. If a shared function collects too many conditions and arguments, check whether you've mixed in a different job.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__feature-8
+        text: I'd like to combine checking how it runs with looking at the diff. With Git, I can read back what I changed.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__feature-9
+        text: But Git alone can't tell you whether it's right. Use it together with tests and observation. And keep adding features separate from tidying the structure.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__feature-10
+        text: "Functions aren't a magic spell for making code short. They're a promise about a job: easy to read, check and change!"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__feature-11
+        text: Find one job in your own project whose purpose you can say in a few words. If you can explain what goes in, what comes out and what it affects, that's your first step.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__how
+        text: I want to try "Grow it and fix it" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: functions-refactor__practice
+  functions-refactor__practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Grow it and fix it
+          3 Try it
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__practice-0
+        text: Run G from the code area. Write down stars shown 5, last spacing 60 and how the stars disappear.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__practice-1
+        point:
+          block: def
+        text: From the menu of the custom block, I'll change the name to one that says what the job is. For example, "line up stars in a row".
+        figure:
+          asset: blocks_refactor_definition
+          alt: The "define line up stars count spacing" script. The define hat is outlined in red. The steps inside stay the same.
+          caption: The custom block to rename (outlined in red). Edit it from the right-click menu
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__practice-2
+        text: Check that the call has the new name too, and run the G script again.
+        figure:
+          asset: blocks_refactor_call
+          alt: The G script. The call "line up stars 5 60" is outlined in red, before the name changes. When you change the name, the new name appears here too.
+          caption: The call that picks up the new name (outlined in red); the figure shows the old name
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__practice-3
+        text: I'll compare the number of stars, the spacing and how they disappear with what I had before. If I want to change the numbers or the rules, I'll record that as a separate change.
+        figure:
+          asset: result_refactor_practice_3
+          alt: The call now says "line up stars in a row", outlined in red. Five stars are lined up on the stage.
+          caption: With a new name, the number of stars and the line-up are the same
+        waitFor: advance
+    - goto: functions-refactor__more
+  functions-refactor__more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text: |-
+          Functions: Grow it and fix it
+          4 More
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__question
+        text: |-
+          Which of these is refactoring?
+          A: Take a job out into a function, and keep how it runs
+          B: Change how you win and how points are scored
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__explanation
+        text: A. It improves the structure while keeping the behavior you see from outside. Check before and after, and go in small steps.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-refactor__caution-0
+        text: Even if code looks alike, it can be easier to read when you don't merge it, if it changes for different reasons.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__caution-1
+        text: A Git diff shows what changed. To check that it's right, I'll combine it with running the project and testing.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-refactor__takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Small improvements to the structure that keep the behavior.
+          Is it the same knowledge? Think about why it would change too.
+          Combine checking with reviewing the diff.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+  result_role_practice_3:
+    kind: image
+    file: lessons/figures/results/role-practice-3.svg
+    delivery: embedded
+  blocks_role_call:
+    kind: image
+    file: lessons/figures/blocks/role-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_role_definition:
+    kind: image
+    file: lessons/figures/blocks/role-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_role:
+    kind: image
+    file: lessons/figures/role.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_inputs_practice_3:
+    kind: image
+    file: lessons/figures/results/inputs-practice-3.svg
+    delivery: embedded
+  blocks_inputs_pair:
+    kind: image
+    file: lessons/figures/blocks/inputs-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_inputs_result:
+    kind: image
+    file: lessons/figures/blocks/inputs-result.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_inputs:
+    kind: image
+    file: lessons/figures/inputs.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_cohesion_practice_2:
+    kind: image
+    file: lessons/figures/results/cohesion-practice-2.svg
+    delivery: embedded
+  result_cohesion_practice_1:
+    kind: image
+    file: lessons/figures/results/cohesion-practice-1.svg
+    delivery: embedded
+  blocks_cohesion_pair:
+    kind: image
+    file: lessons/figures/blocks/cohesion-pair.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_cohesion:
+    kind: image
+    file: lessons/figures/cohesion.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_effects_practice_3:
+    kind: image
+    file: lessons/figures/results/effects-practice-3.svg
+    delivery: embedded
+  blocks_effects_g:
+    kind: image
+    file: lessons/figures/blocks/effects-g.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_effects_side:
+    kind: image
+    file: lessons/figures/blocks/effects-side.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_effects:
+    kind: image
+    file: lessons/figures/effects.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_testing_practice_3:
+    kind: image
+    file: lessons/figures/results/testing-practice-3.svg
+    delivery: embedded
+  blocks_testing_t:
+    kind: image
+    file: lessons/figures/blocks/testing-t.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_testing_check:
+    kind: image
+    file: lessons/figures/blocks/testing-check.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_testing:
+    kind: image
+    file: lessons/figures/testing.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  result_refactor_practice_3:
+    kind: image
+    file: lessons/figures/results/refactor-practice-3.svg
+    delivery: embedded
+  blocks_refactor_definition:
+    kind: image
+    file: lessons/figures/blocks/refactor-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_refactor_call:
+    kind: image
+    file: lessons/figures/blocks/refactor-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_refactor:
+    kind: image
+    file: lessons/figures/refactor.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene

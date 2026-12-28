@@ -1,0 +1,413 @@
+# Functions: Grow it and fix it
+# Generated from the Japanese source story/lessons/functions-refactor.k4.yml and story/locales/en/functions-refactor.yml.
+kamishibai: "4.0"
+stage:
+  width: 480
+  height: 360
+  mode: short
+  fit: contain
+presentation:
+  layout: chat
+  history: true
+  chatTitle: Pura and Moko
+  speakers:
+    Pura:
+      name: Pura
+      side: left
+    Moko:
+      name: Moko
+      side: right
+inlineStyles:
+  keyword:
+    color: "#1d4ed8"
+    fontWeight: bold
+  important:
+    fontWeight: bold
+variables:
+  title: "Functions: Grow it and fix it"
+  summary: Compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
+  motivation_title: Motivation
+  feature_title: What it does
+  practice_title: Try it
+  more_title: More
+scenes:
+  motivation:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    1 
+                  - variable: motivation_title
+    - Moko.say:
+        styles:
+          - moko
+        anchor: want
+        text: I want to tidy up the steps that line up the stars, but I'm afraid of changing what they do. It's like tidying my room and throwing out something important.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: clarify
+        text: So what you want to keep is the number of stars, the spacing, and how long they stay?
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: answer
+        text: Yes. I want to keep five stars, spacing 60 and the same time before they disappear, and make the names easier to read.
+        waitFor: advance
+    - goto: feature
+  feature:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    2 
+                  - variable: feature_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: capability
+        text: You can compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-0
+        text: I did some refactoring! My star line-up game has turned into a giant robot!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-1
+        text:
+          - "That's a change of spec. "
+          - span:
+              text: Refactoring
+              style: keyword
+          - " means improving the structure inside while "
+          - span:
+              text: keeping the behavior you can see from outside
+              style: keyword
+          - .
+        figure:
+          asset: figure_functions_refactor
+          alt: A diagram about growing and fixing code
+          caption: Grow it and fix it
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-2
+        text: First check how it works now. Next, fix the name. Then check again. So we go in small steps.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-3
+        text: Right. If you take out a function, check what inputs it needs and what state it changes before you move it.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-4
+        text: I found two bits of similar code! Into one shared function they go, right now!
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-5
+        text: Do they stand for the same knowledge or rule? If they just happen to look alike, forcing them together tangles up later changes.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-6
+        text: A discount calculation and damage in a game. The multiplication looks alike, but they may change for different reasons.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-7
+        text: Good example. If a shared function collects too many conditions and arguments, check whether you've mixed in a different job.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-8
+        text: I'd like to combine checking how it runs with looking at the diff. With Git, I can read back what I changed.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-9
+        text: But Git alone can't tell you whether it's right. Use it together with tests and observation. And keep adding features separate from tidying the structure.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: feature-10
+        text: "Functions aren't a magic spell for making code short. They're a promise about a job: easy to read, check and change!"
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: feature-11
+        text: Find one job in your own project whose purpose you can say in a few words. If you can explain what goes in, what comes out and what it affects, that's your first step.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: how
+        text: I want to try "Grow it and fix it" for myself. What do I use, and what should I check?
+        waitFor: advance
+    - goto: practice
+  practice:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    3 
+                  - variable: practice_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: prepare
+        point: code.workspace
+        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-0
+        text: Run G from the code area. Write down stars shown 5, last spacing 60 and how the stars disappear.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-1
+        point:
+          block: def
+        text: From the menu of the custom block, I'll change the name to one that says what the job is. For example, "line up stars in a row".
+        figure:
+          asset: blocks_refactor_definition
+          alt: The "define line up stars count spacing" script. The define hat is outlined in red. The steps inside stay the same.
+          caption: The custom block to rename (outlined in red). Edit it from the right-click menu
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: practice-2
+        text: Check that the call has the new name too, and run the G script again.
+        figure:
+          asset: blocks_refactor_call
+          alt: The G script. The call "line up stars 5 60" is outlined in red, before the name changes. When you change the name, the new name appears here too.
+          caption: The call that picks up the new name (outlined in red); the figure shows the old name
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: practice-3
+        text: I'll compare the number of stars, the spacing and how they disappear with what I had before. If I want to change the numbers or the rules, I'll record that as a separate change.
+        figure:
+          asset: result_refactor_practice_3
+          alt: The call now says "line up stars in a row", outlined in red. Five stars are lined up on the stage.
+          caption: With a new name, the number of stars and the line-up are the same
+        waitFor: advance
+    - goto: more
+  more:
+    - stage: board
+    - Pura.show:
+        skin: PuraExplain
+        x: -85
+        y: -95
+        scale: 22
+    - Moko.show:
+        skin: MokoThink
+        x: 85
+        y: -95
+        scale: 22
+    - Heading.show:
+        skin: Heading
+        x: 0
+        y: 146
+        scale: 100
+    - Heading.setText:
+        style: heading
+        text:
+          interpolate:
+            join:
+              - variable: title
+              - join:
+                  - |-
+                    
+                    4 
+                  - variable: more_title
+    - Pura.say:
+        styles:
+          - pura
+        anchor: question
+        text: |-
+          Which of these is refactoring?
+          A: Take a job out into a function, and keep how it runs
+          B: Change how you win and how points are scored
+          Decide on your answer, then click the stage to read the explanation.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: explanation
+        text: A. It improves the structure while keeping the behavior you see from outside. Check before and after, and go in small steps.
+        waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: caution-0
+        text: Even if code looks alike, it can be easier to read when you don't merge it, if it changes for different reasons.
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: caution-1
+        text: A Git diff shows what changed. To check that it's right, I'll combine it with running the project and testing.
+        waitFor: advance
+    - Moko.setSkin: MokoCelebrate
+    - Moko.say:
+        styles:
+          - moko
+        anchor: takeaway
+        text: |-
+          I'll check for myself what I used and what happened.
+          Small improvements to the structure that keep the behavior.
+          Is it the same knowledge? Think about why it would change too.
+          Combine checking with reviewing the diff.
+        waitFor: advance
+bubbleStyles:
+  pura:
+    fillColor: "#cfe2ff"
+  moko:
+    fillColor: "#d3f1c8"
+textStyles:
+  heading:
+    background: "#343c78"
+    color: "#ffffff"
+    size: 115
+    align: center
+assets:
+  result_refactor_practice_3:
+    kind: image
+    file: figures/results/refactor-practice-3.svg
+    delivery: embedded
+  blocks_refactor_definition:
+    kind: image
+    file: figures/blocks/refactor-definition.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_refactor_call:
+    kind: image
+    file: figures/blocks/refactor-call.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  figure_functions_refactor:
+    kind: image
+    file: figures/refactor.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  PuraExplain:
+    kind: costume
+    target: Pura
+    name: PuraExplain
+  MokoThink:
+    kind: costume
+    target: Moko
+    name: MokoThink
+  MokoCelebrate:
+    kind: costume
+    target: Moko
+    name: MokoCelebrate
+  board:
+    kind: backdrop
+    name: board
+  Heading:
+    kind: costume
+    target: Heading
+    name: Heading
+actors:
+  Pura: PuraExplain
+  Moko: MokoThink
+  Heading: Heading
+cover:
+  backdrop: board
+controls:
+  keymaps:
+    tutorial:
+      ArrowLeft: history.previousAction
+      ArrowRight: navigation.nextAction
+      ArrowUp: history.previousScene
+      ArrowDown: navigation.nextScene
