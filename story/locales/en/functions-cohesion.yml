@@ -9,6 +9,10 @@ strings:
     en: Compare the calls with the definitions, and think about which steps belong together to understand and change.
   - ja: 講座用スプライトで個数か間隔を変更してみよう。変更の検出だけを待つよ。
     en: Change the count or the spacing in the lesson sprite. The lesson only waits until it detects a change.
+  - ja: 見本をPlus Editorで開く
+    en: Open the sample in Plus Editor
+  - ja: 機能ガイド：名前のない関数をその場に書く
+    en: "Feature guide: Write a function in place, without a name"
 lines:
   want:
     ja: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。細かく切りすぎて、パズルのピースみたいになっちゃった。
@@ -120,6 +124,19 @@ lines:
   caution-1:
     ja: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
     en: Moving scripts around or splitting the view only makes them easier to read. It doesn't necessarily change the order in which the code runs.
+  lambda:
+    ja: 一か所でしか使わない短い計算なら、名前を付けず、使う場所にそのまま書く方法もある。図は、1・2・3をそれぞれ2倍にする例だよ。機能拡張「TurboWarp-Named-Functions」の「無名関数」を使っていて、この機能拡張を使った作品はScratchでは開けない。
+    en: For a short calculation used in only one place, you can also write it right where you use it, without a name. The figure doubles each of 1, 2 and 3. It uses "anonymous function" from the extension TurboWarp-Named-Functions. Scratch can't open a project that uses this extension.
+    figure:
+      alt:
+        ja: 「[1,2,3] の map 関数」のブロックに、「無名関数 引数 x」が差し込まれている。中では、関数の引数 x に2を掛けた値を返す。
+        en: An "anonymous function x" block sits inside the "[1,2,3] map with" block. It returns the function argument x times 2.
+      caption:
+        ja: 名前のない関数をその場に書いた例（結果は [2,4,6]）
+        en: A function written in place, without a name (the result is [2,4,6])
+  lambda-name:
+    ja: 参考の見本を開いて、mapのブロックを押すと [2,4,6] が出るね。何か所かで使う計算や、目的を名前で伝えたい計算は、名前の付いた関数にしておくよ。
+    en: When I open the sample from the references and click the map block, I get [2,4,6]. I'll keep using functions with names for calculations I use in several places, or when the name should tell the purpose.
   takeaway:
     ja: |-
       操作した場所と結果を自分で確かめるね。

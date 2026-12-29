@@ -203,58 +203,78 @@
 <span class="ln" id="L203">203</span>        anchor: caution-1
 <span class="ln" id="L204">204</span>        text: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
 <span class="ln" id="L205">205</span>        waitFor: advance
-</div><span class="ln" id="L206">206</span>    - Moko.setSkin: MokoCelebrate
-<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--takeaway">会話で読む</a><span class="ln" id="L207">207</span>    - Moko.say:
-<span class="ln" id="L208">208</span>        styles: [moko]
-<span class="ln" id="L209">209</span>        anchor: takeaway
-<span class="ln" id="L210">210</span>        text: |-
-<span class="ln" id="L211">211</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L212">212</span>          まとまりのある仕事を、目的が伝わる名前に
-<span class="ln" id="L213">213</span>          変更の理由が違う仕事は分離を検討
-<span class="ln" id="L214">214</span>          細分化しすぎて全体を読みにくくしない
-<span class="ln" id="L215">215</span>        waitFor: advance
-</div><span class="ln" id="L216">216</span>bubbleStyles:
-<span class="ln" id="L217">217</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
-<span class="ln" id="L218">218</span>  pura: { fillColor: '#cfe2ff' }
-<span class="ln" id="L219">219</span>  moko: { fillColor: '#d3f1c8' }
-<span class="ln" id="L220">220</span>textStyles:
-<span class="ln" id="L221">221</span>  # 上部の見出し。単元名と場面名は variables から表示します。
-<span class="ln" id="L222">222</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
-<span class="ln" id="L223">223</span>assets:
-<span class="ln" id="L224">224</span>  result_cohesion_practice_2:
-<span class="ln" id="L225">225</span>    kind: image
-<span class="ln" id="L226">226</span>    file: figures/results/cohesion-practice-2.svg
-<span class="ln" id="L227">227</span>    delivery: embedded
-<span class="ln" id="L228">228</span>  result_cohesion_practice_1:
-<span class="ln" id="L229">229</span>    kind: image
-<span class="ln" id="L230">230</span>    file: figures/results/cohesion-practice-1.svg
-<span class="ln" id="L231">231</span>    delivery: embedded
-<span class="ln" id="L232">232</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
-<span class="ln" id="L233">233</span>  blocks_cohesion_pair:
-<span class="ln" id="L234">234</span>    kind: image
-<span class="ln" id="L235">235</span>    file: figures/blocks/cohesion-pair.svg
-<span class="ln" id="L236">236</span>    delivery: embedded
-<span class="ln" id="L237">237</span>    loading: eager
-<span class="ln" id="L238">238</span>    retention: story
-<span class="ln" id="L239">239</span>  figure_functions_cohesion:
-<span class="ln" id="L240">240</span>    kind: image
-<span class="ln" id="L241">241</span>    file: figures/cohesion.svg
-<span class="ln" id="L242">242</span>    delivery: embedded
-<span class="ln" id="L243">243</span>    loading: eager
-<span class="ln" id="L244">244</span>    retention: story
-<span class="ln" id="L245">245</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
-<span class="ln" id="L246">246</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
-<span class="ln" id="L247">247</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
-<span class="ln" id="L248">248</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
-<span class="ln" id="L249">249</span>  board: { kind: backdrop, name: board }
-<span class="ln" id="L250">250</span>  Heading: { kind: costume, target: Heading, name: Heading }
-<span class="ln" id="L251">251</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
-<span class="ln" id="L252">252</span>cover: { backdrop: board }
-<span class="ln" id="L253">253</span>controls:
-<span class="ln" id="L254">254</span>  keymaps:
-<span class="ln" id="L255">255</span>    tutorial:
-<span class="ln" id="L256">256</span>      ArrowLeft: history.previousAction
-<span class="ln" id="L257">257</span>      ArrowRight: navigation.nextAction
-<span class="ln" id="L258">258</span>      ArrowUp: history.previousScene
-<span class="ln" id="L259">259</span>      ArrowDown: navigation.nextScene
+</div><div class="action" id="lambda"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--lambda">会話で読む</a><span class="ln" id="L206">206</span>    - Pura.say:
+<span class="ln" id="L207">207</span>        styles: [pura]
+<span class="ln" id="L208">208</span>        anchor: lambda
+<span class="ln" id="L209">209</span>        text: 一か所でしか使わない短い計算なら、名前を付けず、使う場所にそのまま書く方法もある。図は、1・2・3をそれぞれ2倍にする例だよ。機能拡張「TurboWarp-Named-Functions」の「無名関数」を使っていて、この機能拡張を使った作品はScratchでは開けない。
+<span class="ln" id="L210">210</span>        figure:
+<span class="ln" id="L211">211</span>          asset: blocks_cohesion_lambda
+<span class="ln" id="L212">212</span>          alt: &quot;「[1,2,3] の map 関数」のブロックに、「無名関数 引数 x」が差し込まれている。中では、関数の引数 x に2を掛けた値を返す。&quot;
+<span class="ln" id="L213">213</span>          caption: &quot;名前のない関数をその場に書いた例（結果は [2,4,6]）&quot;
+<span class="ln" id="L214">214</span>        waitFor: advance
+</div><div class="action" id="lambda-name"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--lambda-name">会話で読む</a><span class="ln" id="L215">215</span>    - Moko.say:
+<span class="ln" id="L216">216</span>        styles: [moko]
+<span class="ln" id="L217">217</span>        anchor: lambda-name
+<span class="ln" id="L218">218</span>        text: 参考の見本を開いて、mapのブロックを押すと [2,4,6] が出るね。何か所かで使う計算や、目的を名前で伝えたい計算は、名前の付いた関数にしておくよ。
+<span class="ln" id="L219">219</span>        waitFor: advance
+</div><span class="ln" id="L220">220</span>    - Moko.setSkin: MokoCelebrate
+<div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-cohesion--takeaway">会話で読む</a><span class="ln" id="L221">221</span>    - Moko.say:
+<span class="ln" id="L222">222</span>        styles: [moko]
+<span class="ln" id="L223">223</span>        anchor: takeaway
+<span class="ln" id="L224">224</span>        text: |-
+<span class="ln" id="L225">225</span>          操作した場所と結果を自分で確かめるね。
+<span class="ln" id="L226">226</span>          まとまりのある仕事を、目的が伝わる名前に
+<span class="ln" id="L227">227</span>          変更の理由が違う仕事は分離を検討
+<span class="ln" id="L228">228</span>          細分化しすぎて全体を読みにくくしない
+<span class="ln" id="L229">229</span>        waitFor: advance
+</div><span class="ln" id="L230">230</span>bubbleStyles:
+<span class="ln" id="L231">231</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
+<span class="ln" id="L232">232</span>  pura: { fillColor: '#cfe2ff' }
+<span class="ln" id="L233">233</span>  moko: { fillColor: '#d3f1c8' }
+<span class="ln" id="L234">234</span>textStyles:
+<span class="ln" id="L235">235</span>  # 上部の見出し。単元名と場面名は variables から表示します。
+<span class="ln" id="L236">236</span>  heading: { background: '#343c78', color: '#ffffff', size: 115, align: center }
+<span class="ln" id="L237">237</span>assets:
+<span class="ln" id="L238">238</span>  blocks_cohesion_lambda:
+<span class="ln" id="L239">239</span>    kind: image
+<span class="ln" id="L240">240</span>    file: figures/blocks/cohesion-lambda.svg
+<span class="ln" id="L241">241</span>    delivery: embedded
+<span class="ln" id="L242">242</span>    loading: eager
+<span class="ln" id="L243">243</span>    retention: story
+<span class="ln" id="L244">244</span>  result_cohesion_practice_2:
+<span class="ln" id="L245">245</span>    kind: image
+<span class="ln" id="L246">246</span>    file: figures/results/cohesion-practice-2.svg
+<span class="ln" id="L247">247</span>    delivery: embedded
+<span class="ln" id="L248">248</span>  result_cohesion_practice_1:
+<span class="ln" id="L249">249</span>    kind: image
+<span class="ln" id="L250">250</span>    file: figures/results/cohesion-practice-1.svg
+<span class="ln" id="L251">251</span>    delivery: embedded
+<span class="ln" id="L252">252</span>  # 会話に添えるブロック図。block-figures.yml から npm run figures:blocks で作ります。
+<span class="ln" id="L253">253</span>  blocks_cohesion_pair:
+<span class="ln" id="L254">254</span>    kind: image
+<span class="ln" id="L255">255</span>    file: figures/blocks/cohesion-pair.svg
+<span class="ln" id="L256">256</span>    delivery: embedded
+<span class="ln" id="L257">257</span>    loading: eager
+<span class="ln" id="L258">258</span>    retention: story
+<span class="ln" id="L259">259</span>  figure_functions_cohesion:
+<span class="ln" id="L260">260</span>    kind: image
+<span class="ln" id="L261">261</span>    file: figures/cohesion.svg
+<span class="ln" id="L262">262</span>    delivery: embedded
+<span class="ln" id="L263">263</span>    loading: eager
+<span class="ln" id="L264">264</span>    retention: story
+<span class="ln" id="L265">265</span>  # 出演者と背景の設定。プラとモコは同じ位置に並びます。
+<span class="ln" id="L266">266</span>  PuraExplain: { kind: costume, target: Pura, name: PuraExplain }
+<span class="ln" id="L267">267</span>  MokoThink: { kind: costume, target: Moko, name: MokoThink }
+<span class="ln" id="L268">268</span>  MokoCelebrate: { kind: costume, target: Moko, name: MokoCelebrate }
+<span class="ln" id="L269">269</span>  board: { kind: backdrop, name: board }
+<span class="ln" id="L270">270</span>  Heading: { kind: costume, target: Heading, name: Heading }
+<span class="ln" id="L271">271</span>actors: { Pura: PuraExplain, Moko: MokoThink, Heading: Heading }
+<span class="ln" id="L272">272</span>cover: { backdrop: board }
+<span class="ln" id="L273">273</span>controls:
+<span class="ln" id="L274">274</span>  keymaps:
+<span class="ln" id="L275">275</span>    tutorial:
+<span class="ln" id="L276">276</span>      ArrowLeft: history.previousAction
+<span class="ln" id="L277">277</span>      ArrowRight: navigation.nextAction
+<span class="ln" id="L278">278</span>      ArrowUp: history.previousScene
+<span class="ln" id="L279">279</span>      ArrowDown: navigation.nextScene
 </pre><script>const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({block:"center"});</script></main></html>

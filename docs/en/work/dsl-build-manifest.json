@@ -45,12 +45,12 @@
     },
     {
       "filename": "functions-cohesion-4.0.sb3",
-      "bytes": 97272,
-      "sha256": "c72d8ac7e2e539a80ae1280b122d5fae7788bb75e423fd0feed09ecf4f158ff1",
+      "bytes": 99997,
+      "sha256": "454493ac98d022118ec40d241c4f204799a22e05c3ac043aa816fdf615a0fbe3",
       "source": "docs/en/work/functions-cohesion.k4.yml",
-      "sourceSha256": "1a4cbc6997b9045518b1a720721caa3e6815c196ed4c7e459c38d7275f025d1c",
+      "sourceSha256": "911e2792f2af0d2a80314c09c65c22a93333193fe47485e89c939fbcddfd6496",
       "sections": 4,
-      "speeches": 25,
+      "speeches": 27,
       "targets": [
         "Stage",
         "Lesson: How should I split it?",
@@ -113,12 +113,12 @@
     },
     {
       "filename": "functions-4.0.sb3",
-      "bytes": 178451,
-      "sha256": "e3c7804e2af12492ef1ab1e2d6025ff14f9df455d418c6a1ea8d9bd04d9211db",
+      "bytes": 181006,
+      "sha256": "37c050e5089e53c08ebca58b7610bef2d7ce6a56892d78b77f5063affc1dfc59",
       "source": "docs/en/work/functions.k4.yml",
-      "sourceSha256": "0ddb2e138f78940db55f26607201041c3530efdf01d03ae15af32085ee847c97",
+      "sourceSha256": "52c9a5ef027839c09816405d93df71dd4c8cd3069e6c5aa17e204689e047957c",
       "sections": 24,
-      "speeches": 168,
+      "speeches": 170,
       "targets": [
         "Stage",
         "Lesson: What a function really is",

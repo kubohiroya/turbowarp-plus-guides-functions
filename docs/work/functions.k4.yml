@@ -870,6 +870,22 @@ scenes:
         anchor: functions-cohesion__caution-1
         text: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
         waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__lambda
+        text: 一か所でしか使わない短い計算なら、名前を付けず、使う場所にそのまま書く方法もある。図は、1・2・3をそれぞれ2倍にする例だよ。機能拡張「TurboWarp-Named-Functions」の「無名関数」を使っていて、この機能拡張を使った作品はScratchでは開けない。
+        figure:
+          asset: blocks_cohesion_lambda
+          alt: 「[1,2,3] の map 関数」のブロックに、「無名関数 引数 x」が差し込まれている。中では、関数の引数 x に2を掛けた値を返す。
+          caption: 名前のない関数をその場に書いた例（結果は [2,4,6]）
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__lambda-name
+        text: 参考の見本を開いて、mapのブロックを押すと [2,4,6] が出るね。何か所かで使う計算や、目的を名前で伝えたい計算は、名前の付いた関数にしておくよ。
+        waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
@@ -1895,6 +1911,12 @@ assets:
   figure_functions_inputs:
     kind: image
     file: lessons/figures/inputs.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_cohesion_lambda:
+    kind: image
+    file: lessons/figures/blocks/cohesion-lambda.svg
     delivery: embedded
     loading: eager
     retention: story

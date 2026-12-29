@@ -426,6 +426,46 @@
           }
         },
         {
+          "id": "lambda",
+          "actor": "pura",
+          "text": "一か所でしか使わない短い計算なら、名前を付けず、使う場所にそのまま書く方法もある。図は、1・2・3をそれぞれ2倍にする例だよ。機能拡張「TurboWarp-Named-Functions」の「無名関数」を使っていて、この機能拡張を使った作品はScratchでは開けない。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          },
+          "links": [
+            {
+              "label": "見本をPlus Editorで開く",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?project_url=https://kubohiroya.github.io/turbowarp-plus-guides-functions/samples/anonymous-function.sb3"
+            },
+            {
+              "label": "機能ガイド：名前のない関数をその場に書く",
+              "url": "https://kubohiroya.github.io/turbowarp-plus-guides-editor/features/sprites/#anonymous-functions"
+            }
+          ]
+        },
+        {
+          "id": "lambda-name",
+          "actor": "moko",
+          "text": "参考の見本を開いて、mapのブロックを押すと [2,4,6] が出るね。何か所かで使う計算や、目的を名前で伝えたい計算は、名前の付いた関数にしておくよ。",
+          "placement": {
+            "pura": {
+              "target": "code.workspace",
+              "side": "bottom"
+            },
+            "moko": {
+              "target": "code.workspace",
+              "side": "bottom"
+            }
+          }
+        },
+        {
           "id": "takeaway",
           "actor": "moko",
           "text": "操作した場所と結果を自分で確かめるね。\nまとまりのある仕事を、目的が伝わる名前に\n変更の理由が違う仕事は分離を検討\n細分化しすぎて全体を読みにくくしない",
