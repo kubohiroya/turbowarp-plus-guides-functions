@@ -2,17 +2,17 @@
   "version": 1,
   "course": "functions",
   "app": {
-    "version": "4.0.138",
-    "baseSha256": "157e8c17c685a83bcb3416f335863f3403798d1fbec85538a2b85853f86a8bd0",
-    "runtimeSha256": "61addcfea22b96ecff2b40202ed679f014a422161335705afae6c6dbfb5377a8",
-    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.138/dist/builder/generated/dsl4-playback-runtime-extension.js",
+    "version": "4.0.139",
+    "baseSha256": "741dc32828892dcb468c03ba2f79fa1fd82edc233307660e05719a4a2b8b538a",
+    "runtimeSha256": "a9d9a3165428439bf9b6ea85ef9ab901fe87a1903ca4d0c318f4d24bc91dc014",
+    "runtimeUrl": "https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-kamishibai-app@4.0.139/dist/builder/generated/dsl4-playback-runtime-extension.js",
     "requiredCapability": "direct-story-start-v1"
   },
   "artifacts": [
     {
       "filename": "functions-role-4.0.sb3",
-      "bytes": 98604,
-      "sha256": "b2fe12423965dabdf4975600c742e62d317bb670202f0486594623cd88b6f828",
+      "bytes": 98603,
+      "sha256": "b6714f6a3d7253dccd654f9672f0317734e652777c8155e1155880abd0aa1120",
       "source": "story/lessons/functions-role.k4.yml",
       "sourceSha256": "65e315c328d507f801a5f626b47f87f12f4ad944c0dfdbe03aca77808d8f839d",
       "sections": 4,
@@ -28,8 +28,8 @@
     },
     {
       "filename": "functions-inputs-4.0.sb3",
-      "bytes": 96574,
-      "sha256": "ffc67346e2ecc0c5f90e10374d9a1befadf95d616c1deffd88addd54ab2d7c6c",
+      "bytes": 96575,
+      "sha256": "677724ba664a146ae0223e3a48499902a53d1a90b4a7b4460277b9bd5631a0c0",
       "source": "story/lessons/functions-inputs.k4.yml",
       "sourceSha256": "d7aa3e7be5233099e4d1502eb582dda0b6f800e4b765938450b6acecd19e8d5b",
       "sections": 4,
@@ -45,8 +45,8 @@
     },
     {
       "filename": "functions-cohesion-4.0.sb3",
-      "bytes": 101886,
-      "sha256": "1cd230646d9f3835371db1af248371a13b3da1cfcde579f3cac4695773c61859",
+      "bytes": 101885,
+      "sha256": "486599a9f0686eee77fb611bfa8f6e7b1a23093aa22bcd16993918a8e1f0f8e1",
       "source": "story/lessons/functions-cohesion.k4.yml",
       "sourceSha256": "e1d006b17a41b3d3889ba688a3839bc30f31de8aee3578769f19135b735abe20",
       "sections": 4,
@@ -62,8 +62,8 @@
     },
     {
       "filename": "functions-effects-4.0.sb3",
-      "bytes": 98810,
-      "sha256": "4dda0c768847c931304717a19e1f02ac7840d2f269988c39f08d474e509c0641",
+      "bytes": 98809,
+      "sha256": "92f0179428c0f3ecdc23c232d341fed689c29e4bd6245e62b0836ddf15fecde7",
       "source": "story/lessons/functions-effects.k4.yml",
       "sourceSha256": "682188df3f7099eeceb7441b1405e030f977db4966948628d7f119a0c66117f5",
       "sections": 4,
@@ -79,8 +79,8 @@
     },
     {
       "filename": "functions-testing-4.0.sb3",
-      "bytes": 99960,
-      "sha256": "365a9ba9ddc868ab603007858febffc2a06923265e8cb8f15af956ad9996b2e6",
+      "bytes": 99961,
+      "sha256": "10b6d39bb7111b41a26e1f9a60d8b904323a8b044624c63d6801b8f1fc69116b",
       "source": "story/lessons/functions-testing.k4.yml",
       "sourceSha256": "742f87b86cdf6a8059093014c76019194a587d48d1e980e7e18a463e6fc98945",
       "sections": 4,
@@ -96,8 +96,8 @@
     },
     {
       "filename": "functions-refactor-4.0.sb3",
-      "bytes": 98441,
-      "sha256": "6a42710e90809d3cec6322d933f2add69d2cca72bce7cd33798c5cf5f35089f5",
+      "bytes": 98439,
+      "sha256": "d6d85a219ae05a0335803414f546b627b64d41db3aaa6e25b81249c85a9cb674",
       "source": "story/lessons/functions-refactor.k4.yml",
       "sourceSha256": "d1adf5c6d70b791db4d0b042864375739958c1dd18e338f56ed10e48b83bbd9b",
       "sections": 4,
@@ -114,7 +114,7 @@
     {
       "filename": "functions-4.0.sb3",
       "bytes": 182436,
-      "sha256": "cf9ac0d00322bf1ce1bd59d9c8e4a78c39948841f937356de0cffd94431ab7bd",
+      "sha256": "b9ba429f394455b7fae566fd5fe8983024d6e83b78b2f138e4dede3bbd694025",
       "source": "story/functions.k4.yml",
       "sourceSha256": "4ea73899189d4d1c428f3f8d73a0529e4ffabd3c3a0d19f456aee8787c249a3e",
       "sections": 24,
