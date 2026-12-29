@@ -68,6 +68,14 @@ figures:
       highlight: [{opcode: call, hat: {opcode: whenkeypressed, label: g}}, {opcode: gotoxy, hat: {opcode: procedures_definition}}, {opcode: repeat}]
       caption: 呼び出しと並べ方の手順（赤い枠：呼び出し・初期位置・繰り返し）
       alt: 上はGの台本で「星を並べる 5 60」が赤い枠。下は定義の台本で、初期位置へ行くブロックと、クローンを作って間隔だけ動く繰り返しが赤い枠です。
+    - anchors: [lambda]
+      file: cohesion-lambda.svg
+      project: docs/samples/anonymous-function.sb3
+      target: Sample
+      parts: [{script: {opcode: kubohiroyanamedfunctions_arrayWithFunction}}]
+      highlight: [{opcode: kubohiroyanamedfunctions_anonymousFunction}]
+      caption: 名前のない関数をその場に書いた例（結果は [2,4,6]）
+      alt: 「[1,2,3] の map 関数」のブロックに、「無名関数 引数 x」が差し込まれている。中では、関数の引数 x に2を掛けた値を返す。
   testing:
     - anchors: [practice-1]
       file: testing-t.svg

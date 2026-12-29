@@ -45,12 +45,12 @@
     },
     {
       "filename": "functions-cohesion-4.0.sb3",
-      "bytes": 99197,
-      "sha256": "3eb19e873c4b784ce5b14810dc134058a4aeb1857bf2fc09a921150820b6c97f",
+      "bytes": 101886,
+      "sha256": "1cd230646d9f3835371db1af248371a13b3da1cfcde579f3cac4695773c61859",
       "source": "story/lessons/functions-cohesion.k4.yml",
-      "sourceSha256": "9fae65e7ab974723a34d656f5d06cc981a9d688942823683e303df65ef4c1c0c",
+      "sourceSha256": "e1d006b17a41b3d3889ba688a3839bc30f31de8aee3578769f19135b735abe20",
       "sections": 4,
-      "speeches": 25,
+      "speeches": 27,
       "targets": [
         "Stage",
         "講座：どう分ける？",
@@ -113,12 +113,12 @@
     },
     {
       "filename": "functions-4.0.sb3",
-      "bytes": 179888,
-      "sha256": "f192928cff97407de553471eb1dcacd2e480ed0ad2b782b262b52a97c97fe455",
+      "bytes": 182436,
+      "sha256": "cf9ac0d00322bf1ce1bd59d9c8e4a78c39948841f937356de0cffd94431ab7bd",
       "source": "story/functions.k4.yml",
-      "sourceSha256": "95f0e77de3a1d133ce6dedfeb99d9d1abff35478908619368b5c2a0851cda204",
+      "sourceSha256": "4ea73899189d4d1c428f3f8d73a0529e4ffabd3c3a0d19f456aee8787c249a3e",
       "sections": 24,
-      "speeches": 168,
+      "speeches": 170,
       "targets": [
         "Stage",
         "講座：関数の正体",

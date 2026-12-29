@@ -870,6 +870,22 @@ scenes:
         anchor: functions-cohesion__caution-1
         text: Moving scripts around or splitting the view only makes them easier to read. It doesn't necessarily change the order in which the code runs.
         waitFor: advance
+    - Pura.say:
+        styles:
+          - pura
+        anchor: functions-cohesion__lambda
+        text: For a short calculation used in only one place, you can also write it right where you use it, without a name. The figure doubles each of 1, 2 and 3. It uses "anonymous function" from the extension TurboWarp-Named-Functions. Scratch can't open a project that uses this extension.
+        figure:
+          asset: blocks_cohesion_lambda
+          alt: An "anonymous function x" block sits inside the "[1,2,3] map with" block. It returns the function argument x times 2.
+          caption: A function written in place, without a name (the result is [2,4,6])
+        waitFor: advance
+    - Moko.say:
+        styles:
+          - moko
+        anchor: functions-cohesion__lambda-name
+        text: When I open the sample from the references and click the map block, I get [2,4,6]. I'll keep using functions with names for calculations I use in several places, or when the name should tell the purpose.
+        waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles:
@@ -1895,6 +1911,12 @@ assets:
   figure_functions_inputs:
     kind: image
     file: lessons/figures/inputs.svg
+    delivery: embedded
+    loading: eager
+    retention: story
+  blocks_cohesion_lambda:
+    kind: image
+    file: lessons/figures/blocks/cohesion-lambda.svg
     delivery: embedded
     loading: eager
     retention: story
