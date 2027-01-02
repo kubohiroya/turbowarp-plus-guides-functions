@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MPL-2.0
-import {SpriteBuilder, block, named, times, equals, when} from '../../scripts/talk-sprite-builder.ts';
-import {starPractice} from '../../scripts/talk-star-practice.ts';
+import {SpriteBuilder, block, named, times, equals, when} from '@kubohiroya/turbowarp-plus-guides-template/src/talk-sprite-builder.mjs';
+import {starPractice} from '@kubohiroya/turbowarp-plus-guides-template/src/talk-star-practice.mjs';
 export function createPractice(unit: string, title: string) {
     if (!['inputs', 'effects', 'testing'].includes(unit)) return starPractice('functions', unit, title);
     const b = new SpriteBuilder('functions-' + unit, title);
