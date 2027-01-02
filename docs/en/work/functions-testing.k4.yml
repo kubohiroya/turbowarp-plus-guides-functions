@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: The price came to 360 once. I'm not sure I can say the calculation is right just from that. One lucky guess doesn't make me a fortune-teller.
+        text: The price came to 360 once. Can I say the calculation is right now? Or is that like calling myself a fortune-teller after one lucky guess?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So you want to check that it keeps the same promise when the count is zero or one?
+        text: Perhaps it is a little early. Shall we check that it keeps the same promise when the count is zero or one?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to decide the prices I expect for 0, 1 and 3 items first.
+        text: Aww... but now I'm curious. OK, I'll decide the prices for 0, 1 and 3 items first.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can prepare ordinary and boundary inputs, and compare the results with expected values you decided separately from the implementation.
+        text: Wonderful. Let us prepare ordinary and boundary inputs, and compare the results with expected values decided separately from the implementation.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I tested it! price(3,120) is 360. I hereby guarantee the entire universe!
+        text: I tested it! price(3,120) is 360. I hereby guarantee the entire universe! Snack time!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "One success can't guarantee everything. First, think about "
+          - "Please wait a little for the snack. One success cannot guarantee everything. First, let us think about "
           - span:
               text: the promise between input and result
               style: keyword
@@ -141,61 +141,61 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: Here, the count is a whole number of 0 or more, and the unit price is 0 or more too. The price is the two multiplied together.
+        text: Um, the count is a whole number of 0 or more, and the unit price is 0 or more too. The price is the two multiplied together. Is that the promise?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: From that promise, choose an ordinary case and boundary cases such as zero and one. Work out the expected result separately from the implementation.
+        text: Yes, that is a fine contract. From that promise, choose an ordinary case and boundary cases such as zero and one. Please work out the expected result separately from the implementation.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: If the count is negative, do I get paid instead?
+        text: If the count is negative, do I get paid instead? I wish.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: That depends on the spec. Decide whether to reject it, or say it isn't covered. It isn't always right to quietly correct it.
+        text: Unfortunately, that depends on the spec. Please decide whether to reject it, or say it is not covered. It is not always right to quietly correct it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: I can keep the input that caused a bug as a test. If the same bug comes back, I'll notice!
+        text: Let's keep the input that caused a bug as a test, too. If the same one comes back, I'll notice right away!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: Right. If you see the test fail first, and then pass after the fix, you know it can detect that bug.
+        text: That is a very good habit. If you see the test fail first, and then pass after the fix, you know it can detect that bug.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: The pure function in unit 4, "Side effects and state", got a green check. Does that mean the price has passed its test?
+        text: The pure function in unit 4, "Side effects and state", got a green check, right? So can the price skip its test?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-9
-        text: Even with the mark, the formula could be wrong. But with a pure function, you can test using just the arguments and the returned value, without resetting the score or the screen each time.
+        text: I am afraid it cannot. Even with the mark, the formula could be wrong. But with a pure function, you can test using just the arguments and the returned value, without resetting the score or the screen each time. It is so wonderfully light!
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-10
-        text: A test isn't a lucky charm. It's a promise and an observation, as a set. My comedy act gets tested every time too, and the audience is tough!
+        text: Pura, your eyes are shining... So a test isn't a lucky charm. It's a promise and an observation, as a set. Like tasting while you cook.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "How do I check it?" for myself. What do I use, and what should I check?
+        text: "\"How do I check it?\" OK, I'll try. What do I touch, and what do I look at?"
         waitFor: advance
     - goto: practice
   practice:
@@ -231,13 +231,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice code for this unit runs in the lesson sprite alone. Click the G or T script in the code area, and you can try it without running the key scripts of other projects.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: "With a unit price of 120, write down the expected values for counts 0, 1 and 3: 0, 120 and 360."
+        text: "With a unit price of 120, please write down the expected values for counts 0, 1 and 3: 0, 120 and 360."
         waitFor: advance
     - Moko.say:
         styles:
@@ -245,7 +245,7 @@ scenes:
         anchor: practice-1
         point:
           block: tkey
-        text: There are three green checks in T. I'll click the T script, and it logs the returned prices in order.
+        text: There are three green checks in T. I clicked the T script, and it logged the returned prices in order.
         figure:
           asset: blocks_testing_t
           alt: The T script. After emptying the price log, it works out the price for counts 0, 1 and 3, and runs "add price to price log" each time. The three add blocks are outlined in red.
@@ -256,7 +256,7 @@ scenes:
           - pura
         anchor: practice-2
         point: panel.variables
-        text: Look at "price log" under "Variables" at the left edge, and compare it with 0, 120 and 360 in order. "check result" only looks at the last price. Then go back to "Free layout".
+        text: Please look at "price log" under "Variables" at the left edge, and compare it with 0, 120 and 360 in order. Note that "check result" only looks at the last price. Then go back to "Free layout".
         figure:
           asset: blocks_testing_check
           alt: The T script. The last block, "if price = 360 then / else", is outlined in red. It only checks whether the last price is 360, and sets check result.
@@ -268,7 +268,7 @@ scenes:
         anchor: practice-3
         point:
           block: multiply
-        text: I'll take "unit price" out of the multiplication in the definition, and put it in the empty space on the right. Then I'll type 100 in the empty slot. The green checks are still there, but clicking T gives 0, 100, 300. Two are wrong!
+        text: Time for some mischief. I take "unit price" out of the multiplication in the definition, and put it in the empty space on the right. In the empty slot, I type 100. The green checks are still there, but clicking T gives 0, 100, 300. Two are wrong!
         figure:
           asset: result_testing_practice_3
           alt: One side of the multiplication in the definition is now 100, outlined in red. The price log is 0, 100, 300.
@@ -280,7 +280,7 @@ scenes:
         anchor: restore
         point:
           block: multiply
-        text: Drop "unit price" back onto the 100, and click T again. Check that the log goes back to 0, 120, 360, with the green checks still on.
+        text: That is a good experiment! Please drop "unit price" back onto the 100, and click T again. Check that the log goes back to 0, 120, 360, with the green checks still on.
         waitFor: advance
     - goto: more
   more:
@@ -316,28 +316,28 @@ scenes:
           - pura
         anchor: question
         text: |-
-          What do you want to check besides the usual example?
+          What would you like to check besides the usual example?
           A: Assume it worked, without looking inside
           B: Boundary cases, such as 0 and 1 items
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. Boundaries can reveal mistakes, such as a loop running the wrong number of times. Decide what to do about inputs that aren't covered too.
+        text: The answer is B. Boundaries can reveal mistakes, such as a loop running the wrong number of times. Please decide what to do about inputs that are not covered, too.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Whether to allow negative numbers or decimals is a separate matter for the spec. This time, the promise covers whole-number counts of 0 or more, and unit prices of 0 or more.
+        text: By the way, whether to allow negative numbers or decimals is a separate matter for the spec. This time, the promise covers whole-number counts of 0 or more, and unit prices of 0 or more.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: I'll also read what the checking code itself looks at. A match on the last case doesn't mean that every case passed.
+        text: I'll also read what the checking code looks at. Even if the last one matches, that doesn't mean they all passed.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -345,10 +345,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Decide the promise: inputs, results, and inputs that aren't covered.
-          Choose ordinary cases, boundaries, and cases that reproduce a bug.
-          Don't copy the expected values from the implementation.
+          I'll run it and check for myself.
+          Promise first: what goes in, what comes out, and what isn't allowed in.
+          Try an ordinary one, the borderline ones, and one that broke before.
+          Don't copy the code for the expected values. Decide them myself.
         waitFor: advance
 bubbleStyles:
   pura:

@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "個数と単価を変えても使える料金の計算を作りたい。おやつ代の計算にも使えそう。"
+        text: "個数と単価を変えても使える、料金の計算がほしい。おやつ代がいくらか、すぐ知りたいんだ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 欲しいのは画面に見せるセリフかな。それとも次の処理で使う数値かな？
+        text: "大事な計算ですね。欲しいのは画面に見せるセリフでしょうか、それとも次の処理で使う数値でしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: 次の処理で使える数値が欲しい。まず3個、単価120で360になるか調べたい。
+        text: "次の処理で使える数値！ まず3個、単価120で、360になるか見たい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 引数に渡す値と計算結果の受け渡しを区別し、具体的な料金で確かめられます。
+        text: "分かりました。引数に渡す値と、計算結果の受け渡しを区別しながら、具体的な料金で確かめていきましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 「料金を計算する」に、お金を入れたらジュースが出た！
+        text: "「料金を計算する」にお金を入れたら、ジュースが出ないかな？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "それは自動販売機。ここでは材料を"
+          - "それは自動販売機です。でも、少し似ていますよ。ここでは材料を"
           - span: {text: "引数", style: keyword}
           - "で渡して、計算結果を"
           - span: {text: "戻り値", style: keyword}
-          - "として受け取ろう。"
+          - "として受け取ります。"
         figure:
           asset: figure_functions_inputs
           alt: "一般の関数は3と120から360を計算し、戻り値として呼んだ側へ渡す。この練習の定義ブロックは360を変数「料金」に書き、呼んだ側がその変数を読む。"
@@ -82,57 +82,57 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: 「料金」のカッコにある個数と単価は、材料の置き場所？
+        text: "じゃあ「料金」のカッコにある個数と単価は、材料を入れるとこ？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: 定義に書く受け取り口が仮引数。呼ぶときに渡す3や120が実引数だよ。
+        text: "はい。正確には、定義に書く受け取り口が仮引数、呼ぶときに渡す3や120が実引数です。名前は似ていますが、役割が違うんです。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: 3個、1個120円なら360円！ 「360」って言えば、返したことになる？
+        text: "3個、1個120円なら360円！ スプライトに「360」って言わせたら、返したことになる？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: セリフは画面への表示。戻り値は、呼んだ側が次の計算などに使える結果。行き先が違うんだ。
+        text: "惜しいです。セリフは画面への表示です。戻り値は、呼んだ側が次の計算などに使える結果です。行き先が違うんですね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 戻った360を「割引後の料金」の計算に渡せる。仕事をつなげられるね！
+        text: "そっか。戻ってきた360を「割引後の料金」の計算に渡せば、仕事がつながる！ 割引、大好き。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 入力と出力をはっきりさせると、つなぎ方も、何を確かめるかも分かりやすい。
+        text: "よいつなげ方です。入力と出力をはっきりさせると、つなぎ方も、何を確かめるかも分かりやすくなります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: でもScratchの標準の定義ブロック、丸い値としては使えないよ？
+        text: "でもさ、Scratchの標準の定義ブロックって、丸い値としては使えなくない？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: そのとおり。標準の定義ブロックには戻り値の仕組みがない。値を返す一般の関数と同じだと思わないでね。
+        text: "よく気づきましたね、そのとおりです。標準の定義ブロックには戻り値の仕組みがありません。値を返す一般の関数と同じだと思わないでくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-10
-        text: 変数で結果を受け渡す方法はあるけど、誰がいつ書くか、約束が必要になるんだね。
+        text: "じゃあ変数に入れて渡す？ でも、みんなが勝手に書いたらぐちゃぐちゃだ。誰がいつ書くか、約束しなきゃ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-11
-        text: この練習では標準の定義ブロックから変数「料金」へ結果を書くよ。一般の関数の戻り値と、Scratchでの受け渡し方法を分けて確かめよう。
+        text: "まさにそうです。この練習では、標準の定義ブロックから変数「料金」へ結果を書きます。一般の関数の戻り値と、Scratchでの受け渡し方法を分けて確かめましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「引数と戻り値」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「引数と戻り値」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -146,12 +146,12 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: Gのかたまりにある「料金を計算する 3 120」と、右側の定義を見比べよう。
+        text: "Gのかたまりにある「料金を計算する 3 120」と、右側の定義を見比べてください。"
         figure:
           asset: blocks_inputs_pair
           alt: "上はGの台本で「料金を計算する 3 120」が赤い枠、下は「定義 料金を計算する 個数 単価」の帽子が赤い枠です。呼び出しの3と120が、定義の個数と単価に渡ります。"
@@ -160,7 +160,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: 定義では「個数 × 単価」を計算し、このスプライトの変数「料金」へ書いているね。
+        text: "定義の中で「個数 × 単価」を計算して、このスプライトの変数「料金」に書いてるね。"
         figure:
           asset: blocks_inputs_result
           alt: "「定義 料金を計算する 個数 単価」の台本。「料金を 個数×単価 にする」が赤い枠で囲まれています。"
@@ -170,13 +170,13 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: key}
-        text: Gのかたまりをクリックし、変数「料金」が360になることを確認しよう。最後の「言う」は、その変数を表示する別の処理だよ。
+        text: "はい。Gのかたまりをクリックし、変数「料金」が360になることを確認してください。最後の「言う」は、その変数を表示する別の処理ですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
         point: {block: call, input: count}
-        text: 最初の引数を1に変えて実行するね。料金が120になったら、0でも試して0になるか確かめよう。
+        text: "最初の引数を1にしてみるね。料金は120。0なら……0！ 何も買わなければタダだ。"
         figure:
           asset: result_inputs_practice_3
           alt: "呼び出しの一つ目の値が1に変わり、赤い枠で囲まれている。料金は120。"
@@ -194,35 +194,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          戻り値について正しい説明は？
+          戻り値について正しい説明は、どちらでしょうか？
           A：呼んだ側が使える結果
           B：画面に言ったセリフそのもの
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。戻り値は呼び出した側に渡る結果。表示するか、さらに計算するかは、受け取った側が決められるね。
+        text: "答えはAです。戻り値は呼び出した側に渡る結果です。表示するか、さらに計算するかは、受け取った側が決められます。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: Scratch標準の定義ブロックは値を返さない。この練習はローカル変数で結果を受け渡す例で、一般の戻り値付き関数とは区別する。
+        text: "大事なことなので、もう一度。Scratch標準の定義ブロックは値を返しません。この練習はローカル変数で結果を受け渡す例で、一般の戻り値付き関数とは区別してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 同じ変数を複数の処理が書くと結果が混ざる。書き手と読み手、呼び出す順番を決めよう。
+        text: "一つの変数にみんなで書いたら、結果がまざっちゃう。書く人、読む人、呼び出す順番を決めとこう。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          引数：仕事に必要な材料
-          戻り値：呼んだ側が使える結果
-          Scratch標準の定義ブロックは値を返さない
+          ぼくも動かして確かめるね。
+          引数：仕事にいる材料
+          戻り値：呼んだ側がもらって使える結果
+          Scratch標準の定義ブロックは、値を返してくれない
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

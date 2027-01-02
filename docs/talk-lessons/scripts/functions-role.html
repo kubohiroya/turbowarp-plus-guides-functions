@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#functions-role--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。名前は「星ならべ名人」でどうかな。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;星を五つ並べるコードに、名前を付けたい。あとで読むのが楽になるでしょ？ 「星ならべ名人」でどうかな。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#functions-role--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 変えたいのは星の見た目かな。それとも、星を並べる手順の読み方かな？
+<span class="ln" id="L43">43</span>        text: &quot;強そうな名前ですね。変えたいのは星の見た目でしょうか、それとも、星を並べる手順の読み方でしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#functions-role--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: 手順を読みやすくしたい。同じ並べ方を、別の個数でも呼びたいんだ。
+<span class="ln" id="L48">48</span>        text: &quot;手順のほう。あと、同じ並べ方を別の個数でも使いたい。何回も作るのはめんどくさい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,22 +58,22 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#functions-role--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。
+<span class="ln" id="L61">61</span>        text: &quot;それなら、関数の出番です。ここでは定義と呼び出しを区別し、名前が表す仕事をコードから確認します。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 関数って、算数のテストに出る怖いやつ？ 今日は欠席します！
+<span class="ln" id="L66">66</span>        text: &quot;関数？ 算数のテストに出る怖いやつ？ 今日は欠席します！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;出席して。プログラムでは、&quot;
+<span class="ln" id="L72">72</span>          - &quot;出席してください、怖くありませんから。プログラムでは、&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;ひとまとまりの仕事に名前&quot;, style: keyword}
 <span class="ln" id="L74">74</span>          - &quot;をつけて、&quot;
 <span class="ln" id="L75">75</span>          - span: {text: &quot;呼び出せる&quot;, style: keyword}
-<span class="ln" id="L76">76</span>          - &quot;ようにするんだ。&quot;
+<span class="ln" id="L76">76</span>          - &quot;ようにするんです。&quot;
 <span class="ln" id="L77">77</span>        figure:
 <span class="ln" id="L78">78</span>          asset: figure_functions_role
 <span class="ln" id="L79">79</span>          alt: &quot;関数の正体の説明図&quot;
@@ -82,53 +82,53 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-2">会話で読む</a><span class="ln" id="L82">82</span>    - Moko.say:
 <span class="ln" id="L83">83</span>        styles: [moko]
 <span class="ln" id="L84">84</span>        anchor: feature-2
-<span class="ln" id="L85">85</span>        text: じゃあ「なんかいい感じにする」関数！ これ一本で完成！
+<span class="ln" id="L85">85</span>        text: &quot;それだけ？ じゃあ「なんかいい感じにする」関数！ これ一本で完成！&quot;
 <span class="ln" id="L86">86</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-3">会話で読む</a><span class="ln" id="L87">87</span>    - Pura.say:
 <span class="ln" id="L88">88</span>        styles: [pura]
 <span class="ln" id="L89">89</span>        anchor: feature-3
-<span class="ln" id="L90">90</span>        text: 名前があいまいだと、頼む側が困るよ。「星を並べる」なら、何をするか想像できるね。
+<span class="ln" id="L90">90</span>        text: &quot;夢のようですが、名前があいまいだと頼む側が困ります。「星を並べる」なら、何をするか想像できますよね。&quot;
 <span class="ln" id="L91">91</span>        waitFor: advance
 </div><div class="action" id="feature-4"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-4">会話で読む</a><span class="ln" id="L92">92</span>    - Moko.say:
 <span class="ln" id="L93">93</span>        styles: [moko]
 <span class="ln" id="L94">94</span>        anchor: feature-4
-<span class="ln" id="L95">95</span>        text: 仕事を書くのが定義。使うのが呼び出し。レシピを書く人と、注文する人みたい！
+<span class="ln" id="L95">95</span>        text: &quot;あ、分かった。定義がレシピで、呼び出しが注文！ 作り方を知らなくても、名前を言えば出てくる。&quot;
 <span class="ln" id="L96">96</span>        waitFor: advance
 </div><div class="action" id="feature-5"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-5">会話で読む</a><span class="ln" id="L97">97</span>    - Pura.say:
 <span class="ln" id="L98">98</span>        styles: [pura]
 <span class="ln" id="L99">99</span>        anchor: feature-5
-<span class="ln" id="L100">100</span>        text: そう。呼ぶ場所では、細かい手順より「今、何をしたいか」が見える。これが抽象化の役目だよ。
+<span class="ln" id="L100">100</span>        text: &quot;すばらしいたとえです！ 呼ぶ場所では、細かい手順より「今、何をしたいか」が見えます。これが抽象化の役目で、計算機科学の根幹とも言える……あ、続きはまた今度。&quot;
 <span class="ln" id="L101">101</span>        waitFor: advance
 </div><div class="action" id="feature-6"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-6">会話で読む</a><span class="ln" id="L102">102</span>    - Moko.say:
 <span class="ln" id="L103">103</span>        styles: [moko]
 <span class="ln" id="L104">104</span>        anchor: feature-6
-<span class="ln" id="L105">105</span>        text: 一度しか使わない仕事は、関数にしちゃダメ？
+<span class="ln" id="L105">105</span>        text: &quot;一回しか使わない仕事は、関数にしなくていい？ しなくていいよね？&quot;
 <span class="ln" id="L106">106</span>        waitFor: advance
 </div><div class="action" id="feature-7"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-7">会話で読む</a><span class="ln" id="L107">107</span>    - Pura.say:
 <span class="ln" id="L108">108</span>        styles: [pura]
 <span class="ln" id="L109">109</span>        anchor: feature-7
-<span class="ln" id="L110">110</span>        text: 一度でも、名前が考えを整理し、手順を読みやすくするなら役に立つ。回数だけでは決めないよ。
+<span class="ln" id="L110">110</span>        text: &quot;一度でも、名前が考えを整理し、手順を読みやすくするなら役に立ちます。回数だけでは決めないでくださいね。&quot;
 <span class="ln" id="L111">111</span>        waitFor: advance
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-8">会話で読む</a><span class="ln" id="L112">112</span>    - Moko.say:
 <span class="ln" id="L113">113</span>        styles: [moko]
 <span class="ln" id="L114">114</span>        anchor: feature-8
-<span class="ln" id="L115">115</span>        text: Scratchなら「ブロック定義」だね。「星を並べる」で中の手順を隠せる！
+<span class="ln" id="L115">115</span>        text: &quot;Scratchだと「ブロック定義」か。「星を並べる」の中に、細かい手順をしまっちゃえるんだね。&quot;
 <span class="ln" id="L116">116</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-9">会話で読む</a><span class="ln" id="L117">117</span>    - Pura.say:
 <span class="ln" id="L118">118</span>        styles: [pura]
 <span class="ln" id="L119">119</span>        anchor: feature-9
-<span class="ln" id="L120">120</span>        text: うん。標準の定義ブロックは、動きなどを行う手続き。値を返す関数との違いも次で扱おう。
+<span class="ln" id="L120">120</span>        text: &quot;はい。念のため、標準の定義ブロックは、動きなどを行う手続きです。値を返す関数との違いは、次の単元で扱いましょう。&quot;
 <span class="ln" id="L121">121</span>        waitFor: advance
 </div><div class="action" id="feature-10"><a class="say" href="../../talk-lessons/index.html#functions-role--feature-10">会話で読む</a><span class="ln" id="L122">122</span>    - Moko.say:
 <span class="ln" id="L123">123</span>        styles: [moko]
 <span class="ln" id="L124">124</span>        anchor: feature-10
 <span class="ln" id="L125">125</span>        point: project.search
-<span class="ln" id="L126">126</span>        text: プラがエディタの外側まで出張した！ 検索欄から「星を並べる」を探してみよう。
+<span class="ln" id="L126">126</span>        text: &quot;わっ、プラがエディタの外側まで出張してる！ じゃあ、検索欄から「星を並べる」を探してみるね。&quot;
 <span class="ln" id="L127">127</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#functions-role--how">会話で読む</a><span class="ln" id="L128">128</span>    - Moko.say:
 <span class="ln" id="L129">129</span>        styles: [moko]
 <span class="ln" id="L130">130</span>        anchor: how
-<span class="ln" id="L131">131</span>        text: 「関数の正体」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L131">131</span>        text: &quot;「関数の正体」、ぼくも見てみたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L132">132</span>        waitFor: advance
 </div><span class="ln" id="L133">133</span>    - goto: practice
 <span class="ln" id="L134">134</span><span id="scene-practice"></span>  practice:
@@ -142,12 +142,12 @@
 <span class="ln" id="L142">142</span>        styles: [pura]
 <span class="ln" id="L143">143</span>        anchor: prepare
 <span class="ln" id="L144">144</span>        point: code.workspace
-<span class="ln" id="L145">145</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+<span class="ln" id="L145">145</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。&quot;
 <span class="ln" id="L146">146</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#functions-role--practice-0">会話で読む</a><span class="ln" id="L147">147</span>    - Pura.say:
 <span class="ln" id="L148">148</span>        styles: [pura]
 <span class="ln" id="L149">149</span>        anchor: practice-0
-<span class="ln" id="L150">150</span>        text: Gの帽子につながった「星を並べる 5 60」を探そう。ここが呼び出しだよ。
+<span class="ln" id="L150">150</span>        text: &quot;Gの帽子につながった「星を並べる 5 60」を探してください。ここが呼び出しです。&quot;
 <span class="ln" id="L151">151</span>        figure:
 <span class="ln" id="L152">152</span>          asset: blocks_role_call
 <span class="ln" id="L153">153</span>          alt: &quot;「gキーが押されたとき」の台本。もしの中にある「星を並べる 5 60」が赤い枠で囲まれています。&quot;
@@ -156,7 +156,7 @@
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#functions-role--practice-1">会話で読む</a><span class="ln" id="L156">156</span>    - Moko.say:
 <span class="ln" id="L157">157</span>        styles: [moko]
 <span class="ln" id="L158">158</span>        anchor: practice-1
-<span class="ln" id="L159">159</span>        text: 右側の「定義 星を並べる 個数 間隔」を探すね。ここには、受け取った個数だけ星を作る手順がある。
+<span class="ln" id="L159">159</span>        text: &quot;こっちは注文だね。レシピは……右側の「定義 星を並べる 個数 間隔」だ！ 受け取った個数だけ星を作ってる。&quot;
 <span class="ln" id="L160">160</span>        figure:
 <span class="ln" id="L161">161</span>          asset: blocks_role_definition
 <span class="ln" id="L162">162</span>          alt: &quot;「定義 星を並べる 個数 間隔」の台本。隠す、変数の初期化、位置の設定の後に、クローンを作って横へ動かす繰り返しがあります。定義の帽子と繰り返しが赤い枠で囲まれています。&quot;
@@ -166,13 +166,13 @@
 <span class="ln" id="L166">166</span>        styles: [pura]
 <span class="ln" id="L167">167</span>        anchor: practice-2
 <span class="ln" id="L168">168</span>        point: {block: key}
-<span class="ln" id="L169">169</span>        text: コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えよう。変数「表示した数」は5になる。
+<span class="ln" id="L169">169</span>        text: &quot;そのとおりです。コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えてください。変数「表示した数」は5になります。&quot;
 <span class="ln" id="L170">170</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#functions-role--practice-3">会話で読む</a><span class="ln" id="L171">171</span>    - Moko.say:
 <span class="ln" id="L172">172</span>        styles: [moko]
 <span class="ln" id="L173">173</span>        anchor: practice-3
 <span class="ln" id="L174">174</span>        point: {block: call, input: count}
-<span class="ln" id="L175">175</span>        text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
+<span class="ln" id="L175">175</span>        text: &quot;呼び出しの最初の5を3にして、同じかたまりをもう一回クリック。星が三つになった！ 定義は触ってないのに。&quot;
 <span class="ln" id="L176">176</span>        figure:
 <span class="ln" id="L177">177</span>          asset: result_role_practice_3
 <span class="ln" id="L178">178</span>          alt: &quot;呼び出しの一つ目の値が3に変わり、赤い枠で囲まれている。ステージには星が三つ並ぶ。&quot;
@@ -191,35 +191,35 @@
 <span class="ln" id="L191">191</span>        styles: [pura]
 <span class="ln" id="L192">192</span>        anchor: question
 <span class="ln" id="L193">193</span>        text: |-
-<span class="ln" id="L194">194</span>          呼ぶ場所が読みやすい名前は？
+<span class="ln" id="L194">194</span>          呼ぶ場所が読みやすい名前は、どちらでしょうか？
 <span class="ln" id="L195">195</span>          A：星を並べる
 <span class="ln" id="L196">196</span>          B：処理いろいろその2
-<span class="ln" id="L197">197</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L197">197</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L198">198</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-role--explanation">会話で読む</a><span class="ln" id="L199">199</span>    - Pura.say:
 <span class="ln" id="L200">200</span>        styles: [pura]
 <span class="ln" id="L201">201</span>        anchor: explanation
-<span class="ln" id="L202">202</span>        text: A。「星を並べる」は仕事の目的が伝わるね。名前は、あとで読む自分への説明にもなる。
+<span class="ln" id="L202">202</span>        text: &quot;答えはAです。「星を並べる」は仕事の目的が伝わります。名前は、あとで読む自分への説明にもなるんですよ。&quot;
 <span class="ln" id="L203">203</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-role--caution-0">会話で読む</a><span class="ln" id="L204">204</span>    - Pura.say:
 <span class="ln" id="L205">205</span>        styles: [pura]
 <span class="ln" id="L206">206</span>        anchor: caution-0
-<span class="ln" id="L207">207</span>        text: 個数と間隔は呼び出しから渡す材料。定義の名前だけを見て、内部の処理まで正しいと判断しないでね。
+<span class="ln" id="L207">207</span>        text: &quot;個数と間隔は、呼び出しから渡す材料です。念のため、定義の名前だけを見て、内部の処理まで正しいと判断しないでくださいね。&quot;
 <span class="ln" id="L208">208</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-role--caution-1">会話で読む</a><span class="ln" id="L209">209</span>    - Moko.say:
 <span class="ln" id="L210">210</span>        styles: [moko]
 <span class="ln" id="L211">211</span>        anchor: caution-1
-<span class="ln" id="L212">212</span>        text: 星は約1.8秒で消える。数えにくい場合は、選択したスプライトの「表示した数」も確認しよう。
+<span class="ln" id="L212">212</span>        text: &quot;星、約1.8秒で消えちゃうの？ 数えにくかったら、選択したスプライトの「表示した数」を見ればいいね。&quot;
 <span class="ln" id="L213">213</span>        waitFor: advance
 </div><span class="ln" id="L214">214</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-role--takeaway">会話で読む</a><span class="ln" id="L215">215</span>    - Moko.say:
 <span class="ln" id="L216">216</span>        styles: [moko]
 <span class="ln" id="L217">217</span>        anchor: takeaway
 <span class="ln" id="L218">218</span>        text: |-
-<span class="ln" id="L219">219</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L220">220</span>          名前は仕事の目的を表す
-<span class="ln" id="L221">221</span>          定義と呼び出しを区別する
-<span class="ln" id="L222">222</span>          再利用に加え、考えを整理するためにも使う
+<span class="ln" id="L219">219</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L220">220</span>          名前は、何のための仕事か分かるように
+<span class="ln" id="L221">221</span>          定義はレシピ、呼び出しは注文
+<span class="ln" id="L222">222</span>          再利用のほかに、頭の整理にも使える
 <span class="ln" id="L223">223</span>        waitFor: advance
 </div><span class="ln" id="L224">224</span>bubbleStyles:
 <span class="ln" id="L225">225</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

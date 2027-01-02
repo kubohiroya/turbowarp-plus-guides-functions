@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#functions-effects--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。お会計しただけなのに、テストの点が下がったみたいな気分。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;料金を計算しただけなのに、点数が変わった。なんで？ お会計しただけなのに、テストの点まで下がった気分だよ。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#functions-effects--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 計算結果の360は合っていて、点数がゼロになることが予想外なのかな？
+<span class="ln" id="L43">43</span>        text: &quot;それは驚きますね。計算結果の360は合っていて、点数がゼロになることが予想外だった、ということでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#functions-effects--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: うん。料金と無関係な変更を見つけて、影響を説明したい。
+<span class="ln" id="L48">48</span>        text: &quot;うん。料金と関係ないのに変えてるやつを見つけて、とっちめたい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,20 +58,20 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#functions-effects--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
+<span class="ln" id="L61">61</span>        text: &quot;おだやかにいきましょう。料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: 副作用って、関数を使うと眠くなるやつ？
+<span class="ln" id="L66">66</span>        text: &quot;副作用って、関数を使うと眠くなるやつ？ 教科書にもあるよね、それ。&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;薬じゃないよ。ここでは、値を返す以外に、&quot;
+<span class="ln" id="L72">72</span>          - &quot;お薬のほうではありません。ここでは、値を返す以外に、&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;外の状態へ影響&quot;, style: keyword}
-<span class="ln" id="L74">74</span>          - &quot;すること。表示、保存、変数の変更などだ。&quot;
+<span class="ln" id="L74">74</span>          - &quot;することです。表示、保存、変数の変更などですね。&quot;
 <span class="ln" id="L75">75</span>        figure:
 <span class="ln" id="L76">76</span>          asset: figure_functions_effects
 <span class="ln" id="L77">77</span>          alt: &quot;「料金を計算する」は3×120を計算して料金を360にするほか、点数も9から0に変えている。料金は頼んだ結果、点数は予想外の変更。&quot;
@@ -80,77 +80,77 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-2">会話で読む</a><span class="ln" id="L80">80</span>    - Moko.say:
 <span class="ln" id="L81">81</span>        styles: [moko]
 <span class="ln" id="L82">82</span>        anchor: feature-2
-<span class="ln" id="L83">83</span>        text: じゃあスプライトを動かすのも副作用？ 作品から全部消す？
+<span class="ln" id="L83">83</span>        text: &quot;じゃあスプライトを動かすのも副作用？ 作品から全部消すの？ めんどくさいなあ。&quot;
 <span class="ln" id="L84">84</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-3">会話で読む</a><span class="ln" id="L85">85</span>    - Pura.say:
 <span class="ln" id="L86">86</span>        styles: [pura]
 <span class="ln" id="L87">87</span>        anchor: feature-3
-<span class="ln" id="L88">88</span>        text: 必要な働きだよ。大切なのは、何が変わるか分かること。副作用そのものが悪いわけじゃない。
+<span class="ln" id="L88">88</span>        text: &quot;消さなくて大丈夫です、必要な働きですから。大切なのは、何が変わるか分かることです。副作用そのものが悪いわけではありません。&quot;
 <span class="ln" id="L89">89</span>        waitFor: advance
 </div><div class="action" id="feature-4"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-4">会話で読む</a><span class="ln" id="L90">90</span>    - Moko.say:
 <span class="ln" id="L91">91</span>        styles: [moko]
 <span class="ln" id="L92">92</span>        anchor: feature-4
-<span class="ln" id="L93">93</span>        text: 「料金を計算する」を呼んだら、点数がゼロになった。これはびっくり。
+<span class="ln" id="L93">93</span>        text: &quot;でも「料金を計算する」って呼んだだけで、点数がゼロだよ？ 名前に書いといてほしい。&quot;
 <span class="ln" id="L94">94</span>        waitFor: advance
 </div><div class="action" id="feature-5"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-5">会話で読む</a><span class="ln" id="L95">95</span>    - Pura.say:
 <span class="ln" id="L96">96</span>        styles: [pura]
 <span class="ln" id="L97">97</span>        anchor: feature-5
-<span class="ln" id="L98">98</span>        text: 名前から読めない変更は追いにくいね。計算と画面の更新を分けると、確かめる場所も絞れる。
+<span class="ln" id="L98">98</span>        text: &quot;ごもっともです。名前から読めない変更は追いにくいものです。計算と画面の更新を分けると、確かめる場所も絞れます。&quot;
 <span class="ln" id="L99">99</span>        waitFor: advance
 </div><div class="action" id="feature-6"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-6">会話で読む</a><span class="ln" id="L100">100</span>    - Moko.say:
 <span class="ln" id="L101">101</span>        styles: [moko]
 <span class="ln" id="L102">102</span>        anchor: feature-6
-<span class="ln" id="L103">103</span>        text: 世界中の変数をこっそり読む関数は、材料がカッコに見えないね。
+<span class="ln" id="L103">103</span>        text: &quot;あちこちの変数をこっそり読む関数も、カッコを見ただけじゃ材料が分かんないよね。隠し味？&quot;
 <span class="ln" id="L104">104</span>        waitFor: advance
 </div><div class="action" id="feature-7"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-7">会話で読む</a><span class="ln" id="L105">105</span>    - Pura.say:
 <span class="ln" id="L106">106</span>        styles: [pura]
 <span class="ln" id="L107">107</span>        anchor: feature-7
-<span class="ln" id="L108">108</span>        text: 隠れた依存だね。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなる。
+<span class="ln" id="L108">108</span>        text: &quot;隠し味ならぬ、隠れた依存です。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなりますよ。&quot;
 <span class="ln" id="L109">109</span>        waitFor: advance
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-8">会話で読む</a><span class="ln" id="L110">110</span>    - Moko.say:
 <span class="ln" id="L111">111</span>        styles: [moko]
 <span class="ln" id="L112">112</span>        anchor: feature-8
-<span class="ln" id="L113">113</span>        text: 同じ引数なら、どの関数も同じ結果になるんでしょ？
+<span class="ln" id="L113">113</span>        text: &quot;同じ引数なら、どの関数も同じ結果になるんでしょ？&quot;
 <span class="ln" id="L114">114</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-9">会話で読む</a><span class="ln" id="L115">115</span>    - Pura.say:
 <span class="ln" id="L116">116</span>        styles: [pura]
 <span class="ln" id="L117">117</span>        anchor: feature-9
-<span class="ln" id="L118">118</span>        text: 乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあるよ。
+<span class="ln" id="L118">118</span>        text: &quot;そうとも限らないんです。乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあります。&quot;
 <span class="ln" id="L119">119</span>        waitFor: advance
 </div><div class="action" id="feature-10"><a class="say" href="../../talk-lessons/index.html#functions-effects--feature-10">会話で読む</a><span class="ln" id="L120">120</span>    - Moko.say:
 <span class="ln" id="L121">121</span>        styles: [moko]
 <span class="ln" id="L122">122</span>        anchor: feature-10
-<span class="ln" id="L123">123</span>        text: 計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！
+<span class="ln" id="L123">123</span>        text: &quot;じゃあ、計算する係と、スプライトを動かす係を分けよう。いるときだけつなげばいい！&quot;
 <span class="ln" id="L124">124</span>        waitFor: advance
 </div><div class="action" id="pure"><a class="say" href="../../talk-lessons/index.html#functions-effects--pure">会話で読む</a><span class="ln" id="L125">125</span>    - Pura.say:
 <span class="ln" id="L126">126</span>        styles: [pura]
 <span class="ln" id="L127">127</span>        anchor: pure
-<span class="ln" id="L128">128</span>        text: 同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼ぶよ。
+<span class="ln" id="L128">128</span>        text: &quot;すばらしい発想です！ 同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼びます。数学の関数そのもので、実に美しい……。&quot;
 <span class="ln" id="L129">129</span>        waitFor: advance
 </div><div class="action" id="pure-example"><a class="say" href="../../talk-lessons/index.html#functions-effects--pure-example">会話で読む</a><span class="ln" id="L130">130</span>    - Moko.say:
 <span class="ln" id="L131">131</span>        styles: [moko]
 <span class="ln" id="L132">132</span>        anchor: pure-example
-<span class="ln" id="L133">133</span>        text: 個数と単価だけで料金を計算して返すんだね。料金を画面に出すのは、呼び出した側の仕事！
+<span class="ln" id="L133">133</span>        text: &quot;数学の話はそこまで！ 個数と単価だけで料金を計算して返すんだね。画面に出すのは、呼び出した側の仕事。&quot;
 <span class="ln" id="L134">134</span>        waitFor: advance
 </div><div class="action" id="pure-mark"><a class="say" href="../../talk-lessons/index.html#functions-effects--pure-mark">会話で読む</a><span class="ln" id="L135">135</span>    - Pura.say:
 <span class="ln" id="L136">136</span>        styles: [pura]
 <span class="ln" id="L137">137</span>        anchor: pure-mark
-<span class="ln" id="L138">138</span>        text: Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付くよ。引数に数を直接入れた呼び出しにも付くんだ。
+<span class="ln" id="L138">138</span>        text: &quot;はい、失礼しました。Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付きます。引数に数を直接入れた呼び出しにも付きますよ。&quot;
 <span class="ln" id="L139">139</span>        waitFor: advance
 </div><div class="action" id="pure-question"><a class="say" href="../../talk-lessons/index.html#functions-effects--pure-question">会話で読む</a><span class="ln" id="L140">140</span>    - Moko.say:
 <span class="ln" id="L141">141</span>        styles: [moko]
 <span class="ln" id="L142">142</span>        anchor: pure-question
-<span class="ln" id="L143">143</span>        text: じゃあ、チェックが付かない関数は、直さないといけないの？
+<span class="ln" id="L143">143</span>        text: &quot;えっ、チェックが付かない関数は、全部直さなきゃダメ？&quot;
 <span class="ln" id="L144">144</span>        waitFor: advance
 </div><div class="action" id="pure-limit"><a class="say" href="../../talk-lessons/index.html#functions-effects--pure-limit">会話で読む</a><span class="ln" id="L145">145</span>    - Pura.say:
 <span class="ln" id="L146">146</span>        styles: [pura]
 <span class="ln" id="L147">147</span>        anchor: pure-limit
-<span class="ln" id="L148">148</span>        text: 印がなくても間違いとは限らないよ。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんだ。
+<span class="ln" id="L148">148</span>        text: &quot;ご安心ください。印がなくても間違いとは限りません。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんです。&quot;
 <span class="ln" id="L149">149</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#functions-effects--how">会話で読む</a><span class="ln" id="L150">150</span>    - Moko.say:
 <span class="ln" id="L151">151</span>        styles: [moko]
 <span class="ln" id="L152">152</span>        anchor: how
-<span class="ln" id="L153">153</span>        text: 「副作用と状態」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L153">153</span>        text: &quot;よかった。「副作用と状態」、ぼくもやってみる。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L154">154</span>        waitFor: advance
 </div><span class="ln" id="L155">155</span>    - goto: practice
 <span class="ln" id="L156">156</span><span id="scene-practice"></span>  practice:
@@ -164,13 +164,13 @@
 <span class="ln" id="L164">164</span>        styles: [pura]
 <span class="ln" id="L165">165</span>        anchor: prepare
 <span class="ln" id="L166">166</span>        point: code.workspace
-<span class="ln" id="L167">167</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+<span class="ln" id="L167">167</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。&quot;
 <span class="ln" id="L168">168</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#functions-effects--practice-0">会話で読む</a><span class="ln" id="L169">169</span>    - Pura.say:
 <span class="ln" id="L170">170</span>        styles: [pura]
 <span class="ln" id="L171">171</span>        anchor: practice-0
 <span class="ln" id="L172">172</span>        point: {block: key}
-<span class="ln" id="L173">173</span>        text: Gのかたまりをクリックしよう。最初に点数を9にしてから、3個分の料金を計算するよ。
+<span class="ln" id="L173">173</span>        text: &quot;Gのかたまりをクリックしてください。最初に点数を9にしてから、3個分の料金を計算します。&quot;
 <span class="ln" id="L174">174</span>        figure:
 <span class="ln" id="L175">175</span>          asset: blocks_effects_g
 <span class="ln" id="L176">176</span>          alt: &quot;Gの台本。最初の「点数を9にする」と、その次の「料金を計算する 3 120」が赤い枠で囲まれています。&quot;
@@ -180,13 +180,13 @@
 <span class="ln" id="L180">180</span>        styles: [pura]
 <span class="ln" id="L181">181</span>        anchor: read-values
 <span class="ln" id="L182">182</span>        point: panel.variables
-<span class="ln" id="L183">183</span>        text: 左端の「変数」を開いて、「料金」と「点数」の値を見てね。確認したら「自由配置」に戻ろう。
+<span class="ln" id="L183">183</span>        text: &quot;左端の「変数」を開いて、「料金」と「点数」の値を見てください。確認したら「自由配置」に戻りましょう。&quot;
 <span class="ln" id="L184">184</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#functions-effects--practice-1">会話で読む</a><span class="ln" id="L185">185</span>    - Moko.say:
 <span class="ln" id="L186">186</span>        styles: [moko]
 <span class="ln" id="L187">187</span>        anchor: practice-1
 <span class="ln" id="L188">188</span>        point: {block: reset}
-<span class="ln" id="L189">189</span>        text: 料金は360、点数は0だ。右の定義を見ると、掛け算の結果を返す前に「点数を0にする」がある。定義にもGの呼び出しにも、まだチェックがないね。
+<span class="ln" id="L189">189</span>        text: &quot;料金は360、点数は0。あっ、右の定義に「点数を0にする」がある！ 掛け算の結果を返す前に、こっそりやってる。定義にもGの呼び出しにも、チェックはまだないね。&quot;
 <span class="ln" id="L190">190</span>        figure:
 <span class="ln" id="L191">191</span>          asset: blocks_effects_side
 <span class="ln" id="L192">192</span>          alt: &quot;「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。&quot;
@@ -196,7 +196,7 @@
 <span class="ln" id="L196">196</span>        styles: [pura]
 <span class="ln" id="L197">197</span>        anchor: practice-2
 <span class="ln" id="L198">198</span>        point: {block: reset}
-<span class="ln" id="L199">199</span>        text: 「点数を0にする」を下のブロックごと右へ動かそう。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直してね。
+<span class="ln" id="L199">199</span>        text: &quot;よく見つけました。「点数を0にする」を、下のブロックごと右へ動かしてください。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直しましょう。&quot;
 <span class="ln" id="L200">200</span>        figure:
 <span class="ln" id="L201">201</span>          asset: blocks_effects_side
 <span class="ln" id="L202">202</span>          alt: &quot;「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。&quot;
@@ -206,24 +206,24 @@
 <span class="ln" id="L206">206</span>        styles: [pura]
 <span class="ln" id="L207">207</span>        anchor: check-def
 <span class="ln" id="L208">208</span>        point: {block: def}
-<span class="ln" id="L209">209</span>        text: 「個数 × 単価」を返すブロックが定義につながっているかな？ 定義の帽子に緑のチェックが付くよ。
+<span class="ln" id="L209">209</span>        text: &quot;「個数 × 単価」を返すブロックは、定義につながっていますか？ つながると、定義の帽子に緑のチェックが付きます。&quot;
 <span class="ln" id="L210">210</span>        waitFor: advance
 </div><div class="action" id="check-call"><a class="say" href="../../talk-lessons/index.html#functions-effects--check-call">会話で読む</a><span class="ln" id="L211">211</span>    - Moko.say:
 <span class="ln" id="L212">212</span>        styles: [moko]
 <span class="ln" id="L213">213</span>        anchor: check-call
 <span class="ln" id="L214">214</span>        point: {block: call}
-<span class="ln" id="L215">215</span>        text: Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうだね。
+<span class="ln" id="L215">215</span>        text: &quot;Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうなんだね。&quot;
 <span class="ln" id="L216">216</span>        waitFor: advance
 </div><div class="action" id="rerun"><a class="say" href="../../talk-lessons/index.html#functions-effects--rerun">会話で読む</a><span class="ln" id="L217">217</span>    - Pura.say:
 <span class="ln" id="L218">218</span>        styles: [pura]
 <span class="ln" id="L219">219</span>        anchor: rerun
 <span class="ln" id="L220">220</span>        point: {block: key}
-<span class="ln" id="L221">221</span>        text: もう一度Gをクリックしよう。さっきと同じ方法で、料金と点数の両方を確かめてね。
+<span class="ln" id="L221">221</span>        text: &quot;はい、よく覚えていましたね。もう一度Gをクリックし、さっきと同じ方法で、料金と点数の両方を確かめてください。&quot;
 <span class="ln" id="L222">222</span>        waitFor: advance
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#functions-effects--practice-3">会話で読む</a><span class="ln" id="L223">223</span>    - Moko.say:
 <span class="ln" id="L224">224</span>        styles: [moko]
 <span class="ln" id="L225">225</span>        anchor: practice-3
-<span class="ln" id="L226">226</span>        text: 定義とGの呼び出しに緑のチェックが付いて、料金は360、点数は9のまま。計算だけを取り出せたね！
+<span class="ln" id="L226">226</span>        text: &quot;定義とGの呼び出しに緑のチェック。料金は360、点数は9のまま！ 計算だけ、きれいに取り出せた。卵の黄身みたいに。&quot;
 <span class="ln" id="L227">227</span>        figure:
 <span class="ln" id="L228">228</span>          asset: result_effects_practice_3
 <span class="ln" id="L229">229</span>          alt: &quot;定義には個数×単価を返すブロックだけが残り、定義とGの呼び出しに緑のチェックが付く。料金は360、点数は9。&quot;
@@ -241,39 +241,39 @@
 <span class="ln" id="L241">241</span>        styles: [pura]
 <span class="ln" id="L242">242</span>        anchor: question
 <span class="ln" id="L243">243</span>        text: |-
-<span class="ln" id="L244">244</span>          変化の原因を追いやすい設計は？
+<span class="ln" id="L244">244</span>          変化の原因を追いやすい設計は、どちらでしょうか？
 <span class="ln" id="L245">245</span>          A：計算と表示を分けてつなぐ
 <span class="ln" id="L246">246</span>          B：計算中に無関係な変数も変える
-<span class="ln" id="L247">247</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L247">247</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L248">248</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-effects--explanation">会話で読む</a><span class="ln" id="L249">249</span>    - Pura.say:
 <span class="ln" id="L250">250</span>        styles: [pura]
 <span class="ln" id="L251">251</span>        anchor: explanation
-<span class="ln" id="L252">252</span>        text: A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。
+<span class="ln" id="L252">252</span>        text: &quot;答えはAです。計算の入力と結果、表示の変更を別々に見られます。共有状態を変える場合も、約束を明示しましょう。&quot;
 <span class="ln" id="L253">253</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-effects--caution-0">会話で読む</a><span class="ln" id="L254">254</span>    - Pura.say:
 <span class="ln" id="L255">255</span>        styles: [pura]
 <span class="ln" id="L256">256</span>        anchor: caution-0
-<span class="ln" id="L257">257</span>        text: 自分の作品でも、計算や判定をできるだけ純粋関数に切り出そう。必要な値は引数で渡して、表示や保存は呼び出し側に任せるんだ。
+<span class="ln" id="L257">257</span>        text: &quot;ご自分の作品でも、計算や判定をできるだけ純粋関数に切り出してみてください。必要な値は引数で渡して、表示や保存は呼び出し側に任せます。&quot;
 <span class="ln" id="L258">258</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-effects--caution-1">会話で読む</a><span class="ln" id="L259">259</span>    - Moko.say:
 <span class="ln" id="L260">260</span>        styles: [moko]
 <span class="ln" id="L261">261</span>        anchor: caution-1
-<span class="ln" id="L262">262</span>        text: ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返す関数にしよう。点数を書き換えるのは呼び出し側だね。
+<span class="ln" id="L262">262</span>        text: &quot;ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返してもらう。点数を書き換えるのは、呼び出し側。だよね？&quot;
 <span class="ln" id="L263">263</span>        waitFor: advance
 </div><div class="action" id="test-link"><a class="say" href="../../talk-lessons/index.html#functions-effects--test-link">会話で読む</a><span class="ln" id="L264">264</span>    - Pura.say:
 <span class="ln" id="L265">265</span>        styles: [pura]
 <span class="ln" id="L266">266</span>        anchor: test-link
-<span class="ln" id="L267">267</span>        text: それならゲームを進めなくても、9と3を渡して12が返るか試せるね。第5単元「どう確かめる？」では、料金の純粋関数をテストしよう。
+<span class="ln" id="L267">267</span>        text: &quot;そのとおりです。それならゲームを進めなくても、9と3を渡して12が返るか試せます。第5単元「どう確かめる？」では、料金の純粋関数をテストしましょう。&quot;
 <span class="ln" id="L268">268</span>        waitFor: advance
 </div><span class="ln" id="L269">269</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-effects--takeaway">会話で読む</a><span class="ln" id="L270">270</span>    - Moko.say:
 <span class="ln" id="L271">271</span>        styles: [moko]
 <span class="ln" id="L272">272</span>        anchor: takeaway
 <span class="ln" id="L273">273</span>        text: |-
-<span class="ln" id="L274">274</span>          必要な値は引数で渡す。
-<span class="ln" id="L275">275</span>          計算した値を返し、表示や保存は外で。
-<span class="ln" id="L276">276</span>          緑のチェックを見つけたら、次はテスト！
+<span class="ln" id="L274">274</span>          いる材料は、引数で渡す。
+<span class="ln" id="L275">275</span>          計算した値を返して、見せたりしまったりは外で。
+<span class="ln" id="L276">276</span>          緑のチェックを見つけたら、次はテスト！ ……え、テスト？
 <span class="ln" id="L277">277</span>        waitFor: advance
 </div><span class="ln" id="L278">278</span>bubbleStyles:
 <span class="ln" id="L279">279</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

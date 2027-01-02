@@ -84,5 +84,5 @@ strings:
     en: In the Plus Editor, the caller can put the value a function returns into "price". A green check marks a pure function. To see whether the calculation is right, compare the log from T with the expected values 0, 120 and 360.
 lines:
   prepare:
-    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
-    en: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+    ja: 講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。
+    en: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice code for this unit runs in the lesson sprite alone. Click the G or T script in the code area, and you can try it without running the key scripts of other projects.

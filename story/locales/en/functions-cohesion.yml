@@ -15,26 +15,26 @@ strings:
     en: "Feature guide: Write a function in place, without a name"
 lines:
   want:
-    ja: 長いコードを分けたいけれど、一ブロックずつ定義にすると読みにくくなった。細かく切りすぎて、パズルのピースみたいになっちゃった。
-    en: I want to split up some long code, but when I made every single block its own definition, it got harder to read. I cut it so small that it turned into puzzle pieces.
+    ja: 長いコードを分けようと思って、一ブロックずつ定義にしたら、よけい読みにくくなった。ケーキを切りすぎて、粉々にしちゃった感じ。
+    en: I wanted to split up some long code, so I made every single block its own definition, and it got harder to read. It's like cutting a cake so many times that only crumbs are left.
   clarify:
-    ja: 短くすること自体より、何をする仕事かを読み取れるようにしたいのかな？
-    en: So rather than making it short, you want people to be able to read what job it does?
+    ja: それは大変でしたね。短くすること自体より、何をする仕事かを読み取れるようにしたい、ということでしょうか？
+    en: That must have been hard work. So rather than making it short, you want people to be able to read what job it does?
   answer:
-    ja: そう。星を並べる仕事の中で、一緒に変える部分を探したい。
-    en: Yes. In the job of lining up stars, I want to find the parts that change together.
+    ja: そう。星を並べる仕事の中で、一緒に変えるとこはどこ？
+    en: Yeah. In the job of lining up stars, which parts change together?
   capability:
-    ja: 呼び出しと定義を読み比べ、一緒に理解・変更する手順のまとまりを考えられます。
-    en: You can compare the calls with the definitions, and think about which steps belong together to understand and change.
+    ja: よい問いです。呼び出しと定義を読み比べながら、一緒に理解・変更する手順のまとまりを考えましょう。
+    en: That is a good question. Let us compare the calls with the definitions, and think about which steps belong together to understand and change.
   feature-0:
-    ja: 短い関数が良いらしいから、全ブロックを一個ずつ定義にしたよ！
-    en: I heard short functions are good, so I gave every block its own definition!
+    ja: 短い関数が良いって聞いたから、全ブロックを一個ずつ定義にしたのに！
+    en: But I heard short functions are good! That's why I gave every block its own definition!
   feature-1:
-    ja: 細切れすぎると、全体を読むために行ったり来たり。長さだけでは良さを決められない。
+    ja: お気持ちは分かります。でも細切れすぎると、全体を読むために行ったり来たりします。長さだけでは良さを決められないんです。
     en:
-      - "If the pieces are too small, you go back and forth just to read the whole thing. "
+      - "I understand how you feel. But if the pieces are too small, you go back and forth just to read the whole thing. "
       - span:
-          text: Length alone doesn't make a function good
+          text: Length alone does not make a function good
           style: keyword
       - .
     figure:
@@ -45,35 +45,35 @@ lines:
         ja: どう分ける？
         en: How should I split it?
   feature-2:
-    ja: じゃあ、ゲームを作る処理も、セーブも、音楽も「全部やる」にまとめる！
-    en: Then I'll put making the game, saving and music all together in "do everything"!
+    ja: じゃあ、ゲームを作る処理も、セーブも、音楽も「全部やる」にまとめる！ 楽ちん！
+    en: Then I'll put making the game, saving and music all together in "do everything"! Easy!
   feature-3:
-    ja: 両極端！ 一緒に理解し、一緒に変えたい仕事のまとまりを考えよう。これを凝集度というよ。
-    en: From one extreme to the other! Look for a group of steps that you want to understand together and change together. That's called cohesion.
+    ja: 両極端ですね！ 一緒に理解し、一緒に変えたい仕事のまとまりを考えましょう。これを凝集度といいます。凝集度には七つの段階があって……はい、今日は名前だけで。
+    en: From one extreme to the other! Please look for a group of steps that you want to understand together and change together. That is called cohesion. There are seven levels of cohesion, and... yes, just the name for today.
   feature-4:
-    ja: 「星を並べる」は、並べ方の話。「音量を変える」は、音の話。変更の理由が違うね。
-    en: '"line up stars" is about how things are arranged. "change the volume" is about sound. They change for different reasons.'
+    ja: 「星を並べる」は並べ方の話で、「音量を変える」は音の話。変えたくなる理由が違うんだ。
+    en: "\"line up stars\" is about how things are arranged. \"change the volume\" is about sound. You'd change them for different reasons."
   feature-5:
-    ja: そう。呼ぶ側では並べる意図を示し、中では位置を計算して描く。必要ならその手順も分けよう。
-    en: Right. The caller shows that we want to line up stars, and inside we work out the positions and draw. Split those steps up too if you need to.
+    ja: そのとおりです。呼ぶ側では並べる意図を示し、中では位置を計算して描きます。必要ならその手順も分けましょう。
+    en: That is right. The caller shows that we want to line up stars, and inside we work out the positions and draw. Split those steps up too if you need to.
   feature-6:
-    ja: 引数が十個になったら、全部カッコに詰めればいい？
-    en: If I end up with ten arguments, do I just cram them all into the brackets?
+    ja: 引数が十個になったら、全部カッコに詰めればいい？ お弁当箱みたいに、ぎゅうぎゅうに。
+    en: If I end up with ten arguments, do I just cram them all into the brackets? Like an overstuffed lunch box?
   feature-7:
-    ja: 必要な材料か見直す合図だね。ただし「何個以内なら正解」という万能な数字はないよ。
-    en: That's a sign to check whether they're all needed. But there's no magic number that is always right.
+    ja: それは、必要な材料かを見直す合図ですね。ただし「何個以内なら正解」という万能な数字はありませんよ。
+    en: That is a sign to check whether they are all needed. But there is no magic number that is always right.
   feature-8:
-    ja: 個数と間隔なら、並べ方を試せる。練習ブロックの呼び出しが読める！
-    en: With count and spacing, I can try different line-ups. I can read the call in the practice blocks!
+    ja: 個数と間隔なら、並べ方を試せるね。練習ブロックの呼び出し、ぼくにも読める！
+    en: With count and spacing, I can try different line-ups. Even I can read the call in the practice blocks!
   feature-9:
-    ja: 講座用スプライトの呼び出しにある個数か間隔を一つ変えてみよう。会話を先へ進める操作は操作結果の正誤を判定しないよ。
-    en: Change either the count or the spacing in the call in the lesson sprite. Moving the conversation forward doesn't check whether your result is right.
+    ja: すばらしいです。講座用スプライトの呼び出しにある、個数か間隔を一つ変えてみてください。念のため、会話を先へ進めても、操作結果の正誤は判定されませんよ。
+    en: Wonderful. Please change either the count or the spacing in the call in the lesson sprite. Remember, moving the conversation forward does not check whether your result is right.
   how:
-    ja: 「どう分ける？」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "How should I split it?" for myself. What do I use, and what should I check?
+    ja: 「どう分ける？」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "How should I split it?", too. What do I touch, and what do I look at?
   practice-0:
-    ja: Gの呼び出しと「星を並べる」の定義を見比べよう。定義には、初期位置、繰り返し、間隔の移動がある。
-    en: Compare the G call with the definition of "line up stars". The definition has a starting position, a loop and the move by the spacing.
+    ja: Gの呼び出しと「星を並べる」の定義を見比べましょう。定義には、初期位置、繰り返し、間隔の移動があります。
+    en: Let us compare the G call with the definition of "line up stars". The definition has a starting position, a loop and the move by the spacing.
     figure:
       alt:
         ja: 上はGの台本で「星を並べる 5 60」が赤い枠。下は定義の台本で、初期位置へ行くブロックと、クローンを作って間隔だけ動く繰り返しが赤い枠です。
@@ -82,8 +82,8 @@ lines:
         ja: 呼び出しと並べ方の手順（赤い枠：呼び出し・初期位置・繰り返し）
         en: The call and the steps that line up the stars (call, starting position and loop outlined in red)
   practice-1:
-    ja: 個数5・間隔60で実行し、五つの星が横に並ぶことを確かめるね。
-    en: I'll run it with count 5 and spacing 60, and check that five stars line up side by side.
+    ja: 個数5・間隔60で動かすよ。……五つの星が横に並んだ！ おだんごみたい。
+    en: I run it with count 5 and spacing 60. ...Five stars, side by side! Like dumplings on a stick.
     figure:
       alt:
         ja: ステージに、五つの星が同じ間隔で横に並ぶ。
@@ -92,8 +92,8 @@ lines:
         ja: 個数5・間隔60で並んだ星
         en: Stars lined up with count 5 and spacing 60
   practice-2:
-    ja: 呼び出しの間隔だけ60から40へ変更して実行しよう。個数は同じで、星の間が狭くなる。
-    en: Change only the spacing in the call, from 60 to 40, and run it. The count is the same, and the stars are closer together.
+    ja: 呼び出しの間隔だけ60から40へ変更して実行してください。個数は同じで、星の間が狭くなります。
+    en: Please change only the spacing in the call, from 60 to 40, and run it. The count is the same, and the stars are closer together.
     figure:
       alt:
         ja: 呼び出しの二つ目の値が40に変わり、赤い枠で囲まれている。ステージの五つの星は、間が狭くなっている。
@@ -102,31 +102,31 @@ lines:
         ja: 間隔を40に変えた後：数は同じで、間が狭い
         en: "After changing the spacing to 40: same count, smaller gaps"
   practice-3:
-    ja: 元の60へ戻し、どの手順が「並べ方」の仕事に含まれるかを説明してみるね。必要なら定義と呼び出しを分割画面に並べよう。
-    en: I'll set it back to 60, and explain which steps belong to the job of lining things up. If I need to, I'll put the definition and the call side by side in a split view.
+    ja: 元の60に戻したよ。「並べ方」の仕事に入るのは……最初の場所と、繰り返しと、間隔の移動かな。見にくかったら、定義と呼び出しを分割画面に並べる。
+    en: I set it back to 60. The job of lining things up is... the starting position, the loop and the move by the spacing, I think. If it's hard to see, I put the definition and the call side by side in a split view.
   question:
     ja: |-
-      分け方を考えるよい手がかりは？
+      分け方を考えるよい手がかりは、どちらでしょうか？
       A：必ず1ブロックずつにする
       B：目的と、一緒に変わる手順
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
-      What's a good clue for deciding how to split a job?
+      What is a good clue for deciding how to split a job?
       A: Always make one definition per block
       B: The purpose, and the steps that change together
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: B。目的が一つに説明でき、一緒に変える手順がまとまると読みやすい。分けた後も全体の流れを読もう。
-    en: B. It's easier to read when you can explain one purpose, and the steps that change together are in one place. After splitting, read the whole flow again.
+    ja: 答えはBです。目的が一つに説明でき、一緒に変える手順がまとまると読みやすくなります。分けた後も、全体の流れを読んでくださいね。
+    en: The answer is B. It is easier to read when you can explain one purpose, and the steps that change together are in one place. After splitting, please read the whole flow again.
   caution-0:
-    ja: ブロック数だけを目安に分割しない。引数・変更する状態・呼び出す順番も確認する。
-    en: Don't split just by counting blocks. Check the arguments, the state it changes and the order of the calls too.
+    ja: ブロック数だけを目安に分割しないでください。引数・変更する状態・呼び出す順番も確認しましょう。
+    en: Please do not split just by counting blocks. Check the arguments, the state it changes and the order of the calls too.
   caution-1:
-    ja: 再配置や分割表示は読み方の整理で、コードを実行する順番を変更する操作とは限らない。
-    en: Moving scripts around or splitting the view only makes them easier to read. It doesn't necessarily change the order in which the code runs.
+    ja: ブロックを並べ直したり画面を分けたりしても、読みやすくなるだけで、動く順番が変わるとは限らないんだね。
+    en: Moving scripts around or splitting the view just makes them easier to read. It doesn't necessarily change the order they run in.
   lambda:
-    ja: 一か所でしか使わない短い計算なら、名前を付けず、使う場所にそのまま書く方法もある。図は、1・2・3をそれぞれ2倍にする例だよ。機能拡張「TurboWarp-Named-Functions」の「無名関数」を使っていて、この機能拡張を使った作品はScratchでは開けない。
-    en: For a short calculation used in only one place, you can also write it right where you use it, without a name. The figure doubles each of 1, 2 and 3. It uses "anonymous function" from the extension TurboWarp-Named-Functions. Scratch can't open a project that uses this extension.
+    ja: 一か所でしか使わない短い計算なら、名前を付けず、使う場所にそのまま書く方法もあります。図は、1・2・3をそれぞれ2倍にする例です。機能拡張「TurboWarp-Named-Functions」の「無名関数」を使っています。この機能拡張を使った作品はScratchでは開けないので、ご注意ください。
+    en: For a short calculation used in only one place, you can also write it right where you use it, without a name. The figure doubles each of 1, 2 and 3. It uses "anonymous function" from the extension TurboWarp-Named-Functions. Please note that Scratch cannot open a project that uses this extension.
     figure:
       alt:
         ja: 「[1,2,3] の map 関数」のブロックに、「無名関数 引数 x」が差し込まれている。中では、関数の引数 x に2を掛けた値を返す。
@@ -135,19 +135,19 @@ lines:
         ja: 名前のない関数をその場に書いた例（結果は [2,4,6]）
         en: A function written in place, without a name (the result is [2,4,6])
   lambda-name:
-    ja: 参考の見本を開いて、mapのブロックを押すと [2,4,6] が出るね。何か所かで使う計算や、目的を名前で伝えたい計算は、名前の付いた関数にしておくよ。
-    en: When I open the sample from the references and click the map block, I get [2,4,6]. I'll keep using functions with names for calculations I use in several places, or when the name should tell the purpose.
+    ja: 参考の見本を開いて、mapのブロックを押したら [2,4,6] が出た！ でも、何か所かで使う計算とか、何のためか名前で伝えたい計算は、名前の付いた関数にしとくよ。
+    en: I opened the sample from the references and clicked the map block, and got [2,4,6]! But for calculations I use in several places, or when the name should tell what it's for, I'll keep using functions with names.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      まとまりのある仕事を、目的が伝わる名前に
-      変更の理由が違う仕事は分離を検討
-      細分化しすぎて全体を読みにくくしない
+      ぼくも動かして確かめるね。
+      ひとまとまりの仕事には、何のためか分かる名前
+      変えたい理由が違うなら、分けるか考える
+      切りすぎ注意！ 全体が読めなくなる
     en: |-
-      I'll check for myself what I used and what happened.
-      Give a job that belongs together a name that says its purpose.
-      Think about separating jobs that change for different reasons.
-      Don't cut things so small that the whole gets hard to read.
+      I'll run it and check for myself.
+      Give one whole job a name that says what it's for.
+      If the reasons for changing differ, think about splitting.
+      Don't cut too small! You can't read the whole any more.
 figures:
   figures/cohesion.svg:
     - ja: どう分ける？

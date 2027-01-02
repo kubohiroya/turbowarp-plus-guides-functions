@@ -11,24 +11,24 @@ strings:
     en: "Next course: Refactoring with Pura and Moko (Japanese)"
 lines:
   want:
-    ja: 星を並べる処理を整理したいけれど、動きまで変えてしまいそう。部屋の片づけで、大事なものまで捨てちゃいそうな気分。
-    en: I want to tidy up the steps that line up the stars, but I'm afraid of changing what they do. It's like tidying my room and throwing out something important.
+    ja: 星を並べる処理を片づけたいけど、動きまで変わっちゃいそう。部屋の片づけで、とっておいたおやつまで捨てた前科があるんだよね。
+    en: I want to tidy up the steps that line up the stars, but I'm afraid of changing what they do. I once tidied my room and threw out the snacks I was saving.
   clarify:
-    ja: 今回保ちたい動きは、星の数と間隔、それから消える時間でよいかな？
-    en: So what you want to keep is the number of stars, the spacing, and how long they stay?
+    ja: それは慎重になりますね。今回保ちたい動きは、星の数と間隔、それから消える時間でよいでしょうか？
+    en: No wonder you are careful. So what you want to keep is the number of stars, the spacing, and how long they stay?
   answer:
-    ja: うん。五つ、間隔60、同じ時間で消えることを保って、名前を読みやすくしたい。
-    en: Yes. I want to keep five stars, spacing 60 and the same time before they disappear, and make the names easier to read.
+    ja: うん。五つで、間隔60で、同じ時間で消える。そこはそのまま、名前だけ読みやすくしたい。
+    en: Yeah. Five stars, spacing 60, and the same time before they disappear. Keep all that, and just make the names easier to read.
   capability:
-    ja: 変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えられます。
-    en: You can compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
+    ja: よい目標です。変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えましょう。
+    en: That is a good goal. Let us compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
   feature-0:
     ja: リファクタリングしたよ！ 星を並べるゲームが、巨大ロボに変身！
     en: I did some refactoring! My star line-up game has turned into a giant robot!
   feature-1:
-    ja: それは仕様変更。リファクタリングは、外から見える振る舞いを保ったまま、中の構造を改善することだよ。
+    ja: かっこいいですが、それは仕様変更です。リファクタリングは、外から見える振る舞いを保ったまま、中の構造を改善することなんですよ。
     en:
-      - "That's a change of spec. "
+      - "It looks cool, but that is a change of spec. "
       - span:
           text: Refactoring
           style: keyword
@@ -45,44 +45,44 @@ lines:
         ja: 育てる・直す
         en: Grow it and fix it
   feature-2:
-    ja: まず現状を確かめる。次に名前を直す。もう一度確かめる。小さく進めるんだね。
-    en: First check how it works now. Next, fix the name. Then check again. So we go in small steps.
+    ja: ロボはダメか。じゃあ、まず今の動きを見る。名前を直す。また見る。ちょっとずつだね。
+    en: No robot, then. OK, first I look at how it runs now. Fix the name. Look again. A little at a time.
   feature-3:
-    ja: そう。関数を取り出すなら、必要な入力や、変わる状態を確認してから移す。
-    en: Right. If you take out a function, check what inputs it needs and what state it changes before you move it.
+    ja: そのとおりです。関数を取り出すなら、必要な入力や、変わる状態を確認してから移してください。
+    en: That is right. If you take out a function, please check what inputs it needs and what state it changes before you move it.
   feature-4:
-    ja: 似たコードを二つ発見！ 即座に共通関数にしよう。
-    en: I found two bits of similar code! Into one shared function they go, right now!
+    ja: 似たコードを二つ発見！ 即座に共通関数にしよう。書く量が減る！
+    en: I found two bits of similar code! Into one shared function they go, right now! Less to write!
   feature-5:
-    ja: 同じ知識やルールを表す重複かな？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合うよ。
-    en: Do they stand for the same knowledge or rule? If they just happen to look alike, forcing them together tangles up later changes.
+    ja: 少しお待ちください。同じ知識やルールを表す重複でしょうか？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合います。
+    en: Please wait a moment. Do they stand for the same knowledge or rule? If they just happen to look alike, forcing them together tangles up later changes.
   feature-6:
-    ja: 割引の計算と、ゲームのダメージ計算。掛け算が似ていても、変わる理由は違うかも。
-    en: A discount calculation and damage in a game. The multiplication looks alike, but they may change for different reasons.
+    ja: 割引の計算と、ゲームのダメージ計算……。どっちも掛け算だけど、お店とモンスターじゃ、変える理由が違うか。
+    en: A discount calculation and damage in a game... They're both multiplication, but a shop and a monster change for different reasons, I guess.
   feature-7:
-    ja: いい例だね。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直そう。
-    en: Good example. If a shared function collects too many conditions and arguments, check whether you've mixed in a different job.
+    ja: とてもよい例です。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直しましょう。
+    en: That is a very good example. If a shared function collects too many conditions and arguments, please check whether you have mixed in a different job.
   feature-8:
-    ja: 動作確認と、差分を見る作業を組み合わせたいな。Gitなら何を変えたか読み返せる。
-    en: I'd like to combine checking how it runs with looking at the diff. With Git, I can read back what I changed.
+    ja: 動きを見るのと、差分を見るのを一緒にやりたいな。Gitなら何を変えたか読み返せるから、覚えてなくていい！
+    en: I'd like to look at how it runs and at the diff together. With Git, I can read back what I changed, so I don't have to remember!
   feature-9:
-    ja: ただしGitだけで正しさは分からない。テストや観察と一緒に使う。機能追加と構造整理も分けて進めよう。
-    en: But Git alone can't tell you whether it's right. Use it together with tests and observation. And keep adding features separate from tidying the structure.
+    ja: 便利ですよね。ただし、Gitだけで正しさは分かりません。テストや観察と一緒に使ってください。機能追加と構造整理も、分けて進めましょう。
+    en: It is handy. However, Git alone cannot tell you whether it is right. Please use it together with tests and observation. And keep adding features separate from tidying the structure.
   feature-10:
-    ja: 関数は短くするための呪文じゃない。読めて、確かめられて、変えやすい仕事の約束！
-    en: "Functions aren't a magic spell for making code short. They're a promise about a job: easy to read, check and change!"
+    ja: 関数って、短くする呪文じゃないんだね。読めて、確かめられて、変えやすい。そういう仕事の約束！
+    en: "So functions aren't a magic spell for making code short. They're a promise about a job: easy to read, check and change!"
   feature-11:
-    ja: 自分の作品から、目的を一言で言える仕事を一つ探そう。入力、結果、影響を説明できたら、最初の一歩だよ。
-    en: Find one job in your own project whose purpose you can say in a few words. If you can explain what goes in, what comes out and what it affects, that's your first step.
+    ja: 名言です！ ご自分の作品から、目的を一言で言える仕事を一つ探してみてください。入力、結果、影響を説明できたら、最初の一歩ですよ。
+    en: What a wise saying! Please find one job in your own project whose purpose you can say in a few words. If you can explain what goes in, what comes out and what it affects, that is your first step.
   how:
-    ja: 「育てる・直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "Grow it and fix it" for myself. What do I use, and what should I check?
+    ja: 「育てる・直す」、ぼくもやってみたい。どこを触って、何を見ればいいの？
+    en: I want to try "Grow it and fix it", too. What do I touch, and what do I look at?
   practice-0:
-    ja: Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録しよう。
-    en: Run G from the code area. Write down stars shown 5, last spacing 60 and how the stars disappear.
+    ja: Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録してください。
+    en: Please run G from the code area. Write down stars shown 5, last spacing 60 and how the stars disappear.
   practice-1:
-    ja: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
-    en: From the menu of the custom block, I'll change the name to one that says what the job is. For example, "line up stars in a row".
+    ja: 定義ブロックのメニューで、名前を変えるよ。「星を横一列に並べる」。これなら何するかすぐ分かる！
+    en: I change the name from the menu of the custom block. "line up stars in a row". Now you can tell right away what it does!
     figure:
       alt:
         ja: 「定義 星を並べる 個数 間隔」の台本。定義の帽子が赤い枠で囲まれています。中の手順は変えません。
@@ -91,8 +91,8 @@ lines:
         ja: 名前を変える定義ブロック（赤い枠）。右クリックのメニューから編集する
         en: The custom block to rename (outlined in red). Edit it from the right-click menu
   practice-2:
-    ja: 呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行しよう。
-    en: Check that the call has the new name too, and run the G script again.
+    ja: よい名前です。呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行してください。
+    en: That is a good name. Please check that the call has the new name too, and run the G script again.
     figure:
       alt:
         ja: Gの台本。名前を変える前の呼び出し「星を並べる 5 60」が赤い枠で囲まれています。名前を変えると、ここも新しい名前になります。
@@ -101,8 +101,8 @@ lines:
         ja: 新しい名前が反映される呼び出し（赤い枠。図は変更前の名前）
         en: The call that picks up the new name (outlined in red); the figure shows the old name
   practice-3:
-    ja: 星の数・間隔・消える動きが変更前と同じか比べるね。数やルールを変えたい場合は、別の変更として記録しよう。
-    en: I'll compare the number of stars, the spacing and how they disappear with what I had before. If I want to change the numbers or the rules, I'll record that as a separate change.
+    ja: 星の数・間隔・消える動き、前と同じかな？ 数やルールも変えたくなったら、それは別の変更としてメモする。
+    en: "The number of stars, the spacing, how they disappear: same as before? If I want to change the numbers or the rules too, I'll note that as a separate change."
     figure:
       alt:
         ja: 呼び出しの名前が「星を横一列に並べる」に変わり、赤い枠で囲まれている。ステージには五つの星が並ぶ。
@@ -112,35 +112,35 @@ lines:
         en: With a new name, the number of stars and the line-up are the same
   question:
     ja: |-
-      リファクタリングに当たるのは？
+      リファクタリングに当たるのは、どちらでしょうか？
       A：動きを保ち、仕事を関数に取り出す
       B：勝利条件と得点ルールを変更する
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which of these is refactoring?
       A: Take a job out into a function, and keep how it runs
       B: Change how you win and how points are scored
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。外から見た振る舞いを保つ構造の改善だね。変更前後を確認し、小さく進めよう。
-    en: A. It improves the structure while keeping the behavior you see from outside. Check before and after, and go in small steps.
+    ja: 答えはAです。外から見た振る舞いを保つ、構造の改善ですね。変更前後を確認し、小さく進めましょう。
+    en: The answer is A. It improves the structure while keeping the behavior you see from outside. Please check before and after, and go in small steps.
   caution-0:
-    ja: 似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合がある。
-    en: Even if code looks alike, it can be easier to read when you don't merge it, if it changes for different reasons.
+    ja: ちなみに、似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合があります。この見極めの奥深さといったら……いえ、ここまでにします。
+    en: By the way, even if code looks alike, it can be easier to read when you do not merge it, if it changes for different reasons. Learning to judge that is such a deep art... but I will stop here.
   caution-1:
-    ja: Gitの差分は何を変えたかを示す。正しさの確認には、実行結果やテストも組み合わせよう。
-    en: A Git diff shows what changed. To check that it's right, I'll combine it with running the project and testing.
+    ja: Gitの差分で分かるのは、何を変えたかだけ。合ってるかどうかは、動かしたりテストしたりして見るんだね。
+    en: A Git diff only shows what changed. To see whether it's right, I run it and test it.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      振る舞いを保つ、小さな構造の改善
-      重複は同じ知識か、変更の理由も考える
-      確認と差分レビューを組み合わせる
+      ぼくも動かして確かめるね。
+      動きはそのまま、中だけちょっとずつ片づける
+      似てても、変える理由が同じか考える
+      動かして見るのと差分、両方やる
     en: |-
-      I'll check for myself what I used and what happened.
-      Small improvements to the structure that keep the behavior.
-      Is it the same knowledge? Think about why it would change too.
-      Combine checking with reviewing the diff.
+      I'll run it and check for myself.
+      Keep how it runs, and tidy the inside bit by bit.
+      Even if it looks alike, think: would it change for the same reason?
+      Run it and read the diff. Do both.
 figures:
   figures/refactor.svg:
     - ja: 育てる・直す

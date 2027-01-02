@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I want to split up some long code, but when I made every single block its own definition, it got harder to read. I cut it so small that it turned into puzzle pieces.
+        text: I wanted to split up some long code, so I made every single block its own definition, and it got harder to read. It's like cutting a cake so many times that only crumbs are left.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So rather than making it short, you want people to be able to read what job it does?
+        text: That must have been hard work. So rather than making it short, you want people to be able to read what job it does?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. In the job of lining up stars, I want to find the parts that change together.
+        text: Yeah. In the job of lining up stars, which parts change together?
         waitFor: advance
     - goto: feature
   feature:
@@ -110,22 +110,22 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can compare the calls with the definitions, and think about which steps belong together to understand and change.
+        text: That is a good question. Let us compare the calls with the definitions, and think about which steps belong together to understand and change.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I heard short functions are good, so I gave every block its own definition!
+        text: But I heard short functions are good! That's why I gave every block its own definition!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "If the pieces are too small, you go back and forth just to read the whole thing. "
+          - "I understand how you feel. But if the pieces are too small, you go back and forth just to read the whole thing. "
           - span:
-              text: Length alone doesn't make a function good
+              text: Length alone does not make a function good
               style: keyword
           - .
         figure:
@@ -137,43 +137,43 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: Then I'll put making the game, saving and music all together in "do everything"!
+        text: Then I'll put making the game, saving and music all together in "do everything"! Easy!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: From one extreme to the other! Look for a group of steps that you want to understand together and change together. That's called cohesion.
+        text: From one extreme to the other! Please look for a group of steps that you want to understand together and change together. That is called cohesion. There are seven levels of cohesion, and... yes, just the name for today.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: '"line up stars" is about how things are arranged. "change the volume" is about sound. They change for different reasons.'
+        text: "\"line up stars\" is about how things are arranged. \"change the volume\" is about sound. You'd change them for different reasons."
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: Right. The caller shows that we want to line up stars, and inside we work out the positions and draw. Split those steps up too if you need to.
+        text: That is right. The caller shows that we want to line up stars, and inside we work out the positions and draw. Split those steps up too if you need to.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: If I end up with ten arguments, do I just cram them all into the brackets?
+        text: If I end up with ten arguments, do I just cram them all into the brackets? Like an overstuffed lunch box?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: That's a sign to check whether they're all needed. But there's no magic number that is always right.
+        text: That is a sign to check whether they are all needed. But there is no magic number that is always right.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: With count and spacing, I can try different line-ups. I can read the call in the practice blocks!
+        text: With count and spacing, I can try different line-ups. Even I can read the call in the practice blocks!
         waitFor: advance
     - Pura.say:
         styles:
@@ -181,13 +181,13 @@ scenes:
         anchor: feature-9
         point:
           block: call
-        text: Change either the count or the spacing in the call in the lesson sprite. Moving the conversation forward doesn't check whether your result is right.
+        text: Wonderful. Please change either the count or the spacing in the call in the lesson sprite. Remember, moving the conversation forward does not check whether your result is right.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "How should I split it?" for myself. What do I use, and what should I check?
+        text: I want to try "How should I split it?", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -223,7 +223,7 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice code for this unit runs in the lesson sprite alone. Click the G or T script in the code area, and you can try it without running the key scripts of other projects.
         waitFor: advance
     - Pura.say:
         styles:
@@ -231,7 +231,7 @@ scenes:
         anchor: practice-0
         point:
           block: call
-        text: Compare the G call with the definition of "line up stars". The definition has a starting position, a loop and the move by the spacing.
+        text: Let us compare the G call with the definition of "line up stars". The definition has a starting position, a loop and the move by the spacing.
         figure:
           asset: blocks_cohesion_pair
           alt: The G script is at the top, with "line up stars 5 60" outlined in red. Below is the definition, with the block that goes to the starting position and the loop that creates a clone and moves by the spacing outlined in red.
@@ -241,7 +241,7 @@ scenes:
         styles:
           - moko
         anchor: practice-1
-        text: I'll run it with count 5 and spacing 60, and check that five stars line up side by side.
+        text: I run it with count 5 and spacing 60. ...Five stars, side by side! Like dumplings on a stick.
         figure:
           asset: result_cohesion_practice_1
           alt: Five stars are lined up side by side on the stage with even gaps.
@@ -251,7 +251,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Change only the spacing in the call, from 60 to 40, and run it. The count is the same, and the stars are closer together.
+        text: Please change only the spacing in the call, from 60 to 40, and run it. The count is the same, and the stars are closer together.
         figure:
           asset: result_cohesion_practice_2
           alt: The second value in the call is now 40, outlined in red. The five stars on the stage are closer together.
@@ -261,7 +261,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll set it back to 60, and explain which steps belong to the job of lining things up. If I need to, I'll put the definition and the call side by side in a split view.
+        text: I set it back to 60. The job of lining things up is... the starting position, the loop and the move by the spacing, I think. If it's hard to see, I put the definition and the call side by side in a split view.
         waitFor: advance
     - broadcastMessageAndWait: check lesson action
     - goto: more
@@ -298,34 +298,34 @@ scenes:
           - pura
         anchor: question
         text: |-
-          What's a good clue for deciding how to split a job?
+          What is a good clue for deciding how to split a job?
           A: Always make one definition per block
           B: The purpose, and the steps that change together
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: B. It's easier to read when you can explain one purpose, and the steps that change together are in one place. After splitting, read the whole flow again.
+        text: The answer is B. It is easier to read when you can explain one purpose, and the steps that change together are in one place. After splitting, please read the whole flow again.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Don't split just by counting blocks. Check the arguments, the state it changes and the order of the calls too.
+        text: Please do not split just by counting blocks. Check the arguments, the state it changes and the order of the calls too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: Moving scripts around or splitting the view only makes them easier to read. It doesn't necessarily change the order in which the code runs.
+        text: Moving scripts around or splitting the view just makes them easier to read. It doesn't necessarily change the order they run in.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: lambda
-        text: For a short calculation used in only one place, you can also write it right where you use it, without a name. The figure doubles each of 1, 2 and 3. It uses "anonymous function" from the extension TurboWarp-Named-Functions. Scratch can't open a project that uses this extension.
+        text: For a short calculation used in only one place, you can also write it right where you use it, without a name. The figure doubles each of 1, 2 and 3. It uses "anonymous function" from the extension TurboWarp-Named-Functions. Please note that Scratch cannot open a project that uses this extension.
         figure:
           asset: blocks_cohesion_lambda
           alt: An "anonymous function x" block sits inside the "[1,2,3] map with" block. It returns the function argument x times 2.
@@ -335,7 +335,7 @@ scenes:
         styles:
           - moko
         anchor: lambda-name
-        text: When I open the sample from the references and click the map block, I get [2,4,6]. I'll keep using functions with names for calculations I use in several places, or when the name should tell the purpose.
+        text: I opened the sample from the references and clicked the map block, and got [2,4,6]! But for calculations I use in several places, or when the name should tell what it's for, I'll keep using functions with names.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -343,10 +343,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Give a job that belongs together a name that says its purpose.
-          Think about separating jobs that change for different reasons.
-          Don't cut things so small that the whole gets hard to read.
+          I'll run it and check for myself.
+          Give one whole job a name that says what it's for.
+          If the reasons for changing differ, think about splitting.
+          Don't cut too small! You can't read the whole any more.
         waitFor: advance
 bubbleStyles:
   pura:

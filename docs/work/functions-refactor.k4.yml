@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "星を並べる処理を整理したいけれど、動きまで変えてしまいそう。部屋の片づけで、大事なものまで捨てちゃいそうな気分。"
+        text: "星を並べる処理を片づけたいけど、動きまで変わっちゃいそう。部屋の片づけで、とっておいたおやつまで捨てた前科があるんだよね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 今回保ちたい動きは、星の数と間隔、それから消える時間でよいかな？
+        text: "それは慎重になりますね。今回保ちたい動きは、星の数と間隔、それから消える時間でよいでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。五つ、間隔60、同じ時間で消えることを保って、名前を読みやすくしたい。
+        text: "うん。五つで、間隔60で、同じ時間で消える。そこはそのまま、名前だけ読みやすくしたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えられます。
+        text: "よい目標です。変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: リファクタリングしたよ！ 星を並べるゲームが、巨大ロボに変身！
+        text: "リファクタリングしたよ！ 星を並べるゲームが、巨大ロボに変身！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "それは仕様変更。"
+          - "かっこいいですが、それは仕様変更です。"
           - span: {text: "リファクタリング", style: keyword}
           - "は、"
           - span: {text: "外から見える振る舞いを保ったまま", style: keyword}
-          - "、中の構造を改善することだよ。"
+          - "、中の構造を改善することなんですよ。"
         figure:
           asset: figure_functions_refactor
           alt: "育てる・直すの説明図"
@@ -82,57 +82,57 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: まず現状を確かめる。次に名前を直す。もう一度確かめる。小さく進めるんだね。
+        text: "ロボはダメか。じゃあ、まず今の動きを見る。名前を直す。また見る。ちょっとずつだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: そう。関数を取り出すなら、必要な入力や、変わる状態を確認してから移す。
+        text: "そのとおりです。関数を取り出すなら、必要な入力や、変わる状態を確認してから移してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: 似たコードを二つ発見！ 即座に共通関数にしよう。
+        text: "似たコードを二つ発見！ 即座に共通関数にしよう。書く量が減る！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: 同じ知識やルールを表す重複かな？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合うよ。
+        text: "少しお待ちください。同じ知識やルールを表す重複でしょうか？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合います。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 割引の計算と、ゲームのダメージ計算。掛け算が似ていても、変わる理由は違うかも。
+        text: "割引の計算と、ゲームのダメージ計算……。どっちも掛け算だけど、お店とモンスターじゃ、変える理由が違うか。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: いい例だね。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直そう。
+        text: "とてもよい例です。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直しましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 動作確認と、差分を見る作業を組み合わせたいな。Gitなら何を変えたか読み返せる。
+        text: "動きを見るのと、差分を見るのを一緒にやりたいな。Gitなら何を変えたか読み返せるから、覚えてなくていい！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: ただしGitだけで正しさは分からない。テストや観察と一緒に使う。機能追加と構造整理も分けて進めよう。
+        text: "便利ですよね。ただし、Gitだけで正しさは分かりません。テストや観察と一緒に使ってください。機能追加と構造整理も、分けて進めましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-10
-        text: 関数は短くするための呪文じゃない。読めて、確かめられて、変えやすい仕事の約束！
+        text: "関数って、短くする呪文じゃないんだね。読めて、確かめられて、変えやすい。そういう仕事の約束！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-11
-        text: 自分の作品から、目的を一言で言える仕事を一つ探そう。入力、結果、影響を説明できたら、最初の一歩だよ。
+        text: "名言です！ ご自分の作品から、目的を一言で言える仕事を一つ探してみてください。入力、結果、影響を説明できたら、最初の一歩ですよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「育てる・直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「育てる・直す」、ぼくもやってみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -146,18 +146,18 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録しよう。
+        text: "Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録してください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: def}
-        text: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
+        text: "定義ブロックのメニューで、名前を変えるよ。「星を横一列に並べる」。これなら何するかすぐ分かる！"
         figure:
           asset: blocks_refactor_definition
           alt: "「定義 星を並べる 個数 間隔」の台本。定義の帽子が赤い枠で囲まれています。中の手順は変えません。"
@@ -166,7 +166,7 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: practice-2
-        text: 呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行しよう。
+        text: "よい名前です。呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行してください。"
         figure:
           asset: blocks_refactor_call
           alt: "Gの台本。名前を変える前の呼び出し「星を並べる 5 60」が赤い枠で囲まれています。名前を変えると、ここも新しい名前になります。"
@@ -175,7 +175,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 星の数・間隔・消える動きが変更前と同じか比べるね。数やルールを変えたい場合は、別の変更として記録しよう。
+        text: "星の数・間隔・消える動き、前と同じかな？ 数やルールも変えたくなったら、それは別の変更としてメモする。"
         figure:
           asset: result_refactor_practice_3
           alt: "呼び出しの名前が「星を横一列に並べる」に変わり、赤い枠で囲まれている。ステージには五つの星が並ぶ。"
@@ -193,35 +193,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          リファクタリングに当たるのは？
+          リファクタリングに当たるのは、どちらでしょうか？
           A：動きを保ち、仕事を関数に取り出す
           B：勝利条件と得点ルールを変更する
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。外から見た振る舞いを保つ構造の改善だね。変更前後を確認し、小さく進めよう。
+        text: "答えはAです。外から見た振る舞いを保つ、構造の改善ですね。変更前後を確認し、小さく進めましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合がある。
+        text: "ちなみに、似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合があります。この見極めの奥深さといったら……いえ、ここまでにします。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: Gitの差分は何を変えたかを示す。正しさの確認には、実行結果やテストも組み合わせよう。
+        text: "Gitの差分で分かるのは、何を変えたかだけ。合ってるかどうかは、動かしたりテストしたりして見るんだね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          振る舞いを保つ、小さな構造の改善
-          重複は同じ知識か、変更の理由も考える
-          確認と差分レビューを組み合わせる
+          ぼくも動かして確かめるね。
+          動きはそのまま、中だけちょっとずつ片づける
+          似てても、変える理由が同じか考える
+          動かして見るのと差分、両方やる
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

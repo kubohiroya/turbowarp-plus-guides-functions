@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: All I did was work out a price, and my score changed. I want to know what changed it. It's like paying at the shop and finding that my test mark has gone down.
+        text: All I did was work out a price, and my score changed. Why? It's like paying at the shop and finding that my test mark has gone down.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So the result, 360, is right, but you didn't expect the score to become zero?
+        text: That would surprise anyone. So the result, 360, is right, but you did not expect the score to become zero?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to find the change that has nothing to do with the price, and explain its effect.
+        text: Yeah. I want to find whoever's changing things that have nothing to do with the price, and give them a talking-to.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,13 +110,13 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can take the score change out of the price calculation, and look for the green check of a pure function.
+        text: Let us stay calm. We will take the score change out of the price calculation, and look for the green check of a pure function.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: Side effects? Like when a medicine makes you sleepy?
+        text: Side effects? Like when a medicine makes you sleepy? Textbooks have that one too.
         waitFor: advance
     - Pura.say:
         styles:
@@ -137,37 +137,37 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: So moving a sprite is a side effect too? Do I have to get rid of all of them?
+        text: So moving a sprite is a side effect too? Do I have to get rid of all of them? What a pain.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: No, we need them. What matters is knowing what changes. Side effects aren't bad in themselves.
+        text: You do not have to. We need them. What matters is knowing what changes. Side effects are not bad in themselves.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: I called "work out price", and the score went to zero. That's a surprise.
+        text: But all I did was call "work out price", and the score went to zero. They could have put that in the name.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: It's hard to track a change that you can't guess from the name. If you separate the calculation from updating the screen, there are fewer places to check.
+        text: You are quite right. It is hard to track a change that you cannot guess from the name. If you separate the calculation from updating the screen, there are fewer places to check.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: If a function secretly reads variables from all over the place, you can't see what it uses from the brackets.
+        text: If a function secretly reads variables from all over the place, you can't see the ingredients from the brackets either. A secret ingredient?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: That's a hidden dependency. If you spell out what a function needs, and decide who changes shared state, it's easier to investigate.
+        text: Not a secret ingredient, but a hidden dependency. If you spell out what a function needs, and decide who changes shared state, it is easier to investigate.
         waitFor: advance
     - Moko.say:
         styles:
@@ -179,49 +179,49 @@ scenes:
         styles:
           - pura
         anchor: feature-9
-        text: If it reads a random number, the time or an outside variable, the result can change even with the same arguments.
+        text: Not always. If it reads a random number, the time or an outside variable, the result can change even with the same arguments.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-10
-        text: One part for calculating, one part for moving sprites. Let's separate the jobs, and connect them where we need to!
+        text: Then let's have one part for calculating and one for moving sprites. Connect them only where we need to!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pure
-        text: A function that always returns the same value for the same arguments, and doesn't change anything outside, is called a "pure function".
+        text: What a wonderful idea! A function that always returns the same value for the same arguments, and does not change anything outside, is called a "pure function". It is just like a function in mathematics, and so beautiful...
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pure-example
-        text: So it works out the price from just the count and the unit price, and returns it. Showing the price on the screen is the caller's job!
+        text: That's enough math! So it works out the price from just the count and the unit price, and returns it. Showing it on the screen is the caller's job.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pure-mark
-        text: When the Plus Editor confirms that a function is pure, its definition gets a white circle with a green check. Calls with numbers typed straight into the arguments get one too.
+        text: Yes, excuse me. When the Plus Editor confirms that a function is pure, its definition gets a white circle with a green check. Calls with numbers typed straight into the arguments get one too.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: pure-question
-        text: Then do I have to fix functions that don't get a check?
+        text: What? Do I have to fix every function that doesn't get a check?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: pure-limit
-        text: No check doesn't mean something is wrong. Functions that read or write variables, or move sprites, don't get one.
+        text: Please do not worry. No check does not mean something is wrong. Functions that read or write variables, or move sprites, do not get one.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Side effects and state" for myself. What do I use, and what should I check?
+        text: Phew. I'll try "Side effects and state", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -257,7 +257,7 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice code for this unit runs in the lesson sprite alone. Click the G or T script in the code area, and you can try it without running the key scripts of other projects.
         waitFor: advance
     - Pura.say:
         styles:
@@ -265,7 +265,7 @@ scenes:
         anchor: practice-0
         point:
           block: key
-        text: Click the G script. It first sets the score to 9, then works out the price of 3 items.
+        text: Please click the G script. It first sets the score to 9, then works out the price of 3 items.
         figure:
           asset: blocks_effects_g
           alt: The G script. The first block, "set score to 9", and the next one, "work out price 3 120", are outlined in red.
@@ -276,7 +276,7 @@ scenes:
           - pura
         anchor: read-values
         point: panel.variables
-        text: Open "Variables" at the left edge and look at the values of "price" and "score". Then go back to "Free layout".
+        text: Please open "Variables" at the left edge and look at the values of "price" and "score". Then go back to "Free layout".
         waitFor: advance
     - Moko.say:
         styles:
@@ -284,7 +284,7 @@ scenes:
         anchor: practice-1
         point:
           block: reset
-        text: Price is 360 and score is 0. In the definition on the right, there's a "set score to 0" before it returns the product. There's no check yet on the definition or on the G call.
+        text: Price is 360 and score is 0. Hey, there's a "set score to 0" in the definition on the right! It sneaks that in before it returns the product. There's no check yet on the definition or on the G call.
         figure:
           asset: blocks_effects_side
           alt: The "define work out price count unit price" script. "set score to 0", before it returns the product, is outlined in red.
@@ -296,7 +296,7 @@ scenes:
         anchor: practice-2
         point:
           block: reset
-        text: Drag "set score to 0" to the right, together with the block below it. Then grab the pink part that says "return", and put it back right under the definition, product and all.
+        text: You found it well. Please drag "set score to 0" to the right, together with the block below it. Then grab the pink part that says "return", and put it back right under the definition, product and all.
         figure:
           asset: blocks_effects_side
           alt: The "define work out price count unit price" script. "set score to 0", before it returns the product, is outlined in red.
@@ -308,7 +308,7 @@ scenes:
         anchor: check-def
         point:
           block: def
-        text: Is the block that returns count × unit price attached to the definition? A green check appears on the define hat.
+        text: Is the block that returns count × unit price attached to the definition? When it is, a green check appears on the define hat.
         waitFor: advance
     - Moko.say:
         styles:
@@ -324,13 +324,13 @@ scenes:
         anchor: rerun
         point:
           block: key
-        text: Click G again. Check both price and score in the same way as before.
+        text: Yes, you remembered well. Please click G again, and check both price and score in the same way as before.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: practice-3
-        text: The definition and the G call have green checks, price is 360, and score stays at 9. I've taken out just the calculation!
+        text: Green checks on the definition and the G call. Price is 360, and score stays at 9! I took out just the calculation, like separating an egg yolk.
         figure:
           asset: result_effects_practice_3
           alt: Only the block that returns count × unit price is left in the definition, and the definition and the G call have green checks. The price is 360 and the score is 9.
@@ -373,31 +373,31 @@ scenes:
           Which design makes it easier to trace why something changed?
           A: Separate the calculation from the display, and connect them
           B: Change unrelated variables during the calculation
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. You can look at the input and result of the calculation separately from the change on the screen. If you do change shared state, spell out the rule for it.
+        text: The answer is A. You can look at the input and result of the calculation separately from the change on the screen. If you do change shared state, please spell out the rule for it.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: In your own projects too, move calculations and decisions into pure functions where you can. Pass in the values they need as arguments, and leave showing and saving to the caller.
+        text: In your own projects too, please move calculations and decisions into pure functions where you can. Pass in the values they need as arguments, and leave showing and saving to the caller.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: In a game, I could pass "score now" and "bonus" to a function that returns the new score. The caller is the one that changes the score.
+        text: In a game, I pass "score now" and "bonus", and get the new score back. The caller is the one that changes the score. Right?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: test-link
-        text: Then you can check that passing 9 and 3 returns 12, without playing the game. In unit 5, "How do I check it?", let's test the pure function for the price.
+        text: That is right. Then you can check that passing 9 and 3 returns 12, without playing the game. In unit 5, "How do I check it?", let us test the pure function for the price.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -405,9 +405,9 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          Pass in the values it needs as arguments.
+          Pass in the ingredients as arguments.
           Return the result, and show or save it outside.
-          Once I spot the green check, testing comes next!
+          Once I spot the green check, testing comes next! ...Wait, a test?
         waitFor: advance
 bubbleStyles:
   pura:

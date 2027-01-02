@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I want to tidy up the steps that line up the stars, but I'm afraid of changing what they do. It's like tidying my room and throwing out something important.
+        text: I want to tidy up the steps that line up the stars, but I'm afraid of changing what they do. I once tidied my room and threw out the snacks I was saving.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: So what you want to keep is the number of stars, the spacing, and how long they stay?
+        text: No wonder you are careful. So what you want to keep is the number of stars, the spacing, and how long they stay?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: Yes. I want to keep five stars, spacing 60 and the same time before they disappear, and make the names easier to read.
+        text: Yeah. Five stars, spacing 60, and the same time before they disappear. Keep all that, and just make the names easier to read.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,7 +110,7 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
+        text: That is a good goal. Let us compare how it runs before and after, and tidy the structure of the code while keeping the behavior you can see from outside.
         waitFor: advance
     - Moko.say:
         styles:
@@ -123,7 +123,7 @@ scenes:
           - pura
         anchor: feature-1
         text:
-          - "That's a change of spec. "
+          - "It looks cool, but that is a change of spec. "
           - span:
               text: Refactoring
               style: keyword
@@ -141,67 +141,67 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: First check how it works now. Next, fix the name. Then check again. So we go in small steps.
+        text: No robot, then. OK, first I look at how it runs now. Fix the name. Look again. A little at a time.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: Right. If you take out a function, check what inputs it needs and what state it changes before you move it.
+        text: That is right. If you take out a function, please check what inputs it needs and what state it changes before you move it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: I found two bits of similar code! Into one shared function they go, right now!
+        text: I found two bits of similar code! Into one shared function they go, right now! Less to write!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: Do they stand for the same knowledge or rule? If they just happen to look alike, forcing them together tangles up later changes.
+        text: Please wait a moment. Do they stand for the same knowledge or rule? If they just happen to look alike, forcing them together tangles up later changes.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: A discount calculation and damage in a game. The multiplication looks alike, but they may change for different reasons.
+        text: A discount calculation and damage in a game... They're both multiplication, but a shop and a monster change for different reasons, I guess.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: Good example. If a shared function collects too many conditions and arguments, check whether you've mixed in a different job.
+        text: That is a very good example. If a shared function collects too many conditions and arguments, please check whether you have mixed in a different job.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: I'd like to combine checking how it runs with looking at the diff. With Git, I can read back what I changed.
+        text: I'd like to look at how it runs and at the diff together. With Git, I can read back what I changed, so I don't have to remember!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-9
-        text: But Git alone can't tell you whether it's right. Use it together with tests and observation. And keep adding features separate from tidying the structure.
+        text: It is handy. However, Git alone cannot tell you whether it is right. Please use it together with tests and observation. And keep adding features separate from tidying the structure.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-10
-        text: "Functions aren't a magic spell for making code short. They're a promise about a job: easy to read, check and change!"
+        text: "So functions aren't a magic spell for making code short. They're a promise about a job: easy to read, check and change!"
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-11
-        text: Find one job in your own project whose purpose you can say in a few words. If you can explain what goes in, what comes out and what it affects, that's your first step.
+        text: What a wise saying! Please find one job in your own project whose purpose you can say in a few words. If you can explain what goes in, what comes out and what it affects, that is your first step.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Grow it and fix it" for myself. What do I use, and what should I check?
+        text: I want to try "Grow it and fix it", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -237,13 +237,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice code for this unit runs in the lesson sprite alone. Click the G or T script in the code area, and you can try it without running the key scripts of other projects.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Run G from the code area. Write down stars shown 5, last spacing 60 and how the stars disappear.
+        text: Please run G from the code area. Write down stars shown 5, last spacing 60 and how the stars disappear.
         waitFor: advance
     - Moko.say:
         styles:
@@ -251,7 +251,7 @@ scenes:
         anchor: practice-1
         point:
           block: def
-        text: From the menu of the custom block, I'll change the name to one that says what the job is. For example, "line up stars in a row".
+        text: I change the name from the menu of the custom block. "line up stars in a row". Now you can tell right away what it does!
         figure:
           asset: blocks_refactor_definition
           alt: The "define line up stars count spacing" script. The define hat is outlined in red. The steps inside stay the same.
@@ -261,7 +261,7 @@ scenes:
         styles:
           - pura
         anchor: practice-2
-        text: Check that the call has the new name too, and run the G script again.
+        text: That is a good name. Please check that the call has the new name too, and run the G script again.
         figure:
           asset: blocks_refactor_call
           alt: The G script. The call "line up stars 5 60" is outlined in red, before the name changes. When you change the name, the new name appears here too.
@@ -271,7 +271,7 @@ scenes:
         styles:
           - moko
         anchor: practice-3
-        text: I'll compare the number of stars, the spacing and how they disappear with what I had before. If I want to change the numbers or the rules, I'll record that as a separate change.
+        text: "The number of stars, the spacing, how they disappear: same as before? If I want to change the numbers or the rules too, I'll note that as a separate change."
         figure:
           asset: result_refactor_practice_3
           alt: The call now says "line up stars in a row", outlined in red. Five stars are lined up on the stage.
@@ -314,25 +314,25 @@ scenes:
           Which of these is refactoring?
           A: Take a job out into a function, and keep how it runs
           B: Change how you win and how points are scored
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. It improves the structure while keeping the behavior you see from outside. Check before and after, and go in small steps.
+        text: The answer is A. It improves the structure while keeping the behavior you see from outside. Please check before and after, and go in small steps.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Even if code looks alike, it can be easier to read when you don't merge it, if it changes for different reasons.
+        text: By the way, even if code looks alike, it can be easier to read when you do not merge it, if it changes for different reasons. Learning to judge that is such a deep art... but I will stop here.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: A Git diff shows what changed. To check that it's right, I'll combine it with running the project and testing.
+        text: A Git diff only shows what changed. To see whether it's right, I run it and test it.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -340,10 +340,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Small improvements to the structure that keep the behavior.
-          Is it the same knowledge? Think about why it would change too.
-          Combine checking with reviewing the diff.
+          I'll run it and check for myself.
+          Keep how it runs, and tidy the inside bit by bit.
+          Even if it looks alike, think: would it change for the same reason?
+          Run it and read the diff. Do both.
         waitFor: advance
 bubbleStyles:
   pura:

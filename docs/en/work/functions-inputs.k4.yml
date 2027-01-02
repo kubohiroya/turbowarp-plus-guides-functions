@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I want to make a price calculation that still works when I change the count and the unit price. I could use it for my snack budget too.
+        text: I want a price calculation that still works when I change the count and the unit price. I need to know quickly how much my snacks cost.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: Do you want words to show on the screen? Or a number to use in the next step?
+        text: That is an important calculation. Do you want words to show on the screen, or a number to use in the next step?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: A number I can use in the next step. First I want to check that 3 items at 120 each come to 360.
+        text: A number I can use in the next step! First I want to see whether 3 items at 120 each come to 360.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,20 +110,20 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can tell the values you pass as arguments from the result you get back, and check with real prices.
+        text: Certainly. Let us tell the values you pass as arguments from the result you get back, and check with real prices.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-0
-        text: I put money into "work out price", and a can of juice came out!
+        text: If I put money into "work out price", will a can of juice come out?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-1
         text:
-          - "That's a vending machine. Here, we pass in what the job needs as "
+          - "That is a vending machine. But it is a little similar. Here, we pass in what the job needs as "
           - span:
               text: arguments
               style: keyword
@@ -147,7 +147,7 @@ scenes:
         styles:
           - pura
         anchor: feature-3
-        text: The slots written in the definition are called parameters. The 3 and 120 you pass when you call it are the actual arguments.
+        text: Yes. To be precise, the slots written in the definition are called parameters, and the 3 and 120 you pass when you call it are the actual arguments. They go together, but their roles are different.
         waitFor: advance
     - Moko.say:
         styles:
@@ -159,49 +159,49 @@ scenes:
         styles:
           - pura
         anchor: feature-5
-        text: Saying it shows it on the screen. A return value is a result the caller can use, for example in the next calculation. They go to different places.
+        text: Nearly. Saying it shows it on the screen. A return value is a result the caller can use, for example in the next calculation. They go to different places.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: I can pass the 360 that comes back to "price after discount". So I can connect one job to the next!
+        text: I see. If I pass the 360 that comes back to "price after discount", the jobs connect! I love discounts.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: When you're clear about what goes in and what comes out, it's easier to see how to connect jobs and what to check.
+        text: That is a good way to connect them. When you are clear about what goes in and what comes out, it is easier to see how to connect jobs and what to check.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: But I can't use Scratch's standard custom blocks as a round value block, can I?
+        text: But hey, I can't use Scratch's standard custom blocks as a round value block, can I?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-9
-        text: That's right. Standard custom blocks have no return values. Don't think of them as the same as functions in general, which do return values.
+        text: Well noticed, that is right. Standard custom blocks have no return values. Please do not think of them as the same as functions in general, which do return values.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-10
-        text: I could pass the result through a variable, but then we need a rule about who writes to it and when.
+        text: Then do I pass it through a variable? But if everyone writes to it, it's a mess. We need a rule about who writes to it and when.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-11
-        text: In this practice, a standard custom block writes the result to the variable "price". Keep that separate from the return value of a function in general.
+        text: Exactly. In this practice, a standard custom block writes the result to the variable "price". Let us keep that separate from the return value of a function in general.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "Arguments and return values" for myself. What do I use, and what should I check?
+        text: I want to try "Arguments and return values", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -237,13 +237,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice code for this unit runs in the lesson sprite alone. Click the G or T script in the code area, and you can try it without running the key scripts of other projects.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Compare "work out price 3 120" in the G script with the definition on the right.
+        text: Please compare "work out price 3 120" in the G script with the definition on the right.
         figure:
           asset: blocks_inputs_pair
           alt: The G script is at the top, with "work out price 3 120" outlined in red. Below is the hat "define work out price count unit price", outlined in red. The 3 and 120 in the call go to count and unit price in the definition.
@@ -253,7 +253,7 @@ scenes:
         styles:
           - moko
         anchor: practice-1
-        text: The definition works out count × unit price, and writes it to this sprite's variable "price".
+        text: Inside the definition, it works out count × unit price, and writes it to this sprite's variable "price".
         figure:
           asset: blocks_inputs_result
           alt: The "define work out price count unit price" script. "set price to count × unit price" is outlined in red.
@@ -265,7 +265,7 @@ scenes:
         anchor: practice-2
         point:
           block: key
-        text: Click the G script and check that the variable "price" becomes 360. The "say" at the end is a separate step that shows the variable.
+        text: Yes. Please click the G script and check that the variable "price" becomes 360. The "say" at the end is a separate step that shows the variable.
         waitFor: advance
     - Moko.say:
         styles:
@@ -274,7 +274,7 @@ scenes:
         point:
           block: call
           input: count
-        text: I'll change the first argument to 1 and run it. If price is 120, I'll try 0 as well, and check that it comes to 0.
+        text: I change the first argument to 1. Price is 120. And with 0... it's 0! Buy nothing, pay nothing.
         figure:
           asset: result_inputs_practice_3
           alt: The first value in the call is now 1, outlined in red. The price is 120.
@@ -317,25 +317,25 @@ scenes:
           Which is true of a return value?
           A: A result the caller can use
           B: Exactly the words said on the screen
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. A return value is a result handed to the caller. Whoever receives it decides whether to show it or use it in another calculation.
+        text: The answer is A. A return value is a result handed to the caller. Whoever receives it decides whether to show it or use it in another calculation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: Standard Scratch custom blocks don't return a value. This practice passes the result through a local variable, which is not the same as a function with a return value.
+        text: This is important, so let me say it again. Standard Scratch custom blocks do not return a value. This practice passes the result through a local variable. Please keep that separate from a function with a return value.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: If several scripts write to the same variable, the results get mixed up. Decide who writes, who reads, and in what order things are called.
+        text: If everyone writes to one variable, the results get mixed up. Let's decide who writes, who reads, and in what order things are called.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -343,10 +343,10 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          Arguments: what the job needs.
-          Return value: a result the caller can use.
-          Standard Scratch custom blocks don't return a value.
+          I'll run it and check for myself.
+          Arguments: the ingredients for the job.
+          Return value: a result the caller gets and can use.
+          Standard Scratch custom blocks don't give a value back.
         waitFor: advance
 bubbleStyles:
   pura:

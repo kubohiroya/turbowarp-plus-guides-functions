@@ -63,19 +63,19 @@ scenes:
         styles:
           - moko
         anchor: want
-        text: I want to give a name to the code that lines up five stars, so it's easier to read later. How about "Star Line-Up Master"?
+        text: I want to give a name to the code that lines up five stars. It'll be easier to read later, right? How about "Star Line-Up Master"?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: clarify
-        text: Do you want to change how the stars look? Or how the steps that line them up read?
+        text: That sounds powerful. Do you want to change how the stars look, or how the steps that line them up read?
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: answer
-        text: I want the steps to be easier to read. And I'd like to use the same line-up with a different number of stars.
+        text: The steps. And I want to use the same line-up with a different number of stars. Making it again and again is a pain.
         waitFor: advance
     - goto: feature
   feature:
@@ -110,7 +110,7 @@ scenes:
         styles:
           - pura
         anchor: capability
-        text: You can tell a definition from a call, and check in the code what job a name stands for.
+        text: Then this is a job for functions. Here we tell a definition from a call, and check in the code what job a name stands for.
         waitFor: advance
     - Moko.say:
         styles:
@@ -123,7 +123,7 @@ scenes:
           - pura
         anchor: feature-1
         text:
-          - "Please don't! In a program, we give "
+          - "Please stay, it is not scary. In a program, we give "
           - span:
               text: a name to one whole job
               style: keyword
@@ -141,62 +141,62 @@ scenes:
         styles:
           - moko
         anchor: feature-2
-        text: Then I'll make a function called "make it kind of nice"! That one will finish everything!
+        text: That's all? Then I'll make a function called "make it kind of nice"! That one will finish everything!
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-3
-        text: If the name is vague, it's hard on whoever asks for the job. With "line up stars", you can guess what it does.
+        text: It sounds like a dream, but if the name is vague, it is hard on whoever asks for the job. With "line up stars", you can guess what it does.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-4
-        text: You write the job in the definition, and use it with a call. It's like the person who writes the recipe and the person who orders the dish!
+        text: Oh, I get it. The definition is the recipe, and the call is the order! Say the name and it comes out, even if you don't know how it's made.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-5
-        text: Right. Where you call it, you see what you want to do now, rather than the small steps. That's what abstraction is for.
+        text: What a wonderful example! Where you call it, you see what you want to do now, rather than the small steps. That is what abstraction is for, and it is at the very heart of computer science... oh, more on that another time.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-6
-        text: If I only use a job once, shouldn't I make it a function?
+        text: If I only use a job once, I don't have to make it a function, right? Right?
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-7
-        text: Even once is worth it if the name helps you sort out your thinking and makes the steps easier to read. Don't decide just by how many times you use it.
+        text: Even once is worth it if the name helps you sort out your thinking and makes the steps easier to read. Please do not decide just by how many times you use it.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-8
-        text: In Scratch, that's a custom block. With "line up stars", I can hide the steps inside!
+        text: In Scratch, that's a custom block. I can tuck all the little steps away inside "line up stars".
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: feature-9
-        text: "Yes. A standard custom block is a procedure: it does things such as moving. We'll look at how that differs from a function that returns a value in the next unit."
+        text: "Yes. To be precise, a standard custom block is a procedure: it does things such as moving. We will look at how that differs from a function that returns a value in the next unit."
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: feature-10
         point: project.search
-        text: Pura has gone off on a trip outside the stage, into the editor itself! Let's look for "line up stars" from the search box.
+        text: Whoa, Pura has gone off on a trip outside the stage, into the editor itself! OK, I'll look for "line up stars" from the search box.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: how
-        text: I want to try "What a function really is" for myself. What do I use, and what should I check?
+        text: I want to see "What a function really is", too. What do I touch, and what do I look at?
         waitFor: advance
     - goto: practice
   practice:
@@ -232,13 +232,13 @@ scenes:
           - pura
         anchor: prepare
         point: code.workspace
-        text: Look at the practice blocks in the lesson sprite's code. If you want to try this in another project, save that project first. The practice code in this unit works with the lesson sprite alone. Click the G or T script in the code area to try it without setting off key scripts in other projects.
+        text: Please look at the practice blocks in the lesson sprite's code. If you want to try this in another project, please save that project first. The practice code for this unit runs in the lesson sprite alone. Click the G or T script in the code area, and you can try it without running the key scripts of other projects.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: practice-0
-        text: Look for "line up stars 5 60" under the G hat. That's the call.
+        text: Please look for "line up stars 5 60" under the G hat. That is the call.
         figure:
           asset: blocks_role_call
           alt: The "when g key pressed" script. Inside the if block, "line up stars 5 60" is outlined in red.
@@ -248,7 +248,7 @@ scenes:
         styles:
           - moko
         anchor: practice-1
-        text: I'll look for "define line up stars count spacing" on the right. It has the steps that make as many stars as the count it receives.
+        text: So that's the order. And the recipe is... "define line up stars count spacing" on the right! It makes as many stars as the count it receives.
         figure:
           asset: blocks_role_definition
           alt: The "define line up stars count spacing" script. After it hides the sprite, resets the variables and sets the position, a loop creates a clone and moves sideways. The define hat and the loop are outlined in red.
@@ -260,7 +260,7 @@ scenes:
         anchor: practice-2
         point:
           block: key
-        text: Click the G script in the code area, open the Run view drawer and count the stars. The variable "stars shown" becomes 5.
+        text: That is right. Please click the G script in the code area, open the Run view drawer and count the stars. The variable "stars shown" becomes 5.
         waitFor: advance
     - Moko.say:
         styles:
@@ -269,7 +269,7 @@ scenes:
         point:
           block: call
           input: count
-        text: I'll change the first 5 in the call to 3, and click the same script again. Now there are three stars, and I can see that the definition hasn't changed.
+        text: I change the first 5 in the call to 3, and click the same script again. Three stars! And I didn't touch the definition.
         figure:
           asset: result_role_practice_3
           alt: The first value in the call is now 3, outlined in red. Three stars are lined up on the stage.
@@ -313,25 +313,25 @@ scenes:
           Which name makes the place that calls it easy to read?
           A: line up stars
           B: various steps no. 2
-          Decide on your answer, then click the stage to read the explanation.
+          Please decide on your answer, then click the stage to read the explanation.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: explanation
-        text: A. "line up stars" tells you what the job is for. A name is also a note to yourself for when you read the code later.
+        text: The answer is A. "line up stars" tells you what the job is for. A name is also a note to yourself for when you read the code later.
         waitFor: advance
     - Pura.say:
         styles:
           - pura
         anchor: caution-0
-        text: The count and the spacing are passed in by the call. Don't decide that the steps inside are right just from the name of the definition.
+        text: The count and the spacing are passed in by the call. To be safe, please do not decide that the steps inside are right just from the name of the definition.
         waitFor: advance
     - Moko.say:
         styles:
           - moko
         anchor: caution-1
-        text: The stars disappear after about 1.8 seconds. If they're hard to count, check "stars shown" for the selected sprite too.
+        text: The stars disappear after about 1.8 seconds? If they're hard to count, I can look at "stars shown" for the selected sprite.
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
@@ -339,9 +339,9 @@ scenes:
           - moko
         anchor: takeaway
         text: |-
-          I'll check for myself what I used and what happened.
-          A name says what the job is for.
-          A definition is different from a call.
+          I'll run it and check for myself.
+          A name should say what the job is for.
+          The definition is the recipe, and the call is the order.
           It's for reuse, and for sorting out my thinking too.
         waitFor: advance
 bubbleStyles:
