@@ -11,24 +11,24 @@ strings:
     en: Click the search box and look for "line up stars". The lesson waits until you click the search box.
 lines:
   want:
-    ja: 星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。名前は「星ならべ名人」でどうかな。
-    en: I want to give a name to the code that lines up five stars, so it's easier to read later. How about "Star Line-Up Master"?
+    ja: 星を五つ並べるコードに、名前を付けたい。あとで読むのが楽になるでしょ？ 「星ならべ名人」でどうかな。
+    en: I want to give a name to the code that lines up five stars. It'll be easier to read later, right? How about "Star Line-Up Master"?
   clarify:
-    ja: 変えたいのは星の見た目かな。それとも、星を並べる手順の読み方かな？
-    en: Do you want to change how the stars look? Or how the steps that line them up read?
+    ja: 強そうな名前ですね。変えたいのは星の見た目でしょうか、それとも、星を並べる手順の読み方でしょうか？
+    en: That sounds powerful. Do you want to change how the stars look, or how the steps that line them up read?
   answer:
-    ja: 手順を読みやすくしたい。同じ並べ方を、別の個数でも呼びたいんだ。
-    en: I want the steps to be easier to read. And I'd like to use the same line-up with a different number of stars.
+    ja: 手順のほう。あと、同じ並べ方を別の個数でも使いたい。何回も作るのはめんどくさい。
+    en: The steps. And I want to use the same line-up with a different number of stars. Making it again and again is a pain.
   capability:
-    ja: 定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。
-    en: You can tell a definition from a call, and check in the code what job a name stands for.
+    ja: それなら、関数の出番です。ここでは定義と呼び出しを区別し、名前が表す仕事をコードから確認します。
+    en: Then this is a job for functions. Here we tell a definition from a call, and check in the code what job a name stands for.
   feature-0:
-    ja: 関数って、算数のテストに出る怖いやつ？ 今日は欠席します！
+    ja: 関数？ 算数のテストに出る怖いやつ？ 今日は欠席します！
     en: Functions? Those scary things in math tests? I'm calling in sick today!
   feature-1:
-    ja: 出席して。プログラムでは、ひとまとまりの仕事に名前をつけて、呼び出せるようにするんだ。
+    ja: 出席してください、怖くありませんから。プログラムでは、ひとまとまりの仕事に名前をつけて、呼び出せるようにするんです。
     en:
-      - "Please don't! In a program, we give "
+      - "Please stay, it is not scary. In a program, we give "
       - span:
           text: a name to one whole job
           style: keyword
@@ -45,38 +45,38 @@ lines:
         ja: 関数の正体
         en: What a function really is
   feature-2:
-    ja: じゃあ「なんかいい感じにする」関数！ これ一本で完成！
-    en: Then I'll make a function called "make it kind of nice"! That one will finish everything!
+    ja: それだけ？ じゃあ「なんかいい感じにする」関数！ これ一本で完成！
+    en: That's all? Then I'll make a function called "make it kind of nice"! That one will finish everything!
   feature-3:
-    ja: 名前があいまいだと、頼む側が困るよ。「星を並べる」なら、何をするか想像できるね。
-    en: If the name is vague, it's hard on whoever asks for the job. With "line up stars", you can guess what it does.
+    ja: 夢のようですが、名前があいまいだと頼む側が困ります。「星を並べる」なら、何をするか想像できますよね。
+    en: It sounds like a dream, but if the name is vague, it is hard on whoever asks for the job. With "line up stars", you can guess what it does.
   feature-4:
-    ja: 仕事を書くのが定義。使うのが呼び出し。レシピを書く人と、注文する人みたい！
-    en: You write the job in the definition, and use it with a call. It's like the person who writes the recipe and the person who orders the dish!
+    ja: あ、分かった。定義がレシピで、呼び出しが注文！ 作り方を知らなくても、名前を言えば出てくる。
+    en: Oh, I get it. The definition is the recipe, and the call is the order! Say the name and it comes out, even if you don't know how it's made.
   feature-5:
-    ja: そう。呼ぶ場所では、細かい手順より「今、何をしたいか」が見える。これが抽象化の役目だよ。
-    en: Right. Where you call it, you see what you want to do now, rather than the small steps. That's what abstraction is for.
+    ja: すばらしいたとえです！ 呼ぶ場所では、細かい手順より「今、何をしたいか」が見えます。これが抽象化の役目で、計算機科学の根幹とも言える……あ、続きはまた今度。
+    en: What a wonderful example! Where you call it, you see what you want to do now, rather than the small steps. That is what abstraction is for, and it is at the very heart of computer science... oh, more on that another time.
   feature-6:
-    ja: 一度しか使わない仕事は、関数にしちゃダメ？
-    en: If I only use a job once, shouldn't I make it a function?
+    ja: 一回しか使わない仕事は、関数にしなくていい？ しなくていいよね？
+    en: If I only use a job once, I don't have to make it a function, right? Right?
   feature-7:
-    ja: 一度でも、名前が考えを整理し、手順を読みやすくするなら役に立つ。回数だけでは決めないよ。
-    en: Even once is worth it if the name helps you sort out your thinking and makes the steps easier to read. Don't decide just by how many times you use it.
+    ja: 一度でも、名前が考えを整理し、手順を読みやすくするなら役に立ちます。回数だけでは決めないでくださいね。
+    en: Even once is worth it if the name helps you sort out your thinking and makes the steps easier to read. Please do not decide just by how many times you use it.
   feature-8:
-    ja: Scratchなら「ブロック定義」だね。「星を並べる」で中の手順を隠せる！
-    en: In Scratch, that's a custom block. With "line up stars", I can hide the steps inside!
+    ja: Scratchだと「ブロック定義」か。「星を並べる」の中に、細かい手順をしまっちゃえるんだね。
+    en: In Scratch, that's a custom block. I can tuck all the little steps away inside "line up stars".
   feature-9:
-    ja: うん。標準の定義ブロックは、動きなどを行う手続き。値を返す関数との違いも次で扱おう。
-    en: "Yes. A standard custom block is a procedure: it does things such as moving. We'll look at how that differs from a function that returns a value in the next unit."
+    ja: はい。念のため、標準の定義ブロックは、動きなどを行う手続きです。値を返す関数との違いは、次の単元で扱いましょう。
+    en: "Yes. To be precise, a standard custom block is a procedure: it does things such as moving. We will look at how that differs from a function that returns a value in the next unit."
   feature-10:
-    ja: プラがエディタの外側まで出張した！ 検索欄から「星を並べる」を探してみよう。
-    en: Pura has gone off on a trip outside the stage, into the editor itself! Let's look for "line up stars" from the search box.
+    ja: わっ、プラがエディタの外側まで出張してる！ じゃあ、検索欄から「星を並べる」を探してみるね。
+    en: Whoa, Pura has gone off on a trip outside the stage, into the editor itself! OK, I'll look for "line up stars" from the search box.
   how:
-    ja: 「関数の正体」を自分でも試したいな。どこを操作して、何を確かめればいいの？
-    en: I want to try "What a function really is" for myself. What do I use, and what should I check?
+    ja: 「関数の正体」、ぼくも見てみたい。どこを触って、何を見ればいいの？
+    en: I want to see "What a function really is", too. What do I touch, and what do I look at?
   practice-0:
-    ja: Gの帽子につながった「星を並べる 5 60」を探そう。ここが呼び出しだよ。
-    en: Look for "line up stars 5 60" under the G hat. That's the call.
+    ja: Gの帽子につながった「星を並べる 5 60」を探してください。ここが呼び出しです。
+    en: Please look for "line up stars 5 60" under the G hat. That is the call.
     figure:
       alt:
         ja: 「gキーが押されたとき」の台本。もしの中にある「星を並べる 5 60」が赤い枠で囲まれています。
@@ -85,8 +85,8 @@ lines:
         ja: Gの台本にある呼び出し「星を並べる 5 60」（赤い枠）
         en: The call "line up stars 5 60" in the G script (outlined in red)
   practice-1:
-    ja: 右側の「定義 星を並べる 個数 間隔」を探すね。ここには、受け取った個数だけ星を作る手順がある。
-    en: I'll look for "define line up stars count spacing" on the right. It has the steps that make as many stars as the count it receives.
+    ja: こっちは注文だね。レシピは……右側の「定義 星を並べる 個数 間隔」だ！ 受け取った個数だけ星を作ってる。
+    en: So that's the order. And the recipe is... "define line up stars count spacing" on the right! It makes as many stars as the count it receives.
     figure:
       alt:
         ja: 「定義 星を並べる 個数 間隔」の台本。隠す、変数の初期化、位置の設定の後に、クローンを作って横へ動かす繰り返しがあります。定義の帽子と繰り返しが赤い枠で囲まれています。
@@ -95,11 +95,11 @@ lines:
         ja: 定義「星を並べる 個数 間隔」と、個数だけ繰り返す部分（赤い枠）
         en: The definition "line up stars count spacing" and the part that repeats count times (outlined in red)
   practice-2:
-    ja: コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えよう。変数「表示した数」は5になる。
-    en: Click the G script in the code area, open the Run view drawer and count the stars. The variable "stars shown" becomes 5.
+    ja: そのとおりです。コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えてください。変数「表示した数」は5になります。
+    en: That is right. Please click the G script in the code area, open the Run view drawer and count the stars. The variable "stars shown" becomes 5.
   practice-3:
-    ja: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
-    en: I'll change the first 5 in the call to 3, and click the same script again. Now there are three stars, and I can see that the definition hasn't changed.
+    ja: 呼び出しの最初の5を3にして、同じかたまりをもう一回クリック。星が三つになった！ 定義は触ってないのに。
+    en: I change the first 5 in the call to 3, and click the same script again. Three stars! And I didn't touch the definition.
     figure:
       alt:
         ja: 呼び出しの一つ目の値が3に変わり、赤い枠で囲まれている。ステージには星が三つ並ぶ。
@@ -109,34 +109,34 @@ lines:
         en: "After changing the call to 3: three stars"
   question:
     ja: |-
-      呼ぶ場所が読みやすい名前は？
+      呼ぶ場所が読みやすい名前は、どちらでしょうか？
       A：星を並べる
       B：処理いろいろその2
-      自分の答えを考えてから、ステージをクリックして説明を読もう。
+      自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
     en: |-
       Which name makes the place that calls it easy to read?
       A: line up stars
       B: various steps no. 2
-      Decide on your answer, then click the stage to read the explanation.
+      Please decide on your answer, then click the stage to read the explanation.
   explanation:
-    ja: A。「星を並べる」は仕事の目的が伝わるね。名前は、あとで読む自分への説明にもなる。
-    en: A. "line up stars" tells you what the job is for. A name is also a note to yourself for when you read the code later.
+    ja: 答えはAです。「星を並べる」は仕事の目的が伝わります。名前は、あとで読む自分への説明にもなるんですよ。
+    en: The answer is A. "line up stars" tells you what the job is for. A name is also a note to yourself for when you read the code later.
   caution-0:
-    ja: 個数と間隔は呼び出しから渡す材料。定義の名前だけを見て、内部の処理まで正しいと判断しないでね。
-    en: The count and the spacing are passed in by the call. Don't decide that the steps inside are right just from the name of the definition.
+    ja: 個数と間隔は、呼び出しから渡す材料です。念のため、定義の名前だけを見て、内部の処理まで正しいと判断しないでくださいね。
+    en: The count and the spacing are passed in by the call. To be safe, please do not decide that the steps inside are right just from the name of the definition.
   caution-1:
-    ja: 星は約1.8秒で消える。数えにくい場合は、選択したスプライトの「表示した数」も確認しよう。
-    en: The stars disappear after about 1.8 seconds. If they're hard to count, check "stars shown" for the selected sprite too.
+    ja: 星、約1.8秒で消えちゃうの？ 数えにくかったら、選択したスプライトの「表示した数」を見ればいいね。
+    en: The stars disappear after about 1.8 seconds? If they're hard to count, I can look at "stars shown" for the selected sprite.
   takeaway:
     ja: |-
-      操作した場所と結果を自分で確かめるね。
-      名前は仕事の目的を表す
-      定義と呼び出しを区別する
-      再利用に加え、考えを整理するためにも使う
+      ぼくも動かして確かめるね。
+      名前は、何のための仕事か分かるように
+      定義はレシピ、呼び出しは注文
+      再利用のほかに、頭の整理にも使える
     en: |-
-      I'll check for myself what I used and what happened.
-      A name says what the job is for.
-      A definition is different from a call.
+      I'll run it and check for myself.
+      A name should say what the job is for.
+      The definition is the recipe, and the call is the order.
       It's for reuse, and for sorting out my thinking too.
 figures:
   figures/role.svg:

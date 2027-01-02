@@ -35,17 +35,17 @@
 <div class="action" id="want"><a class="say" href="../../talk-lessons/index.html#functions-refactor--want">会話で読む</a><span class="ln" id="L35">35</span>    - Moko.say:
 <span class="ln" id="L36">36</span>        styles: [moko]
 <span class="ln" id="L37">37</span>        anchor: want
-<span class="ln" id="L38">38</span>        text: &quot;星を並べる処理を整理したいけれど、動きまで変えてしまいそう。部屋の片づけで、大事なものまで捨てちゃいそうな気分。&quot;
+<span class="ln" id="L38">38</span>        text: &quot;星を並べる処理を片づけたいけど、動きまで変わっちゃいそう。部屋の片づけで、とっておいたおやつまで捨てた前科があるんだよね。&quot;
 <span class="ln" id="L39">39</span>        waitFor: advance
 </div><div class="action" id="clarify"><a class="say" href="../../talk-lessons/index.html#functions-refactor--clarify">会話で読む</a><span class="ln" id="L40">40</span>    - Pura.say:
 <span class="ln" id="L41">41</span>        styles: [pura]
 <span class="ln" id="L42">42</span>        anchor: clarify
-<span class="ln" id="L43">43</span>        text: 今回保ちたい動きは、星の数と間隔、それから消える時間でよいかな？
+<span class="ln" id="L43">43</span>        text: &quot;それは慎重になりますね。今回保ちたい動きは、星の数と間隔、それから消える時間でよいでしょうか？&quot;
 <span class="ln" id="L44">44</span>        waitFor: advance
 </div><div class="action" id="answer"><a class="say" href="../../talk-lessons/index.html#functions-refactor--answer">会話で読む</a><span class="ln" id="L45">45</span>    - Moko.say:
 <span class="ln" id="L46">46</span>        styles: [moko]
 <span class="ln" id="L47">47</span>        anchor: answer
-<span class="ln" id="L48">48</span>        text: うん。五つ、間隔60、同じ時間で消えることを保って、名前を読みやすくしたい。
+<span class="ln" id="L48">48</span>        text: &quot;うん。五つで、間隔60で、同じ時間で消える。そこはそのまま、名前だけ読みやすくしたい。&quot;
 <span class="ln" id="L49">49</span>        waitFor: advance
 </div><span class="ln" id="L50">50</span>    - goto: feature
 <span class="ln" id="L51">51</span><span id="scene-feature"></span>  feature:
@@ -58,22 +58,22 @@
 <div class="action" id="capability"><a class="say" href="../../talk-lessons/index.html#functions-refactor--capability">会話で読む</a><span class="ln" id="L58">58</span>    - Pura.say:
 <span class="ln" id="L59">59</span>        styles: [pura]
 <span class="ln" id="L60">60</span>        anchor: capability
-<span class="ln" id="L61">61</span>        text: 変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えられます。
+<span class="ln" id="L61">61</span>        text: &quot;よい目標です。変更前後の動きを比べ、外から見える振る舞いを保ってコードの構造を整えましょう。&quot;
 <span class="ln" id="L62">62</span>        waitFor: advance
 </div><div class="action" id="feature-0"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-0">会話で読む</a><span class="ln" id="L63">63</span>    - Moko.say:
 <span class="ln" id="L64">64</span>        styles: [moko]
 <span class="ln" id="L65">65</span>        anchor: feature-0
-<span class="ln" id="L66">66</span>        text: リファクタリングしたよ！ 星を並べるゲームが、巨大ロボに変身！
+<span class="ln" id="L66">66</span>        text: &quot;リファクタリングしたよ！ 星を並べるゲームが、巨大ロボに変身！&quot;
 <span class="ln" id="L67">67</span>        waitFor: advance
 </div><div class="action" id="feature-1"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-1">会話で読む</a><span class="ln" id="L68">68</span>    - Pura.say:
 <span class="ln" id="L69">69</span>        styles: [pura]
 <span class="ln" id="L70">70</span>        anchor: feature-1
 <span class="ln" id="L71">71</span>        text:
-<span class="ln" id="L72">72</span>          - &quot;それは仕様変更。&quot;
+<span class="ln" id="L72">72</span>          - &quot;かっこいいですが、それは仕様変更です。&quot;
 <span class="ln" id="L73">73</span>          - span: {text: &quot;リファクタリング&quot;, style: keyword}
 <span class="ln" id="L74">74</span>          - &quot;は、&quot;
 <span class="ln" id="L75">75</span>          - span: {text: &quot;外から見える振る舞いを保ったまま&quot;, style: keyword}
-<span class="ln" id="L76">76</span>          - &quot;、中の構造を改善することだよ。&quot;
+<span class="ln" id="L76">76</span>          - &quot;、中の構造を改善することなんですよ。&quot;
 <span class="ln" id="L77">77</span>        figure:
 <span class="ln" id="L78">78</span>          asset: figure_functions_refactor
 <span class="ln" id="L79">79</span>          alt: &quot;育てる・直すの説明図&quot;
@@ -82,57 +82,57 @@
 </div><div class="action" id="feature-2"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-2">会話で読む</a><span class="ln" id="L82">82</span>    - Moko.say:
 <span class="ln" id="L83">83</span>        styles: [moko]
 <span class="ln" id="L84">84</span>        anchor: feature-2
-<span class="ln" id="L85">85</span>        text: まず現状を確かめる。次に名前を直す。もう一度確かめる。小さく進めるんだね。
+<span class="ln" id="L85">85</span>        text: &quot;ロボはダメか。じゃあ、まず今の動きを見る。名前を直す。また見る。ちょっとずつだね。&quot;
 <span class="ln" id="L86">86</span>        waitFor: advance
 </div><div class="action" id="feature-3"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-3">会話で読む</a><span class="ln" id="L87">87</span>    - Pura.say:
 <span class="ln" id="L88">88</span>        styles: [pura]
 <span class="ln" id="L89">89</span>        anchor: feature-3
-<span class="ln" id="L90">90</span>        text: そう。関数を取り出すなら、必要な入力や、変わる状態を確認してから移す。
+<span class="ln" id="L90">90</span>        text: &quot;そのとおりです。関数を取り出すなら、必要な入力や、変わる状態を確認してから移してください。&quot;
 <span class="ln" id="L91">91</span>        waitFor: advance
 </div><div class="action" id="feature-4"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-4">会話で読む</a><span class="ln" id="L92">92</span>    - Moko.say:
 <span class="ln" id="L93">93</span>        styles: [moko]
 <span class="ln" id="L94">94</span>        anchor: feature-4
-<span class="ln" id="L95">95</span>        text: 似たコードを二つ発見！ 即座に共通関数にしよう。
+<span class="ln" id="L95">95</span>        text: &quot;似たコードを二つ発見！ 即座に共通関数にしよう。書く量が減る！&quot;
 <span class="ln" id="L96">96</span>        waitFor: advance
 </div><div class="action" id="feature-5"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-5">会話で読む</a><span class="ln" id="L97">97</span>    - Pura.say:
 <span class="ln" id="L98">98</span>        styles: [pura]
 <span class="ln" id="L99">99</span>        anchor: feature-5
-<span class="ln" id="L100">100</span>        text: 同じ知識やルールを表す重複かな？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合うよ。
+<span class="ln" id="L100">100</span>        text: &quot;少しお待ちください。同じ知識やルールを表す重複でしょうか？ たまたま形が似ているだけなら、無理にまとめると変更が絡み合います。&quot;
 <span class="ln" id="L101">101</span>        waitFor: advance
 </div><div class="action" id="feature-6"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-6">会話で読む</a><span class="ln" id="L102">102</span>    - Moko.say:
 <span class="ln" id="L103">103</span>        styles: [moko]
 <span class="ln" id="L104">104</span>        anchor: feature-6
-<span class="ln" id="L105">105</span>        text: 割引の計算と、ゲームのダメージ計算。掛け算が似ていても、変わる理由は違うかも。
+<span class="ln" id="L105">105</span>        text: &quot;割引の計算と、ゲームのダメージ計算……。どっちも掛け算だけど、お店とモンスターじゃ、変える理由が違うか。&quot;
 <span class="ln" id="L106">106</span>        waitFor: advance
 </div><div class="action" id="feature-7"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-7">会話で読む</a><span class="ln" id="L107">107</span>    - Pura.say:
 <span class="ln" id="L108">108</span>        styles: [pura]
 <span class="ln" id="L109">109</span>        anchor: feature-7
-<span class="ln" id="L110">110</span>        text: いい例だね。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直そう。
+<span class="ln" id="L110">110</span>        text: &quot;とてもよい例です。共通化した後に条件や引数が増えすぎるなら、別の仕事を混ぜていないか見直しましょう。&quot;
 <span class="ln" id="L111">111</span>        waitFor: advance
 </div><div class="action" id="feature-8"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-8">会話で読む</a><span class="ln" id="L112">112</span>    - Moko.say:
 <span class="ln" id="L113">113</span>        styles: [moko]
 <span class="ln" id="L114">114</span>        anchor: feature-8
-<span class="ln" id="L115">115</span>        text: 動作確認と、差分を見る作業を組み合わせたいな。Gitなら何を変えたか読み返せる。
+<span class="ln" id="L115">115</span>        text: &quot;動きを見るのと、差分を見るのを一緒にやりたいな。Gitなら何を変えたか読み返せるから、覚えてなくていい！&quot;
 <span class="ln" id="L116">116</span>        waitFor: advance
 </div><div class="action" id="feature-9"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-9">会話で読む</a><span class="ln" id="L117">117</span>    - Pura.say:
 <span class="ln" id="L118">118</span>        styles: [pura]
 <span class="ln" id="L119">119</span>        anchor: feature-9
-<span class="ln" id="L120">120</span>        text: ただしGitだけで正しさは分からない。テストや観察と一緒に使う。機能追加と構造整理も分けて進めよう。
+<span class="ln" id="L120">120</span>        text: &quot;便利ですよね。ただし、Gitだけで正しさは分かりません。テストや観察と一緒に使ってください。機能追加と構造整理も、分けて進めましょう。&quot;
 <span class="ln" id="L121">121</span>        waitFor: advance
 </div><div class="action" id="feature-10"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-10">会話で読む</a><span class="ln" id="L122">122</span>    - Moko.say:
 <span class="ln" id="L123">123</span>        styles: [moko]
 <span class="ln" id="L124">124</span>        anchor: feature-10
-<span class="ln" id="L125">125</span>        text: 関数は短くするための呪文じゃない。読めて、確かめられて、変えやすい仕事の約束！
+<span class="ln" id="L125">125</span>        text: &quot;関数って、短くする呪文じゃないんだね。読めて、確かめられて、変えやすい。そういう仕事の約束！&quot;
 <span class="ln" id="L126">126</span>        waitFor: advance
 </div><div class="action" id="feature-11"><a class="say" href="../../talk-lessons/index.html#functions-refactor--feature-11">会話で読む</a><span class="ln" id="L127">127</span>    - Pura.say:
 <span class="ln" id="L128">128</span>        styles: [pura]
 <span class="ln" id="L129">129</span>        anchor: feature-11
-<span class="ln" id="L130">130</span>        text: 自分の作品から、目的を一言で言える仕事を一つ探そう。入力、結果、影響を説明できたら、最初の一歩だよ。
+<span class="ln" id="L130">130</span>        text: &quot;名言です！ ご自分の作品から、目的を一言で言える仕事を一つ探してみてください。入力、結果、影響を説明できたら、最初の一歩ですよ。&quot;
 <span class="ln" id="L131">131</span>        waitFor: advance
 </div><div class="action" id="how"><a class="say" href="../../talk-lessons/index.html#functions-refactor--how">会話で読む</a><span class="ln" id="L132">132</span>    - Moko.say:
 <span class="ln" id="L133">133</span>        styles: [moko]
 <span class="ln" id="L134">134</span>        anchor: how
-<span class="ln" id="L135">135</span>        text: 「育てる・直す」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+<span class="ln" id="L135">135</span>        text: &quot;「育てる・直す」、ぼくもやってみたい。どこを触って、何を見ればいいの？&quot;
 <span class="ln" id="L136">136</span>        waitFor: advance
 </div><span class="ln" id="L137">137</span>    - goto: practice
 <span class="ln" id="L138">138</span><span id="scene-practice"></span>  practice:
@@ -146,18 +146,18 @@
 <span class="ln" id="L146">146</span>        styles: [pura]
 <span class="ln" id="L147">147</span>        anchor: prepare
 <span class="ln" id="L148">148</span>        point: code.workspace
-<span class="ln" id="L149">149</span>        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+<span class="ln" id="L149">149</span>        text: &quot;講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。&quot;
 <span class="ln" id="L150">150</span>        waitFor: advance
 </div><div class="action" id="practice-0"><a class="say" href="../../talk-lessons/index.html#functions-refactor--practice-0">会話で読む</a><span class="ln" id="L151">151</span>    - Pura.say:
 <span class="ln" id="L152">152</span>        styles: [pura]
 <span class="ln" id="L153">153</span>        anchor: practice-0
-<span class="ln" id="L154">154</span>        text: Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録しよう。
+<span class="ln" id="L154">154</span>        text: &quot;Gをコード画面から実行し、表示した数5・最後の間隔60と、星が消える動きを記録してください。&quot;
 <span class="ln" id="L155">155</span>        waitFor: advance
 </div><div class="action" id="practice-1"><a class="say" href="../../talk-lessons/index.html#functions-refactor--practice-1">会話で読む</a><span class="ln" id="L156">156</span>    - Moko.say:
 <span class="ln" id="L157">157</span>        styles: [moko]
 <span class="ln" id="L158">158</span>        anchor: practice-1
 <span class="ln" id="L159">159</span>        point: {block: def}
-<span class="ln" id="L160">160</span>        text: 定義ブロックのメニューで、仕事が伝わる名前へ変更するね。たとえば「星を横一列に並べる」にする。
+<span class="ln" id="L160">160</span>        text: &quot;定義ブロックのメニューで、名前を変えるよ。「星を横一列に並べる」。これなら何するかすぐ分かる！&quot;
 <span class="ln" id="L161">161</span>        figure:
 <span class="ln" id="L162">162</span>          asset: blocks_refactor_definition
 <span class="ln" id="L163">163</span>          alt: &quot;「定義 星を並べる 個数 間隔」の台本。定義の帽子が赤い枠で囲まれています。中の手順は変えません。&quot;
@@ -166,7 +166,7 @@
 </div><div class="action" id="practice-2"><a class="say" href="../../talk-lessons/index.html#functions-refactor--practice-2">会話で読む</a><span class="ln" id="L166">166</span>    - Pura.say:
 <span class="ln" id="L167">167</span>        styles: [pura]
 <span class="ln" id="L168">168</span>        anchor: practice-2
-<span class="ln" id="L169">169</span>        text: 呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行しよう。
+<span class="ln" id="L169">169</span>        text: &quot;よい名前です。呼び出しにも新しい名前が反映されていることを確認し、Gのかたまりをもう一度実行してください。&quot;
 <span class="ln" id="L170">170</span>        figure:
 <span class="ln" id="L171">171</span>          asset: blocks_refactor_call
 <span class="ln" id="L172">172</span>          alt: &quot;Gの台本。名前を変える前の呼び出し「星を並べる 5 60」が赤い枠で囲まれています。名前を変えると、ここも新しい名前になります。&quot;
@@ -175,7 +175,7 @@
 </div><div class="action" id="practice-3"><a class="say" href="../../talk-lessons/index.html#functions-refactor--practice-3">会話で読む</a><span class="ln" id="L175">175</span>    - Moko.say:
 <span class="ln" id="L176">176</span>        styles: [moko]
 <span class="ln" id="L177">177</span>        anchor: practice-3
-<span class="ln" id="L178">178</span>        text: 星の数・間隔・消える動きが変更前と同じか比べるね。数やルールを変えたい場合は、別の変更として記録しよう。
+<span class="ln" id="L178">178</span>        text: &quot;星の数・間隔・消える動き、前と同じかな？ 数やルールも変えたくなったら、それは別の変更としてメモする。&quot;
 <span class="ln" id="L179">179</span>        figure:
 <span class="ln" id="L180">180</span>          asset: result_refactor_practice_3
 <span class="ln" id="L181">181</span>          alt: &quot;呼び出しの名前が「星を横一列に並べる」に変わり、赤い枠で囲まれている。ステージには五つの星が並ぶ。&quot;
@@ -193,35 +193,35 @@
 <span class="ln" id="L193">193</span>        styles: [pura]
 <span class="ln" id="L194">194</span>        anchor: question
 <span class="ln" id="L195">195</span>        text: |-
-<span class="ln" id="L196">196</span>          リファクタリングに当たるのは？
+<span class="ln" id="L196">196</span>          リファクタリングに当たるのは、どちらでしょうか？
 <span class="ln" id="L197">197</span>          A：動きを保ち、仕事を関数に取り出す
 <span class="ln" id="L198">198</span>          B：勝利条件と得点ルールを変更する
-<span class="ln" id="L199">199</span>          自分の答えを考えてから、ステージをクリックして説明を読もう。
+<span class="ln" id="L199">199</span>          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
 <span class="ln" id="L200">200</span>        waitFor: advance
 </div><div class="action" id="explanation"><a class="say" href="../../talk-lessons/index.html#functions-refactor--explanation">会話で読む</a><span class="ln" id="L201">201</span>    - Pura.say:
 <span class="ln" id="L202">202</span>        styles: [pura]
 <span class="ln" id="L203">203</span>        anchor: explanation
-<span class="ln" id="L204">204</span>        text: A。外から見た振る舞いを保つ構造の改善だね。変更前後を確認し、小さく進めよう。
+<span class="ln" id="L204">204</span>        text: &quot;答えはAです。外から見た振る舞いを保つ、構造の改善ですね。変更前後を確認し、小さく進めましょう。&quot;
 <span class="ln" id="L205">205</span>        waitFor: advance
 </div><div class="action" id="caution-0"><a class="say" href="../../talk-lessons/index.html#functions-refactor--caution-0">会話で読む</a><span class="ln" id="L206">206</span>    - Pura.say:
 <span class="ln" id="L207">207</span>        styles: [pura]
 <span class="ln" id="L208">208</span>        anchor: caution-0
-<span class="ln" id="L209">209</span>        text: 似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合がある。
+<span class="ln" id="L209">209</span>        text: &quot;ちなみに、似た形のコードでも、変更する理由が違うなら一つにまとめない方が読みやすい場合があります。この見極めの奥深さといったら……いえ、ここまでにします。&quot;
 <span class="ln" id="L210">210</span>        waitFor: advance
 </div><div class="action" id="caution-1"><a class="say" href="../../talk-lessons/index.html#functions-refactor--caution-1">会話で読む</a><span class="ln" id="L211">211</span>    - Moko.say:
 <span class="ln" id="L212">212</span>        styles: [moko]
 <span class="ln" id="L213">213</span>        anchor: caution-1
-<span class="ln" id="L214">214</span>        text: Gitの差分は何を変えたかを示す。正しさの確認には、実行結果やテストも組み合わせよう。
+<span class="ln" id="L214">214</span>        text: &quot;Gitの差分で分かるのは、何を変えたかだけ。合ってるかどうかは、動かしたりテストしたりして見るんだね。&quot;
 <span class="ln" id="L215">215</span>        waitFor: advance
 </div><span class="ln" id="L216">216</span>    - Moko.setSkin: MokoCelebrate
 <div class="action" id="takeaway"><a class="say" href="../../talk-lessons/index.html#functions-refactor--takeaway">会話で読む</a><span class="ln" id="L217">217</span>    - Moko.say:
 <span class="ln" id="L218">218</span>        styles: [moko]
 <span class="ln" id="L219">219</span>        anchor: takeaway
 <span class="ln" id="L220">220</span>        text: |-
-<span class="ln" id="L221">221</span>          操作した場所と結果を自分で確かめるね。
-<span class="ln" id="L222">222</span>          振る舞いを保つ、小さな構造の改善
-<span class="ln" id="L223">223</span>          重複は同じ知識か、変更の理由も考える
-<span class="ln" id="L224">224</span>          確認と差分レビューを組み合わせる
+<span class="ln" id="L221">221</span>          ぼくも動かして確かめるね。
+<span class="ln" id="L222">222</span>          動きはそのまま、中だけちょっとずつ片づける
+<span class="ln" id="L223">223</span>          似てても、変える理由が同じか考える
+<span class="ln" id="L224">224</span>          動かして見るのと差分、両方やる
 <span class="ln" id="L225">225</span>        waitFor: advance
 </div><span class="ln" id="L226">226</span>bubbleStyles:
 <span class="ln" id="L227">227</span>  # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

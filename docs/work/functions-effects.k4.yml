@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "料金を計算しただけなのに点数が変わった。どの処理が変えたか知りたい。お会計しただけなのに、テストの点が下がったみたいな気分。"
+        text: "料金を計算しただけなのに、点数が変わった。なんで？ お会計しただけなのに、テストの点まで下がった気分だよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 計算結果の360は合っていて、点数がゼロになることが予想外なのかな？
+        text: "それは驚きますね。計算結果の360は合っていて、点数がゼロになることが予想外だった、ということでしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: うん。料金と無関係な変更を見つけて、影響を説明したい。
+        text: "うん。料金と関係ないのに変えてるやつを見つけて、とっちめたい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,20 +58,20 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。
+        text: "おだやかにいきましょう。料金の計算から点数の変更を切り離し、純粋関数の緑のチェックを確かめます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 副作用って、関数を使うと眠くなるやつ？
+        text: "副作用って、関数を使うと眠くなるやつ？ 教科書にもあるよね、それ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "薬じゃないよ。ここでは、値を返す以外に、"
+          - "お薬のほうではありません。ここでは、値を返す以外に、"
           - span: {text: "外の状態へ影響", style: keyword}
-          - "すること。表示、保存、変数の変更などだ。"
+          - "することです。表示、保存、変数の変更などですね。"
         figure:
           asset: figure_functions_effects
           alt: "「料金を計算する」は3×120を計算して料金を360にするほか、点数も9から0に変えている。料金は頼んだ結果、点数は予想外の変更。"
@@ -80,77 +80,77 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: じゃあスプライトを動かすのも副作用？ 作品から全部消す？
+        text: "じゃあスプライトを動かすのも副作用？ 作品から全部消すの？ めんどくさいなあ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: 必要な働きだよ。大切なのは、何が変わるか分かること。副作用そのものが悪いわけじゃない。
+        text: "消さなくて大丈夫です、必要な働きですから。大切なのは、何が変わるか分かることです。副作用そのものが悪いわけではありません。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: 「料金を計算する」を呼んだら、点数がゼロになった。これはびっくり。
+        text: "でも「料金を計算する」って呼んだだけで、点数がゼロだよ？ 名前に書いといてほしい。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: 名前から読めない変更は追いにくいね。計算と画面の更新を分けると、確かめる場所も絞れる。
+        text: "ごもっともです。名前から読めない変更は追いにくいものです。計算と画面の更新を分けると、確かめる場所も絞れます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 世界中の変数をこっそり読む関数は、材料がカッコに見えないね。
+        text: "あちこちの変数をこっそり読む関数も、カッコを見ただけじゃ材料が分かんないよね。隠し味？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 隠れた依存だね。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなる。
+        text: "隠し味ならぬ、隠れた依存です。必要な材料を明示し、共有状態は誰が変更するか決めると、調査しやすくなりますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: 同じ引数なら、どの関数も同じ結果になるんでしょ？
+        text: "同じ引数なら、どの関数も同じ結果になるんでしょ？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: 乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあるよ。
+        text: "そうとも限らないんです。乱数や時刻、外の変数を読むと、同じ引数でも結果が変わることがあります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-10
-        text: 計算係と、スプライトを動かす係。役割を分けて、必要なところでつなげよう！
+        text: "じゃあ、計算する係と、スプライトを動かす係を分けよう。いるときだけつなげばいい！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: pure
-        text: 同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼ぶよ。
+        text: "すばらしい発想です！ 同じ引数ならいつも同じ値を返し、外の状態を変えない関数を「純粋関数」と呼びます。数学の関数そのもので、実に美しい……。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: pure-example
-        text: 個数と単価だけで料金を計算して返すんだね。料金を画面に出すのは、呼び出した側の仕事！
+        text: "数学の話はそこまで！ 個数と単価だけで料金を計算して返すんだね。画面に出すのは、呼び出した側の仕事。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: pure-mark
-        text: Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付くよ。引数に数を直接入れた呼び出しにも付くんだ。
+        text: "はい、失礼しました。Plus Editorが純粋だと確かめると、定義に白い丸と緑のチェックが付きます。引数に数を直接入れた呼び出しにも付きますよ。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: pure-question
-        text: じゃあ、チェックが付かない関数は、直さないといけないの？
+        text: "えっ、チェックが付かない関数は、全部直さなきゃダメ？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: pure-limit
-        text: 印がなくても間違いとは限らないよ。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんだ。
+        text: "ご安心ください。印がなくても間違いとは限りません。変数を読んだり書いたりする関数や、スプライトを動かす関数には付かないんです。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「副作用と状態」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "よかった。「副作用と状態」、ぼくもやってみる。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -164,13 +164,13 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
         point: {block: key}
-        text: Gのかたまりをクリックしよう。最初に点数を9にしてから、3個分の料金を計算するよ。
+        text: "Gのかたまりをクリックしてください。最初に点数を9にしてから、3個分の料金を計算します。"
         figure:
           asset: blocks_effects_g
           alt: "Gの台本。最初の「点数を9にする」と、その次の「料金を計算する 3 120」が赤い枠で囲まれています。"
@@ -180,13 +180,13 @@ scenes:
         styles: [pura]
         anchor: read-values
         point: panel.variables
-        text: 左端の「変数」を開いて、「料金」と「点数」の値を見てね。確認したら「自由配置」に戻ろう。
+        text: "左端の「変数」を開いて、「料金」と「点数」の値を見てください。確認したら「自由配置」に戻りましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-1
         point: {block: reset}
-        text: 料金は360、点数は0だ。右の定義を見ると、掛け算の結果を返す前に「点数を0にする」がある。定義にもGの呼び出しにも、まだチェックがないね。
+        text: "料金は360、点数は0。あっ、右の定義に「点数を0にする」がある！ 掛け算の結果を返す前に、こっそりやってる。定義にもGの呼び出しにも、チェックはまだないね。"
         figure:
           asset: blocks_effects_side
           alt: "「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。"
@@ -196,7 +196,7 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: reset}
-        text: 「点数を0にする」を下のブロックごと右へ動かそう。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直してね。
+        text: "よく見つけました。「点数を0にする」を、下のブロックごと右へ動かしてください。次に「を返す」と書かれたピンクの部分をつかんで、掛け算ごと定義のすぐ下につなぎ直しましょう。"
         figure:
           asset: blocks_effects_side
           alt: "「定義 料金を計算する 個数 単価」の台本。掛け算の結果を返す前の「点数を0にする」が赤い枠で囲まれています。"
@@ -206,24 +206,24 @@ scenes:
         styles: [pura]
         anchor: check-def
         point: {block: def}
-        text: 「個数 × 単価」を返すブロックが定義につながっているかな？ 定義の帽子に緑のチェックが付くよ。
+        text: "「個数 × 単価」を返すブロックは、定義につながっていますか？ つながると、定義の帽子に緑のチェックが付きます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: check-call
         point: {block: call}
-        text: Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうだね。
+        text: "Gの「料金を計算する 3 120」にも同じ印が付いた！ 第2単元と違って、返ってきた値を「料金」に入れるのはGのほうなんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: rerun
         point: {block: key}
-        text: もう一度Gをクリックしよう。さっきと同じ方法で、料金と点数の両方を確かめてね。
+        text: "はい、よく覚えていましたね。もう一度Gをクリックし、さっきと同じ方法で、料金と点数の両方を確かめてください。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
-        text: 定義とGの呼び出しに緑のチェックが付いて、料金は360、点数は9のまま。計算だけを取り出せたね！
+        text: "定義とGの呼び出しに緑のチェック。料金は360、点数は9のまま！ 計算だけ、きれいに取り出せた。卵の黄身みたいに。"
         figure:
           asset: result_effects_practice_3
           alt: "定義には個数×単価を返すブロックだけが残り、定義とGの呼び出しに緑のチェックが付く。料金は360、点数は9。"
@@ -241,39 +241,39 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          変化の原因を追いやすい設計は？
+          変化の原因を追いやすい設計は、どちらでしょうか？
           A：計算と表示を分けてつなぐ
           B：計算中に無関係な変数も変える
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。計算の入力と結果、表示の変更を別々に見られるね。共有状態を変える場合も、約束を明示しよう。
+        text: "答えはAです。計算の入力と結果、表示の変更を別々に見られます。共有状態を変える場合も、約束を明示しましょう。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 自分の作品でも、計算や判定をできるだけ純粋関数に切り出そう。必要な値は引数で渡して、表示や保存は呼び出し側に任せるんだ。
+        text: "ご自分の作品でも、計算や判定をできるだけ純粋関数に切り出してみてください。必要な値は引数で渡して、表示や保存は呼び出し側に任せます。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返す関数にしよう。点数を書き換えるのは呼び出し側だね。
+        text: "ゲームなら「今の点数」と「ボーナス」を渡して、新しい点数を返してもらう。点数を書き換えるのは、呼び出し側。だよね？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: test-link
-        text: それならゲームを進めなくても、9と3を渡して12が返るか試せるね。第5単元「どう確かめる？」では、料金の純粋関数をテストしよう。
+        text: "そのとおりです。それならゲームを進めなくても、9と3を渡して12が返るか試せます。第5単元「どう確かめる？」では、料金の純粋関数をテストしましょう。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          必要な値は引数で渡す。
-          計算した値を返し、表示や保存は外で。
-          緑のチェックを見つけたら、次はテスト！
+          いる材料は、引数で渡す。
+          計算した値を返して、見せたりしまったりは外で。
+          緑のチェックを見つけたら、次はテスト！ ……え、テスト？
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。

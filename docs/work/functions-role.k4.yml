@@ -35,17 +35,17 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: want
-        text: "星を五つ並べるコードに名前を付けて、あとで読みやすくしたい。名前は「星ならべ名人」でどうかな。"
+        text: "星を五つ並べるコードに、名前を付けたい。あとで読むのが楽になるでしょ？ 「星ならべ名人」でどうかな。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: clarify
-        text: 変えたいのは星の見た目かな。それとも、星を並べる手順の読み方かな？
+        text: "強そうな名前ですね。変えたいのは星の見た目でしょうか、それとも、星を並べる手順の読み方でしょうか？"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: answer
-        text: 手順を読みやすくしたい。同じ並べ方を、別の個数でも呼びたいんだ。
+        text: "手順のほう。あと、同じ並べ方を別の個数でも使いたい。何回も作るのはめんどくさい。"
         waitFor: advance
     - goto: feature
   feature:
@@ -58,22 +58,22 @@ scenes:
     - Pura.say:
         styles: [pura]
         anchor: capability
-        text: 定義と呼び出しを区別し、名前が表す仕事をコードから確認できます。
+        text: "それなら、関数の出番です。ここでは定義と呼び出しを区別し、名前が表す仕事をコードから確認します。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-0
-        text: 関数って、算数のテストに出る怖いやつ？ 今日は欠席します！
+        text: "関数？ 算数のテストに出る怖いやつ？ 今日は欠席します！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-1
         text:
-          - "出席して。プログラムでは、"
+          - "出席してください、怖くありませんから。プログラムでは、"
           - span: {text: "ひとまとまりの仕事に名前", style: keyword}
           - "をつけて、"
           - span: {text: "呼び出せる", style: keyword}
-          - "ようにするんだ。"
+          - "ようにするんです。"
         figure:
           asset: figure_functions_role
           alt: "関数の正体の説明図"
@@ -82,53 +82,53 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: feature-2
-        text: じゃあ「なんかいい感じにする」関数！ これ一本で完成！
+        text: "それだけ？ じゃあ「なんかいい感じにする」関数！ これ一本で完成！"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-3
-        text: 名前があいまいだと、頼む側が困るよ。「星を並べる」なら、何をするか想像できるね。
+        text: "夢のようですが、名前があいまいだと頼む側が困ります。「星を並べる」なら、何をするか想像できますよね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-4
-        text: 仕事を書くのが定義。使うのが呼び出し。レシピを書く人と、注文する人みたい！
+        text: "あ、分かった。定義がレシピで、呼び出しが注文！ 作り方を知らなくても、名前を言えば出てくる。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-5
-        text: そう。呼ぶ場所では、細かい手順より「今、何をしたいか」が見える。これが抽象化の役目だよ。
+        text: "すばらしいたとえです！ 呼ぶ場所では、細かい手順より「今、何をしたいか」が見えます。これが抽象化の役目で、計算機科学の根幹とも言える……あ、続きはまた今度。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-6
-        text: 一度しか使わない仕事は、関数にしちゃダメ？
+        text: "一回しか使わない仕事は、関数にしなくていい？ しなくていいよね？"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-7
-        text: 一度でも、名前が考えを整理し、手順を読みやすくするなら役に立つ。回数だけでは決めないよ。
+        text: "一度でも、名前が考えを整理し、手順を読みやすくするなら役に立ちます。回数だけでは決めないでくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-8
-        text: Scratchなら「ブロック定義」だね。「星を並べる」で中の手順を隠せる！
+        text: "Scratchだと「ブロック定義」か。「星を並べる」の中に、細かい手順をしまっちゃえるんだね。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: feature-9
-        text: うん。標準の定義ブロックは、動きなどを行う手続き。値を返す関数との違いも次で扱おう。
+        text: "はい。念のため、標準の定義ブロックは、動きなどを行う手続きです。値を返す関数との違いは、次の単元で扱いましょう。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: feature-10
         point: project.search
-        text: プラがエディタの外側まで出張した！ 検索欄から「星を並べる」を探してみよう。
+        text: "わっ、プラがエディタの外側まで出張してる！ じゃあ、検索欄から「星を並べる」を探してみるね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: how
-        text: 「関数の正体」を自分でも試したいな。どこを操作して、何を確かめればいいの？
+        text: "「関数の正体」、ぼくも見てみたい。どこを触って、何を見ればいいの？"
         waitFor: advance
     - goto: practice
   practice:
@@ -142,12 +142,12 @@ scenes:
         styles: [pura]
         anchor: prepare
         point: code.workspace
-        text: 講座用スプライトのコード画面で、練習に使うブロックを確認しよう。別の作品で試すときは、その作品を先に保存してね。この単元の練習コードは、講座用スプライトだけで動く。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せるよ。
+        text: "講座用スプライトのコード画面で、練習に使うブロックを確認しましょう。念のため、別の作品で試すときは、その作品を先に保存してください。この単元の練習コードは、講座用スプライトだけで動きます。GやTのかたまりをコード画面でクリックすると、他の作品のキー処理を一緒に動かさずに試せますよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: practice-0
-        text: Gの帽子につながった「星を並べる 5 60」を探そう。ここが呼び出しだよ。
+        text: "Gの帽子につながった「星を並べる 5 60」を探してください。ここが呼び出しです。"
         figure:
           asset: blocks_role_call
           alt: "「gキーが押されたとき」の台本。もしの中にある「星を並べる 5 60」が赤い枠で囲まれています。"
@@ -156,7 +156,7 @@ scenes:
     - Moko.say:
         styles: [moko]
         anchor: practice-1
-        text: 右側の「定義 星を並べる 個数 間隔」を探すね。ここには、受け取った個数だけ星を作る手順がある。
+        text: "こっちは注文だね。レシピは……右側の「定義 星を並べる 個数 間隔」だ！ 受け取った個数だけ星を作ってる。"
         figure:
           asset: blocks_role_definition
           alt: "「定義 星を並べる 個数 間隔」の台本。隠す、変数の初期化、位置の設定の後に、クローンを作って横へ動かす繰り返しがあります。定義の帽子と繰り返しが赤い枠で囲まれています。"
@@ -166,13 +166,13 @@ scenes:
         styles: [pura]
         anchor: practice-2
         point: {block: key}
-        text: コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えよう。変数「表示した数」は5になる。
+        text: "そのとおりです。コード画面でGのかたまりをクリックし、実行画面の引出しを開いて星を数えてください。変数「表示した数」は5になります。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: practice-3
         point: {block: call, input: count}
-        text: 呼び出しの最初の5を3へ変更して、同じかたまりをもう一度クリックするね。星が三つになり、定義の中身は同じだと確認できる。
+        text: "呼び出しの最初の5を3にして、同じかたまりをもう一回クリック。星が三つになった！ 定義は触ってないのに。"
         figure:
           asset: result_role_practice_3
           alt: "呼び出しの一つ目の値が3に変わり、赤い枠で囲まれている。ステージには星が三つ並ぶ。"
@@ -191,35 +191,35 @@ scenes:
         styles: [pura]
         anchor: question
         text: |-
-          呼ぶ場所が読みやすい名前は？
+          呼ぶ場所が読みやすい名前は、どちらでしょうか？
           A：星を並べる
           B：処理いろいろその2
-          自分の答えを考えてから、ステージをクリックして説明を読もう。
+          自分の答えを考えてから、ステージをクリックして説明を読んでくださいね。
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: explanation
-        text: A。「星を並べる」は仕事の目的が伝わるね。名前は、あとで読む自分への説明にもなる。
+        text: "答えはAです。「星を並べる」は仕事の目的が伝わります。名前は、あとで読む自分への説明にもなるんですよ。"
         waitFor: advance
     - Pura.say:
         styles: [pura]
         anchor: caution-0
-        text: 個数と間隔は呼び出しから渡す材料。定義の名前だけを見て、内部の処理まで正しいと判断しないでね。
+        text: "個数と間隔は、呼び出しから渡す材料です。念のため、定義の名前だけを見て、内部の処理まで正しいと判断しないでくださいね。"
         waitFor: advance
     - Moko.say:
         styles: [moko]
         anchor: caution-1
-        text: 星は約1.8秒で消える。数えにくい場合は、選択したスプライトの「表示した数」も確認しよう。
+        text: "星、約1.8秒で消えちゃうの？ 数えにくかったら、選択したスプライトの「表示した数」を見ればいいね。"
         waitFor: advance
     - Moko.setSkin: MokoCelebrate
     - Moko.say:
         styles: [moko]
         anchor: takeaway
         text: |-
-          操作した場所と結果を自分で確かめるね。
-          名前は仕事の目的を表す
-          定義と呼び出しを区別する
-          再利用に加え、考えを整理するためにも使う
+          ぼくも動かして確かめるね。
+          名前は、何のための仕事か分かるように
+          定義はレシピ、呼び出しは注文
+          再利用のほかに、頭の整理にも使える
         waitFor: advance
 bubbleStyles:
   # 話者ごとの吹き出しの色。プラは薄い青、モコは薄い緑です。
